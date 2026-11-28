@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-27T16:53:53.548Z",
+  "checkedAt": "2026-11-28T15:44:41.355Z",
   "season": 2026,
-  "through": "2026-11-26",
+  "through": "2026-11-27",
   "rosterWeek": 12,
   "rosterWeeks": {
     "ARI": 12,
@@ -102,7 +102,7 @@
       "seasons": 3,
       "status": "ACT",
       "rosterWeek": 12,
-      "length": 44,
+      "length": 45,
       "start": {
         "id": "2024_01_DEN_SEA",
         "event": "401671664",
@@ -112,12 +112,12 @@
         "opponent": "SEA"
       },
       "last": {
-        "id": "2026_11_LV_DEN",
-        "event": "401873075",
-        "date": "2026-11-22",
+        "id": "2026_12_DEN_PIT",
+        "event": "401873083",
+        "date": "2026-11-27",
         "season": 2026,
-        "week": 11,
-        "opponent": "LV"
+        "week": 12,
+        "opponent": "PIT"
       }
     },
     {
@@ -848,6 +848,33 @@
         "week": 11,
         "opponent": "KC"
       }
+    },
+    {
+      "id": "00-0034771",
+      "espn": "3116407",
+      "name": "Mason Rudolph",
+      "team": "PIT",
+      "since": 2025,
+      "seasons": 2,
+      "status": "ACT",
+      "rosterWeek": 12,
+      "length": 1,
+      "start": {
+        "id": "2026_12_DEN_PIT",
+        "event": "401873083",
+        "date": "2026-11-27",
+        "season": 2026,
+        "week": 12,
+        "opponent": "DEN"
+      },
+      "last": {
+        "id": "2026_12_DEN_PIT",
+        "event": "401873083",
+        "date": "2026-11-27",
+        "season": 2026,
+        "week": 12,
+        "opponent": "DEN"
+      }
     }
   ],
   "tenures": [
@@ -1358,7 +1385,7 @@
       "team": "DEN",
       "since": 2025,
       "seasons": 2,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 12
     },
     {
@@ -1538,7 +1565,7 @@
       "team": "PIT",
       "since": 2026,
       "seasons": 1,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 12
     },
     {
@@ -1648,7 +1675,7 @@
       "team": "LAC",
       "since": 2026,
       "seasons": 1,
-      "status": "DEV",
+      "status": "ACT",
       "rosterWeek": 12
     },
     {
@@ -1936,17 +1963,13 @@
     {
       "team": "IND",
       "reason": "Latest starter is not on the current eligible QB roster."
-    },
-    {
-      "team": "PIT",
-      "reason": "Latest starter is not on the current eligible QB roster."
     }
   ],
   "history": {
     "firstSeason": 1950,
     "lastCompleteSeason": 2025,
     "recentComplete": true,
-    "through": "2026-11-26",
+    "through": "2026-11-27",
     "sources": [
       "https://raw.githubusercontent.com/greerreNFL/nfeloqb/b88af41f71bc95e25826869fd8ceca8a80939ac6/qb_elos.csv",
       "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -2041,10 +2064,10 @@
       {"id":"IND:1974-12-01_IND_BUF:historical:bertjones","playerId":"historical:bertjones","name":"Bert Jones","team":"IND","length":45,"start":{"id":"1974-12-01_IND_BUF","date":"1974-12-01","season":1974,"week":null,"opponent":"BUF"},"last":{"id":"1977-12-18_NE_IND","date":"1977-12-18","season":1977,"week":null,"opponent":"NE"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NO:1994-09-04_KC_NO:historical:jimeverett","playerId":"historical:jimeverett","name":"Jim Everett","team":"NO","length":45,"start":{"id":"1994-09-04_KC_NO","date":"1994-09-04","season":1994,"week":null,"opponent":"KC"},"last":{"id":"1996-12-01_LAR_NO","date":"1996-12-01","season":1996,"week":null,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"GB:2008_01_MIN_GB:00-0023459","playerId":"00-0023459","name":"Aaron Rodgers","team":"GB","length":45,"start":{"id":"2008_01_MIN_GB","date":"2008-09-08","season":2008,"week":1,"opponent":"MIN"},"last":{"id":"2010_14_GB_DET","date":"2010-12-12","season":2010,"week":14,"opponent":"DET"},"startKnown":true,"endKnown":true,"active":false},
+      {"id":"DEN:2024_01_DEN_SEA:00-0039732","playerId":"00-0039732","name":"Bo Nix","team":"DEN","length":45,"start":{"id":"2024_01_DEN_SEA","date":"2024-09-08","season":2024,"week":1,"opponent":"SEA"},"last":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"KC:1965-10-31_OAK_KC:historical:lendawson","playerId":"historical:lendawson","name":"Len Dawson","team":"KC","length":44,"start":{"id":"1965-10-31_OAK_KC","date":"1965-10-31","season":1965,"week":null,"opponent":"LV"},"last":{"id":"1968-11-03_KC_OAK","date":"1968-11-03","season":1968,"week":null,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYG:1994-11-21_NYG_TEN:00-0001907","playerId":"00-0001907","name":"Dave Brown","team":"NYG","length":44,"start":{"id":"1994-11-21_NYG_TEN","date":"1994-11-21","season":1994,"week":null,"opponent":"TEN"},"last":{"id":"1997-10-05_DAL_NYG","date":"1997-10-05","season":1997,"week":null,"opponent":"DAL"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CAR:1998-10-11_CAR_DAL:00-0001218","playerId":"00-0001218","name":"Steve Beuerlein","team":"CAR","length":44,"start":{"id":"1998-10-11_CAR_DAL","date":"1998-10-11","season":1998,"week":null,"opponent":"DAL"},"last":{"id":"2000_17_CAR_OAK","date":"2000-12-24","season":2000,"week":17,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":false},
-      {"id":"DEN:2024_01_DEN_SEA:00-0039732","playerId":"00-0039732","name":"Bo Nix","team":"DEN","length":44,"start":{"id":"2024_01_DEN_SEA","date":"2024-09-08","season":2024,"week":1,"opponent":"SEA"},"last":{"id":"2026_11_LV_DEN","date":"2026-11-22","season":2026,"week":11,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"ARI:1962-10-14_WAS_ARI:historical:charleyjohnson","playerId":"historical:charleyjohnson","name":"Charley Johnson","team":"ARI","length":43,"start":{"id":"1962-10-14_WAS_ARI","date":"1962-10-14","season":1962,"week":null,"opponent":"WAS"},"last":{"id":"1965-10-17_ARI_PIT","date":"1965-10-17","season":1965,"week":null,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DAL:1976-09-12_PHI_DAL:historical:rogerstaubach","playerId":"historical:rogerstaubach","name":"Roger Staubach","team":"DAL","length":43,"start":{"id":"1976-09-12_PHI_DAL","date":"1976-09-12","season":1976,"week":null,"opponent":"PHI"},"last":{"id":"1978-12-10_DAL_PHI","date":"1978-12-10","season":1978,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"GB:1981-11-29_GB_MIN:historical:lynndickey","playerId":"historical:lynndickey","name":"Lynn Dickey","team":"GB","length":43,"start":{"id":"1981-11-29_GB_MIN","date":"1981-11-29","season":1981,"week":null,"opponent":"MIN"},"last":{"id":"1984-12-02_TB_GB","date":"1984-12-02","season":1984,"week":null,"opponent":"TB"},"startKnown":true,"endKnown":true,"active":false},
@@ -2472,7 +2495,7 @@
       {"id":"LA:2024_01_LA_DET:00-0026498","playerId":"00-0026498","name":"Matthew Stafford","team":"LA","length":16,"start":{"id":"2024_01_LA_DET","date":"2024-09-08","season":2024,"week":1,"opponent":"DET"},"last":{"id":"2024_17_ARI_LA","date":"2024-12-28","season":2024,"week":17,"opponent":"ARI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PHI:2025_01_DAL_PHI:00-0036389","playerId":"00-0036389","name":"Jalen Hurts","team":"PHI","length":16,"start":{"id":"2025_01_DAL_PHI","date":"2025-09-04","season":2025,"week":1,"opponent":"DAL"},"last":{"id":"2025_17_PHI_BUF","date":"2025-12-28","season":2025,"week":17,"opponent":"BUF"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CIN:2025_13_CIN_BAL:00-0036442","playerId":"00-0036442","name":"Joe Burrow","team":"CIN","length":16,"start":{"id":"2025_13_CIN_BAL","date":"2025-11-27","season":2025,"week":13,"opponent":"BAL"},"last":{"id":"2026_11_CIN_WAS","date":"2026-11-23","season":2026,"week":11,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"PIT:2025_13_BUF_PIT:00-0023459","playerId":"00-0023459","name":"Aaron Rodgers","team":"PIT","length":16,"start":{"id":"2025_13_BUF_PIT","date":"2025-11-30","season":2025,"week":13,"opponent":"BUF"},"last":{"id":"2026_11_PIT_PHI","date":"2026-11-22","season":2026,"week":11,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"PIT:2025_13_BUF_PIT:00-0023459","playerId":"00-0023459","name":"Aaron Rodgers","team":"PIT","length":16,"start":{"id":"2025_13_BUF_PIT","date":"2025-11-30","season":2025,"week":13,"opponent":"BUF"},"last":{"id":"2026_11_PIT_PHI","date":"2026-11-22","season":2026,"week":11,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"HOU:2025_13_HOU_IND:00-0039163","playerId":"00-0039163","name":"C.J. Stroud","team":"HOU","length":16,"start":{"id":"2025_13_HOU_IND","date":"2025-11-30","season":2025,"week":13,"opponent":"IND"},"last":{"id":"2026_11_IND_HOU","date":"2026-11-19","season":2026,"week":11,"opponent":"IND"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"PHI:1951-09-30_PHI_ARI:historical:adrianburk","playerId":"historical:adrianburk","name":"Adrian Burk","team":"PHI","length":15,"start":{"id":"1951-09-30_PHI_ARI","date":"1951-09-30","season":1951,"week":null,"opponent":"ARI"},"last":{"id":"1952-10-12_PIT_PHI","date":"1952-10-12","season":1952,"week":null,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DET:1952-10-19_LAR_DET:historical:bobbylayne","playerId":"historical:bobbylayne","name":"Bobby Layne","team":"DET","length":15,"start":{"id":"1952-10-19_LAR_DET","date":"1952-10-19","season":1952,"week":null,"opponent":"LA"},"last":{"id":"1953-11-01_DET_LAR","date":"1953-11-01","season":1953,"week":null,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
@@ -6174,7 +6197,8 @@
       {"id":"MIN:2026_09_BUF_MIN:00-0032950","playerId":"00-0032950","name":"Carson Wentz","team":"MIN","length":1,"start":{"id":"2026_09_BUF_MIN","date":"2026-11-09","season":2026,"week":9,"opponent":"BUF"},"last":{"id":"2026_09_BUF_MIN","date":"2026-11-09","season":2026,"week":9,"opponent":"BUF"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"ARI:2026_10_LA_ARI:00-0041561","playerId":"00-0041561","name":"Carson Beck","team":"ARI","length":1,"start":{"id":"2026_10_LA_ARI","date":"2026-11-15","season":2026,"week":10,"opponent":"LA"},"last":{"id":"2026_10_LA_ARI","date":"2026-11-15","season":2026,"week":10,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CLE:2026_10_HOU_CLE:00-0033537","playerId":"00-0033537","name":"Deshaun Watson","team":"CLE","length":1,"start":{"id":"2026_10_HOU_CLE","date":"2026-11-15","season":2026,"week":10,"opponent":"HOU"},"last":{"id":"2026_10_HOU_CLE","date":"2026-11-15","season":2026,"week":10,"opponent":"HOU"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"ARI:2026_11_ARI_KC:00-0026300","playerId":"00-0026300","name":"Josh Johnson","team":"ARI","length":1,"start":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"last":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":true}
+      {"id":"ARI:2026_11_ARI_KC:00-0026300","playerId":"00-0026300","name":"Josh Johnson","team":"ARI","length":1,"start":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"last":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"PIT:2026_12_DEN_PIT:00-0034771","playerId":"00-0034771","name":"Mason Rudolph","team":"PIT","length":1,"start":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"DEN"},"last":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"DEN"},"startKnown":true,"endKnown":true,"active":true}
     ]
   }
 }
