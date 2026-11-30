@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T15:26:07.090Z",
+  "checkedAt": "2026-11-30T18:59:55.900Z",
   "season": 2026,
-  "through": "2026-11-27",
+  "through": "2026-11-29",
   "latestWeek": 12,
   "rosterWeek": 12,
   "firstStatsSeason": 1999,
@@ -38,7 +38,7 @@
       "reason": "Unassigned catches; game excluded conservatively"
     }
   ],
-  "sourceHash": "42c4cecb378505d548aab7d3ef907b6e8a22aa8a3801e5f5ee3f8f5f32e515a3",
+  "sourceHash": "77fb648f99e008f3442643399a5dea548b68b3b192e8a303ac832528403a3d4b",
   "sources": [
     {
       "kind": "stats",
@@ -570,7 +570,7 @@
       "id": "00-0031588:2015_04_MIN_DEN",
       "playerId": "00-0031588",
       "name": "Stefon Diggs",
-      "length": 170,
+      "length": 171,
       "start": {
         "date": "2015-10-04",
         "season": 2015,
@@ -579,11 +579,11 @@
         "opponent": "DEN"
       },
       "last": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_CIN_WAS",
+        "game": "2026_12_WAS_ARI",
         "team": "WAS",
-        "opponent": "CIN"
+        "opponent": "ARI"
       },
       "teams": [
         "MIN",
@@ -1047,6 +1047,39 @@
       "rank": 25
     },
     {
+      "id": "00-0030279:2018_16_BAL_LAC",
+      "playerId": "00-0030279",
+      "name": "Keenan Allen",
+      "length": 114,
+      "start": {
+        "date": "2018-12-22",
+        "season": 2018,
+        "game": "2018_16_BAL_LAC",
+        "team": "LAC",
+        "opponent": "BAL"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_SEA_SF",
+        "team": "SF",
+        "opponent": "SEA"
+      },
+      "teams": [
+        "LAC",
+        "CHI",
+        "IND",
+        "SF"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 26
+    },
+    {
       "id": "00-0027793:2012_13_PIT_BAL",
       "playerId": "00-0027793",
       "name": "Antonio Brown",
@@ -1075,39 +1108,6 @@
       "lowerBound": true,
       "startUnknown": true,
       "active": false,
-      "archive": false,
-      "rank": 26
-    },
-    {
-      "id": "00-0030279:2018_16_BAL_LAC",
-      "playerId": "00-0030279",
-      "name": "Keenan Allen",
-      "length": 113,
-      "start": {
-        "date": "2018-12-22",
-        "season": 2018,
-        "game": "2018_16_BAL_LAC",
-        "team": "LAC",
-        "opponent": "BAL"
-      },
-      "last": {
-        "date": "2026-11-22",
-        "season": 2026,
-        "game": "2026_11_MIN_SF",
-        "team": "SF",
-        "opponent": "MIN"
-      },
-      "teams": [
-        "LAC",
-        "CHI",
-        "IND",
-        "SF"
-      ],
-      "endedBy": null,
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": true,
       "archive": false,
       "rank": 27
     },
@@ -1261,7 +1261,7 @@
       "id": "00-0036322:2020_01_GB_MIN",
       "playerId": "00-0036322",
       "name": "Justin Jefferson",
-      "length": 103,
+      "length": 104,
       "start": {
         "date": "2020-09-13",
         "season": 2020,
@@ -1270,11 +1270,11 @@
         "opponent": "GB"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_MIN_SF",
+        "game": "2026_12_ATL_MIN",
         "team": "MIN",
-        "opponent": "SF"
+        "opponent": "ATL"
       },
       "teams": [
         "MIN"
@@ -1693,7 +1693,7 @@
       "id": "00-0036900:2021_01_MIN_CIN",
       "playerId": "00-0036900",
       "name": "Ja'Marr Chase",
-      "length": 88,
+      "length": 89,
       "start": {
         "date": "2021-09-12",
         "season": 2021,
@@ -1702,11 +1702,11 @@
         "opponent": "MIN"
       },
       "last": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_CIN_WAS",
+        "game": "2026_12_NO_CIN",
         "team": "CIN",
-        "opponent": "WAS"
+        "opponent": "NO"
       },
       "teams": [
         "CIN"
@@ -2334,6 +2334,38 @@
       "rank": 63
     },
     {
+      "id": "00-0034960:2021_15_NE_IND",
+      "playerId": "00-0034960",
+      "name": "Jakobi Meyers",
+      "length": 76,
+      "start": {
+        "date": "2021-12-18",
+        "season": 2021,
+        "game": "2021_15_NE_IND",
+        "team": "NE",
+        "opponent": "IND"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_TEN_JAX",
+        "team": "JAX",
+        "opponent": "TEN"
+      },
+      "teams": [
+        "NE",
+        "LV",
+        "JAX"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 64
+    },
+    {
       "id": "00-0025389:2011_01_DET_TB",
       "playerId": "00-0025389",
       "name": "Calvin Johnson",
@@ -2361,7 +2393,7 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 64
+      "rank": 65
     },
     {
       "id": "00-0031236:2020_05_JAX_HOU",
@@ -2398,38 +2430,6 @@
       "lowerBound": false,
       "startUnknown": false,
       "active": false,
-      "archive": false,
-      "rank": 65
-    },
-    {
-      "id": "00-0034960:2021_15_NE_IND",
-      "playerId": "00-0034960",
-      "name": "Jakobi Meyers",
-      "length": 75,
-      "start": {
-        "date": "2021-12-18",
-        "season": 2021,
-        "game": "2021_15_NE_IND",
-        "team": "NE",
-        "opponent": "IND"
-      },
-      "last": {
-        "date": "2026-11-22",
-        "season": 2026,
-        "game": "2026_11_JAX_NYG",
-        "team": "JAX",
-        "opponent": "NYG"
-      },
-      "teams": [
-        "NE",
-        "LV",
-        "JAX"
-      ],
-      "endedBy": null,
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": true,
       "archive": false,
       "rank": 66
     },
@@ -2614,6 +2614,36 @@
       "rank": 71
     },
     {
+      "id": "00-0033906:2021_05_NO_WAS",
+      "playerId": "00-0033906",
+      "name": "Alvin Kamara",
+      "length": 72,
+      "start": {
+        "date": "2021-10-10",
+        "season": 2021,
+        "game": "2021_05_NO_WAS",
+        "team": "NO",
+        "opponent": "WAS"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_NO_CIN",
+        "team": "NO",
+        "opponent": "CIN"
+      },
+      "teams": [
+        "NO"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 72
+    },
+    {
       "id": "00-0007681:2005_10_STL_SEA",
       "playerId": "00-0007681",
       "name": "Torry Holt",
@@ -2645,29 +2675,30 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 72
+      "rank": 73
     },
     {
-      "id": "00-0033906:2021_05_NO_WAS",
-      "playerId": "00-0033906",
-      "name": "Alvin Kamara",
+      "id": "00-0034383:2022_07_DET_DAL",
+      "playerId": "00-0034383",
+      "name": "Dalton Schultz",
       "length": 71,
       "start": {
-        "date": "2021-10-10",
-        "season": 2021,
-        "game": "2021_05_NO_WAS",
-        "team": "NO",
-        "opponent": "WAS"
+        "date": "2022-10-23",
+        "season": 2022,
+        "game": "2022_07_DET_DAL",
+        "team": "DAL",
+        "opponent": "DET"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_NO_CHI",
-        "team": "NO",
-        "opponent": "CHI"
+        "game": "2026_12_BAL_HOU",
+        "team": "HOU",
+        "opponent": "BAL"
       },
       "teams": [
-        "NO"
+        "DAL",
+        "HOU"
       ],
       "endedBy": null,
       "gapAfter": null,
@@ -2675,7 +2706,7 @@
       "startUnknown": false,
       "active": true,
       "archive": false,
-      "rank": 73
+      "rank": 74
     },
     {
       "id": "00-0026364:2010_01_MIA_BUF",
@@ -2712,7 +2743,7 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 74
+      "rank": 75
     },
     {
       "id": "00-0032688:2016_17_BUF_NYJ",
@@ -2749,7 +2780,7 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 75
+      "rank": 76
     },
     {
       "id": "00-0036963:2021_08_PHI_DET",
@@ -2785,30 +2816,30 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 76
+      "rank": 77
     },
     {
-      "id": "00-0034383:2022_07_DET_DAL",
-      "playerId": "00-0034383",
-      "name": "Dalton Schultz",
+      "id": "00-0035229:2021_11_DET_CLE",
+      "playerId": "00-0035229",
+      "name": "T.J. Hockenson",
       "length": 70,
       "start": {
-        "date": "2022-10-23",
-        "season": 2022,
-        "game": "2022_07_DET_DAL",
-        "team": "DAL",
-        "opponent": "DET"
+        "date": "2021-11-21",
+        "season": 2021,
+        "game": "2021_11_DET_CLE",
+        "team": "DET",
+        "opponent": "CLE"
       },
       "last": {
-        "date": "2026-11-19",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_IND_HOU",
-        "team": "HOU",
-        "opponent": "IND"
+        "game": "2026_12_ATL_MIN",
+        "team": "MIN",
+        "opponent": "ATL"
       },
       "teams": [
-        "DAL",
-        "HOU"
+        "DET",
+        "MIN"
       ],
       "endedBy": null,
       "gapAfter": null,
@@ -2816,7 +2847,37 @@
       "startUnknown": false,
       "active": true,
       "archive": false,
-      "rank": 77
+      "rank": 78
+    },
+    {
+      "id": "00-0037744:2022_10_ARI_LA",
+      "playerId": "00-0037744",
+      "name": "Trey McBride",
+      "length": 70,
+      "start": {
+        "date": "2022-11-13",
+        "season": 2022,
+        "game": "2022_10_ARI_LA",
+        "team": "ARI",
+        "opponent": "LA"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_WAS_ARI",
+        "team": "ARI",
+        "opponent": "WAS"
+      },
+      "teams": [
+        "ARI"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 79
     },
     {
       "id": "00-0029137:2012_16_CHI_ARI",
@@ -2853,7 +2914,7 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 78
+      "rank": 80
     },
     {
       "id": "00-0033009:2016_01_CIN_NYJ",
@@ -2889,7 +2950,7 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 79
+      "rank": 81
     },
     {
       "id": "00-0033908:2019_11_CHI_LA",
@@ -2924,67 +2985,6 @@
       "lowerBound": false,
       "startUnknown": false,
       "active": false,
-      "archive": false,
-      "rank": 80
-    },
-    {
-      "id": "00-0035229:2021_11_DET_CLE",
-      "playerId": "00-0035229",
-      "name": "T.J. Hockenson",
-      "length": 69,
-      "start": {
-        "date": "2021-11-21",
-        "season": 2021,
-        "game": "2021_11_DET_CLE",
-        "team": "DET",
-        "opponent": "CLE"
-      },
-      "last": {
-        "date": "2026-11-22",
-        "season": 2026,
-        "game": "2026_11_MIN_SF",
-        "team": "MIN",
-        "opponent": "SF"
-      },
-      "teams": [
-        "DET",
-        "MIN"
-      ],
-      "endedBy": null,
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": true,
-      "archive": false,
-      "rank": 81
-    },
-    {
-      "id": "00-0037744:2022_10_ARI_LA",
-      "playerId": "00-0037744",
-      "name": "Trey McBride",
-      "length": 69,
-      "start": {
-        "date": "2022-11-13",
-        "season": 2022,
-        "game": "2022_10_ARI_LA",
-        "team": "ARI",
-        "opponent": "LA"
-      },
-      "last": {
-        "date": "2026-11-22",
-        "season": 2026,
-        "game": "2026_11_ARI_KC",
-        "team": "ARI",
-        "opponent": "KC"
-      },
-      "teams": [
-        "ARI"
-      ],
-      "endedBy": null,
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": true,
       "archive": false,
       "rank": 82
     },
@@ -3247,6 +3247,66 @@
       "rank": 90
     },
     {
+      "id": "00-0036554:2021_14_SEA_HOU",
+      "playerId": "00-0036554",
+      "name": "Nico Collins",
+      "length": 66,
+      "start": {
+        "date": "2021-12-12",
+        "season": 2021,
+        "game": "2021_14_SEA_HOU",
+        "team": "HOU",
+        "opponent": "SEA"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_BAL_HOU",
+        "team": "HOU",
+        "opponent": "BAL"
+      },
+      "teams": [
+        "HOU"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 91
+    },
+    {
+      "id": "00-0037239:2022_01_NO_ATL",
+      "playerId": "00-0037239",
+      "name": "Chris Olave",
+      "length": 66,
+      "start": {
+        "date": "2022-09-11",
+        "season": 2022,
+        "game": "2022_01_NO_ATL",
+        "team": "NO",
+        "opponent": "ATL"
+      },
+      "last": {
+        "date": "2026-11-29",
+        "season": 2026,
+        "game": "2026_12_NO_CIN",
+        "team": "NO",
+        "opponent": "CIN"
+      },
+      "teams": [
+        "NO"
+      ],
+      "endedBy": null,
+      "gapAfter": null,
+      "lowerBound": false,
+      "startUnknown": false,
+      "active": true,
+      "archive": false,
+      "rank": 92
+    },
+    {
       "id": "00-0021547:2012_03_ATL_SD",
       "playerId": "00-0021547",
       "name": "Antonio Gates",
@@ -3280,7 +3340,7 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 91
+      "rank": 93
     },
     {
       "id": "00-0031408:2015_03_TB_HOU",
@@ -3316,7 +3376,7 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 92
+      "rank": 94
     },
     {
       "id": "00-0029632:2015_14_PIT_CIN",
@@ -3354,7 +3414,7 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 93
+      "rank": 95
     },
     {
       "id": "00-0035216:2020_05_PHI_PIT",
@@ -3391,59 +3451,30 @@
       "startUnknown": false,
       "active": false,
       "archive": false,
-      "rank": 94
+      "rank": 96
     },
     {
-      "id": "00-0036554:2021_14_SEA_HOU",
-      "playerId": "00-0036554",
-      "name": "Nico Collins",
-      "length": 65,
-      "start": {
-        "date": "2021-12-12",
-        "season": 2021,
-        "game": "2021_14_SEA_HOU",
-        "team": "HOU",
-        "opponent": "SEA"
-      },
-      "last": {
-        "date": "2026-11-19",
-        "season": 2026,
-        "game": "2026_11_IND_HOU",
-        "team": "HOU",
-        "opponent": "IND"
-      },
-      "teams": [
-        "HOU"
-      ],
-      "endedBy": null,
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": true,
-      "archive": false,
-      "rank": 95
-    },
-    {
-      "id": "00-0037239:2022_01_NO_ATL",
-      "playerId": "00-0037239",
-      "name": "Chris Olave",
+      "id": "00-0033280:2022_01_CLE_CAR",
+      "playerId": "00-0033280",
+      "name": "Christian McCaffrey",
       "length": 65,
       "start": {
         "date": "2022-09-11",
         "season": 2022,
-        "game": "2022_01_NO_ATL",
-        "team": "NO",
-        "opponent": "ATL"
+        "game": "2022_01_CLE_CAR",
+        "team": "CAR",
+        "opponent": "CLE"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_NO_CHI",
-        "team": "NO",
-        "opponent": "CHI"
+        "game": "2026_12_SEA_SF",
+        "team": "SF",
+        "opponent": "SEA"
       },
       "teams": [
-        "NO"
+        "CAR",
+        "SF"
       ],
       "endedBy": null,
       "gapAfter": null,
@@ -3451,7 +3482,7 @@
       "startUnknown": false,
       "active": true,
       "archive": false,
-      "rank": 96
+      "rank": 97
     },
     {
       "id": "00-0000339:1999_01_NE_NYJ",
@@ -3484,7 +3515,7 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 97
+      "rank": 98
     },
     {
       "id": "00-0022427:2011_01_NE_MIA",
@@ -3522,7 +3553,7 @@
       "startUnknown": true,
       "active": false,
       "archive": false,
-      "rank": 98
+      "rank": 99
     },
     {
       "id": "00-0029664:2012_01_PHI_CLE",
@@ -3555,42 +3586,6 @@
         "game": "2021_06_KC_WAS",
         "team": "KC",
         "opponent": "WAS"
-      },
-      "gapAfter": null,
-      "lowerBound": false,
-      "startUnknown": false,
-      "active": false,
-      "archive": false,
-      "rank": 99
-    },
-    {
-      "id": "00-0030472:2013_01_PHI_WAS",
-      "playerId": "00-0030472",
-      "name": "Jordan Reed",
-      "length": 64,
-      "start": {
-        "date": "2013-09-09",
-        "season": 2013,
-        "game": "2013_01_PHI_WAS",
-        "team": "WAS",
-        "opponent": "PHI"
-      },
-      "last": {
-        "date": "2018-12-03",
-        "season": 2018,
-        "game": "2018_13_WAS_PHI",
-        "team": "WAS",
-        "opponent": "PHI"
-      },
-      "teams": [
-        "WAS"
-      ],
-      "endedBy": {
-        "date": "2018-12-09",
-        "season": 2018,
-        "game": "2018_14_NYG_WAS",
-        "team": "WAS",
-        "opponent": "NYG"
       },
       "gapAfter": null,
       "lowerBound": false,
@@ -3721,7 +3716,7 @@
       "id": "00-0031588:2015_04_MIN_DEN",
       "playerId": "00-0031588",
       "name": "Stefon Diggs",
-      "length": 170,
+      "length": 171,
       "start": {
         "date": "2015-10-04",
         "season": 2015,
@@ -3730,11 +3725,11 @@
         "opponent": "DEN"
       },
       "last": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_CIN_WAS",
+        "game": "2026_12_WAS_ARI",
         "team": "WAS",
-        "opponent": "CIN"
+        "opponent": "ARI"
       },
       "teams": [
         "MIN",
@@ -3755,7 +3750,7 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 170,
+          "length": 171,
           "rank": 12,
           "tied": false,
           "record": 274,
@@ -3806,8 +3801,8 @@
           "scope": "WAS",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 9,
-          "rank": 80,
+          "length": 10,
+          "rank": 71,
           "tied": true,
           "record": 76,
           "recordHolders": [
@@ -3827,9 +3822,23 @@
             }
           ],
           "nextHigher": {
-            "length": 10,
-            "rank": 70,
+            "length": 11,
+            "rank": 60,
             "holders": [
+              {
+                "id": "00-0036328:2020_16_CAR_WAS",
+                "name": "Antonio Gibson",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 11,
+                "firstSeason": 2020,
+                "lastSeason": 2021,
+                "years": "2020–2021",
+                "active": false,
+                "lowerBound": false
+              },
               {
                 "id": "00-0041040:2026_01_WAS_PHI",
                 "name": "Antonio Williams",
@@ -3837,7 +3846,7 @@
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
+                "length": 11,
                 "firstSeason": 2026,
                 "lastSeason": 2026,
                 "years": "2026",
@@ -3845,135 +3854,135 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0005616:1999_14_ARI_WAS",
-                "name": "Irving Fryar",
+                "id": "00-0021190:2006_17_NYG_WAS",
+                "name": "Antwaan Randle El",
                 "teams": [
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
-                "firstSeason": 1999,
-                "lastSeason": 2000,
-                "years": "1999–2000",
+                "length": 11,
+                "firstSeason": 2006,
+                "lastSeason": 2007,
+                "years": "2006–2007",
                 "active": false,
-                "lowerBound": true
+                "lowerBound": false
               },
               {
-                "id": "00-0037741:2022_13_WAS_NYG",
-                "name": "Jahan Dotson",
+                "id": "00-0030404:2015_02_STL_WAS",
+                "name": "Chris Thompson",
                 "teams": [
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
+                "length": 11,
+                "firstSeason": 2015,
+                "lastSeason": 2015,
+                "years": "2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0033282:2022_01_JAX_WAS",
+                "name": "Curtis Samuel",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 11,
                 "firstSeason": 2022,
-                "lastSeason": 2023,
-                "years": "2022–2023",
+                "lastSeason": 2022,
+                "years": "2022",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0036628:2021_08_WAS_DEN",
-                "name": "John Bates",
+                "id": "00-0021163:2011_01_NYG_WAS",
+                "name": "Jabar Gaffney",
                 "teams": [
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027215:2012_07_WAS_NYG",
-                "name": "Logan Paulsen",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 10,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0033611:2021_04_WAS_ATL",
-                "name": "Ricky Seals-Jones",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 10,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0021273:2004_12_WAS_PIT",
-                "name": "Robert Royal",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 10,
-                "firstSeason": 2004,
-                "lastSeason": 2005,
-                "years": "2004–2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0028043:2011_06_PHI_WAS",
-                "name": "Roy Helu",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 10,
+                "length": 11,
                 "firstSeason": 2011,
                 "lastSeason": 2011,
                 "years": "2011",
                 "active": false,
-                "lowerBound": true
+                "lowerBound": false
               },
               {
-                "id": "00-0020494:2013_08_WAS_DEN",
+                "id": "00-0040164:2025_01_NYG_WAS",
+                "name": "Jaylin Lane",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 11,
+                "firstSeason": 2025,
+                "lastSeason": 2025,
+                "years": "2025",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0021184:2008_16_PHI_WAS",
+                "name": "Ladell Betts",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 11,
+                "firstSeason": 2008,
+                "lastSeason": 2009,
+                "years": "2008–2009",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0020494:2007_11_WAS_DAL",
                 "name": "Santana Moss",
                 "teams": [
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
-                "firstSeason": 2013,
-                "lastSeason": 2013,
-                "years": "2013",
+                "length": 11,
+                "firstSeason": 2007,
+                "lastSeason": 2008,
+                "years": "2007–2008",
                 "active": false,
-                "lowerBound": false
+                "lowerBound": true
               },
               {
-                "id": "00-0024221:2017_13_WAS_DAL",
-                "name": "Vernon Davis",
+                "id": "00-0004052:2001_12_DAL_WAS",
+                "name": "Stephen Davis",
                 "teams": [
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 10,
-                "firstSeason": 2017,
-                "lastSeason": 2018,
-                "years": "2017–2018",
+                "length": 11,
+                "firstSeason": 2001,
+                "lastSeason": 2002,
+                "years": "2001–2002",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0019290:2001_07_NYG_WAS",
+                "name": "Zeron Flemister",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 11,
+                "firstSeason": 2001,
+                "lastSeason": 2002,
+                "years": "2001–2002",
                 "active": false,
                 "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 70,
+            "rank": 60,
             "tied": true
           },
           "lowerBound": false
@@ -4040,7 +4049,7 @@
             }
           ],
           "nextHigher": {
-            "length": 170,
+            "length": 171,
             "rank": 12,
             "holders": [
               {
@@ -4054,7 +4063,7 @@
                   "WAS"
                 ],
                 "opponent": null,
-                "length": 170,
+                "length": 171,
                 "firstSeason": 2015,
                 "lastSeason": 2026,
                 "years": "2015–2026",
@@ -4126,7 +4135,7 @@
       "id": "00-0030279:2018_16_BAL_LAC",
       "playerId": "00-0030279",
       "name": "Keenan Allen",
-      "length": 113,
+      "length": 114,
       "start": {
         "date": "2018-12-22",
         "season": 2018,
@@ -4135,11 +4144,11 @@
         "opponent": "BAL"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_MIN_SF",
+        "game": "2026_12_SEA_SF",
         "team": "SF",
-        "opponent": "MIN"
+        "opponent": "SEA"
       },
       "teams": [
         "LAC",
@@ -4159,8 +4168,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 113,
-          "rank": 26,
+          "length": 114,
+          "rank": 25,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -4181,20 +4190,23 @@
             }
           ],
           "nextHigher": {
-            "length": 114,
-            "rank": 25,
+            "length": 116,
+            "rank": 24,
             "holders": [
               {
-                "id": "00-0033288:2017_01_CAR_SF",
-                "name": "George Kittle",
+                "id": "00-0031428:2014_01_JAX_PHI",
+                "name": "Allen Robinson",
                 "teams": [
-                  "SF"
+                  "JAX",
+                  "CHI",
+                  "LA",
+                  "PIT"
                 ],
                 "opponent": null,
-                "length": 114,
-                "firstSeason": 2017,
-                "lastSeason": 2025,
-                "years": "2017–2025",
+                "length": 116,
+                "firstSeason": 2014,
+                "lastSeason": 2023,
+                "years": "2014–2023",
                 "active": false,
                 "lowerBound": false
               }
@@ -4202,7 +4214,7 @@
           },
           "next": {
             "rank": 25,
-            "tied": true
+            "tied": false
           },
           "lowerBound": false
         },
@@ -4210,8 +4222,8 @@
           "scope": "SF",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 2,
-          "rank": 281,
+          "length": 3,
+          "rank": 198,
           "tied": true,
           "record": 114,
           "recordHolders": [
@@ -4231,45 +4243,17 @@
             }
           ],
           "nextHigher": {
-            "length": 3,
-            "rank": 198,
+            "length": 4,
+            "rank": 154,
             "holders": [
               {
-                "id": "00-0032441:2016_15_SF_ATL",
-                "name": "Aaron Burbridge",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2016,
-                "lastSeason": 2016,
-                "years": "2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0022060:2003_03_CLE_SF",
-                "name": "Aaron Walker",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2003,
-                "lastSeason": 2003,
-                "years": "2003",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0028116:2017_09_ARI_SF",
+                "id": "00-0028116:2017_14_SF_HOU",
                 "name": "Aldrick Robinson",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
+                "length": 4,
                 "firstSeason": 2017,
                 "lastSeason": 2017,
                 "years": "2017",
@@ -4277,13 +4261,69 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0022064:2005_01_STL_SF",
+                "id": "00-0027772:2010_12_SF_ARI",
+                "name": "Anthony Dixon",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2010,
+                "lastSeason": 2010,
+                "years": "2010",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0022064:2004_05_ARI_SF",
                 "name": "Arnaz Battle",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
+                "length": 4,
+                "firstSeason": 2004,
+                "lastSeason": 2004,
+                "years": "2004",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0032062:2015_12_ARI_SF",
+                "name": "Blake Bell",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2015,
+                "lastSeason": 2015,
+                "years": "2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0031236:2026_05_SF_SEA",
+                "name": "Brandin Cooks",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0022097:2005_01_STL_SF",
+                "name": "Brandon Lloyd",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
                 "firstSeason": 2005,
                 "lastSeason": 2005,
                 "years": "2005",
@@ -4291,825 +4331,41 @@
                 "lowerBound": true
               },
               {
-                "id": "00-0023679:2005_05_IND_SF",
-                "name": "Billy Bajema",
+                "id": "00-0021216:2010_14_SEA_SF",
+                "name": "Brian Westbrook",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
+                "length": 4,
+                "firstSeason": 2010,
+                "lastSeason": 2010,
+                "years": "2010",
                 "active": false,
                 "lowerBound": true
               },
               {
-                "id": "00-0023438:2011_08_CLE_SF",
-                "name": "Braylon Edwards",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2011,
-                "lastSeason": 2011,
-                "years": "2011",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0028149:2011_16_SF_SEA",
+                "id": "00-0028149:2014_14_SF_OAK",
                 "name": "Bruce Miller",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2011,
-                "lastSeason": 2012,
-                "years": "2011–2012",
+                "length": 4,
+                "firstSeason": 2014,
+                "lastSeason": 2014,
+                "years": "2014",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0028149:2012_12_SF_NO",
-                "name": "Bruce Miller",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0028149:2013_13_STL_SF",
-                "name": "Bruce Miller",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2013,
-                "lastSeason": 2013,
-                "years": "2013",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0019302:2007_05_BAL_SF",
+                "id": "00-0019302:2006_01_SF_ARI",
                 "name": "Bryan Gilmore",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0022156:2008_01_ARI_SF",
-                "name": "Bryant Johnson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2008,
-                "lastSeason": 2008,
-                "years": "2008",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0031045:2014_06_SF_STL",
-                "name": "Carlos Hyde",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2014,
-                "lastSeason": 2014,
-                "years": "2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0031045:2017_15_TEN_SF",
-                "name": "Carlos Hyde",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2017,
-                "lastSeason": 2017,
-                "years": "2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0036429:2021_05_SF_ARI",
-                "name": "Charlie Woerner",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0007357:2005_17_HOU_SF",
-                "name": "Chris Hetherington",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2006,
-                "years": "2005–2006",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0003396:2004_15_WAS_SF",
-                "name": "Curtis Conway",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2004,
-                "lastSeason": 2004,
-                "years": "2004",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0034860:2019_03_PIT_SF",
-                "name": "Dante Pettis",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2019,
-                "lastSeason": 2019,
-                "years": "2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0024389:2008_03_DET_SF",
-                "name": "Delanie Walker",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2008,
-                "lastSeason": 2008,
-                "years": "2008",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0024389:2009_04_STL_SF",
-                "name": "Delanie Walker",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2009,
-                "lastSeason": 2009,
-                "years": "2009",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0024389:2010_08_DEN_SF",
-                "name": "Delanie Walker",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2010,
-                "lastSeason": 2010,
-                "years": "2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0024389:2012_02_DET_SF",
-                "name": "Delanie Walker",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0032775:2025_04_JAX_SF",
-                "name": "Demarcus Robinson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2025,
-                "lastSeason": 2025,
-                "years": "2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0032775:2025_10_LA_SF",
-                "name": "Demarcus Robinson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2025,
-                "lastSeason": 2025,
-                "years": "2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0024687:2010_01_SF_SEA",
-                "name": "Dominique Zeigler",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2010,
-                "lastSeason": 2010,
-                "years": "2010",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0036567:2021_12_MIN_SF",
-                "name": "Elijah Mitchell",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020455:2001_01_ATL_SF",
-                "name": "Eric Johnson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2001,
-                "lastSeason": 2001,
-                "years": "2001",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020455:2002_14_SF_DAL",
-                "name": "Eric Johnson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0023500:2005_03_DAL_SF",
-                "name": "Frank Gore",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0023500:2005_13_ARI_SF",
-                "name": "Frank Gore",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0023500:2008_17_WAS_SF",
-                "name": "Frank Gore",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2008,
-                "lastSeason": 2009,
-                "years": "2008–2009",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0023500:2011_04_SF_PHI",
-                "name": "Frank Gore",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2011,
-                "lastSeason": 2011,
-                "years": "2011",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0023500:2014_09_STL_SF",
-                "name": "Frank Gore",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2014,
-                "lastSeason": 2014,
-                "years": "2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0000942:2001_13_SF_STL",
-                "name": "Fred Beasley",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2001,
-                "lastSeason": 2001,
-                "years": "2001",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0000942:2002_05_STL_SF",
-                "name": "Fred Beasley",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0000942:2003_08_SF_ARI",
-                "name": "Fred Beasley",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2003,
-                "lastSeason": 2003,
-                "years": "2003",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0002099:2009_07_SF_HOU",
-                "name": "Isaac Bruce",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2009,
-                "lastSeason": 2009,
-                "years": "2009",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0025463:2009_09_TEN_SF",
-                "name": "Jason Hill",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2009,
-                "lastSeason": 2009,
-                "years": "2009",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0034115:2018_12_SF_TB",
-                "name": "Jeff Wilson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2018,
-                "lastSeason": 2018,
-                "years": "2018",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0034115:2022_01_SF_CHI",
-                "name": "Jeff Wilson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2022,
-                "lastSeason": 2022,
-                "years": "2022",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0031376:2020_15_SF_DAL",
-                "name": "Jerick McKinnon",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2020,
-                "lastSeason": 2020,
-                "years": "2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0011727:2005_11_SEA_SF",
-                "name": "Johnnie Morton",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0026314:2008_16_SF_STL",
-                "name": "Josh Morgan",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2008,
-                "lastSeason": 2009,
-                "years": "2008–2009",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0033307:2017_09_ARI_SF",
-                "name": "Kendrick Bourne",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2017,
-                "lastSeason": 2017,
-                "years": "2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0033307:2025_15_TEN_SF",
-                "name": "Kendrick Bourne",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2025,
-                "lastSeason": 2025,
-                "years": "2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020474:2002_10_KC_SF",
-                "name": "Kevan Barlow",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0020474:2003_01_CHI_SF",
-                "name": "Kevan Barlow",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2003,
-                "lastSeason": 2003,
-                "years": "2003",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2017_03_LA_SF",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2017,
-                "lastSeason": 2017,
-                "years": "2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2018_13_SF_SEA",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2018,
-                "lastSeason": 2018,
-                "years": "2018",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2019_02_SF_CIN",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2019,
-                "lastSeason": 2019,
-                "years": "2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2022_12_NO_SF",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2022,
-                "lastSeason": 2022,
-                "years": "2022",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2023_04_ARI_SF",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2023,
-                "lastSeason": 2023,
-                "years": "2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2023_15_SF_ARI",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2023,
-                "lastSeason": 2023,
-                "years": "2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029892:2026_04_DEN_SF",
-                "name": "Kyle Juszczyk",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027608:2011_09_SF_WAS",
-                "name": "Kyle Williams",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2011,
-                "lastSeason": 2011,
-                "years": "2011",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0027608:2013_01_GB_SF",
-                "name": "Kyle Williams",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2013,
-                "lastSeason": 2013,
-                "years": "2013",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0012931:1999_01_SF_JAX",
-                "name": "Lawrence Phillips",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 1999,
-                "lastSeason": 1999,
-                "years": "1999",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0026235:2013_10_CAR_SF",
-                "name": "Mario Manningham",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2013,
-                "lastSeason": 2013,
-                "years": "2013",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0034272:2025_03_ARI_SF",
-                "name": "Marquez Valdes-Scantling",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2025,
-                "lastSeason": 2025,
-                "years": "2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020797:2004_10_CAR_SF",
-                "name": "Maurice Hicks",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2004,
-                "lastSeason": 2004,
-                "years": "2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020797:2005_16_SF_STL",
-                "name": "Maurice Hicks",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2006,
-                "years": "2005–2006",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020797:2007_13_SF_CAR",
-                "name": "Maurice Hicks",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0024315:2008_06_PHI_SF",
-                "name": "Michael Robinson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2008,
-                "lastSeason": 2008,
-                "years": "2008",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0020508:2006_04_SF_KC",
-                "name": "Moran Norris",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
+                "length": 4,
                 "firstSeason": 2006,
                 "lastSeason": 2006,
                 "years": "2006",
@@ -5117,139 +4373,41 @@
                 "lowerBound": true
               },
               {
-                "id": "00-0019673:2002_12_PHI_SF",
-                "name": "Paul Smith",
+                "id": "00-0020452:2004_03_SF_SEA",
+                "name": "Cedrick Wilson",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0011754:2012_01_SF_GB",
-                "name": "Randy Moss",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
+                "length": 4,
+                "firstSeason": 2004,
+                "lastSeason": 2004,
+                "years": "2004",
                 "active": false,
                 "lowerBound": true
               },
               {
-                "id": "00-0034407:2022_07_KC_SF",
-                "name": "Ray-Ray McCloud",
+                "id": "00-0020452:2004_09_SEA_SF",
+                "name": "Cedrick Wilson",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2022,
-                "lastSeason": 2022,
-                "years": "2022",
+                "length": 4,
+                "firstSeason": 2004,
+                "lastSeason": 2004,
+                "years": "2004",
                 "active": false,
-                "lowerBound": false
+                "lowerBound": true
               },
               {
-                "id": "00-0034286:2020_09_GB_SF",
-                "name": "Richie James",
+                "id": "00-0020452:2004_14_SF_ARI",
+                "name": "Cedrick Wilson",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2020,
-                "lastSeason": 2020,
-                "years": "2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0039916:2024_07_KC_SF",
-                "name": "Ricky Pearsall",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2024,
-                "lastSeason": 2024,
-                "years": "2024",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0034073:2019_09_SF_ARI",
-                "name": "Ross Dwelley",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2019,
-                "lastSeason": 2019,
-                "years": "2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0034073:2021_04_SEA_SF",
-                "name": "Ross Dwelley",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0025396:2010_15_SF_SD",
-                "name": "Ted Ginn",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2010,
-                "lastSeason": 2010,
-                "years": "2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0008196:2001_02_STL_SF",
-                "name": "Terry Jackson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2001,
-                "lastSeason": 2001,
-                "years": "2001",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0008196:2004_03_SF_SEA",
-                "name": "Terry Jackson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
+                "length": 4,
                 "firstSeason": 2004,
                 "lastSeason": 2004,
                 "years": "2004",
@@ -5257,125 +4415,83 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0008196:2005_11_SEA_SF",
-                "name": "Terry Jackson",
+                "id": "00-0029119:2014_02_CHI_SF",
+                "name": "Derek Carrier",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0008196:2005_15_SF_JAX",
-                "name": "Terry Jackson",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0021268:2005_11_SEA_SF",
-                "name": "Terry Jones",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0021268:2005_15_SF_JAX",
-                "name": "Terry Jones",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2005,
-                "lastSeason": 2005,
-                "years": "2005",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0032058:2019_17_SF_SEA",
-                "name": "Tevin Coleman",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 3,
-                "firstSeason": 2019,
-                "lastSeason": 2020,
-                "years": "2019–2020",
+                "length": 4,
+                "firstSeason": 2014,
+                "lastSeason": 2014,
+                "years": "2014",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0016842:1999_01_SF_JAX",
-                "name": "Tommy Vardell",
+                "id": "00-0021164:2008_14_NYJ_SF",
+                "name": "DeShaun Foster",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 1999,
-                "lastSeason": 1999,
-                "years": "1999",
+                "length": 4,
+                "firstSeason": 2008,
+                "lastSeason": 2008,
+                "years": "2008",
                 "active": false,
                 "lowerBound": true
               },
               {
-                "id": "00-0027996:2015_04_GB_SF",
-                "name": "Torrey Smith",
+                "id": "00-0028409:2015_16_SF_DET",
+                "name": "DuJuan Harris",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
+                "length": 4,
                 "firstSeason": 2015,
-                "lastSeason": 2015,
-                "years": "2015",
+                "lastSeason": 2016,
+                "years": "2015–2016",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0029205:2015_13_SF_CHI",
-                "name": "Travaris Cadet",
+                "id": "00-0023500:2010_07_SF_CAR",
+                "name": "Frank Gore",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2015,
-                "lastSeason": 2015,
-                "years": "2015",
+                "length": 4,
+                "firstSeason": 2010,
+                "lastSeason": 2010,
+                "years": "2010",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0024221:2012_08_SF_ARI",
-                "name": "Vernon Davis",
+                "id": "00-0023500:2011_09_SF_WAS",
+                "name": "Frank Gore",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
+                "length": 4,
+                "firstSeason": 2011,
+                "lastSeason": 2011,
+                "years": "2011",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0023500:2012_01_SF_GB",
+                "name": "Frank Gore",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
                 "firstSeason": 2012,
                 "lastSeason": 2012,
                 "years": "2012",
@@ -5383,23 +4499,373 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0024221:2014_17_ARI_SF",
-                "name": "Vernon Davis",
+                "id": "00-0023500:2012_06_NYG_SF",
+                "name": "Frank Gore",
                 "teams": [
                   "SF"
                 ],
                 "opponent": null,
-                "length": 3,
-                "firstSeason": 2014,
-                "lastSeason": 2015,
-                "years": "2014–2015",
+                "length": 4,
+                "firstSeason": 2012,
+                "lastSeason": 2012,
+                "years": "2012",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0023500:2012_17_ARI_SF",
+                "name": "Frank Gore",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2012,
+                "lastSeason": 2013,
+                "years": "2012–2013",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0000942:2000_14_SF_SD",
+                "name": "Fred Beasley",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2000,
+                "lastSeason": 2000,
+                "years": "2000",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0000942:2004_06_SF_NYJ",
+                "name": "Fred Beasley",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2004,
+                "lastSeason": 2004,
+                "years": "2004",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0028903:2016_14_NYJ_SF",
+                "name": "Garrett Celek",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2016,
+                "lastSeason": 2016,
+                "years": "2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0039363:2024_13_SF_BUF",
+                "name": "Isaac Guerendo",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2024,
+                "lastSeason": 2024,
+                "years": "2024",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0021094:2005_13_ARI_SF",
+                "name": "Jason McAddley",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2005,
+                "lastSeason": 2005,
+                "years": "2005",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0031376:2020_03_SF_NYG",
+                "name": "Jerick McKinnon",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2020,
+                "lastSeason": 2020,
+                "years": "2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0031376:2020_08_SF_SEA",
+                "name": "Jerick McKinnon",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2020,
+                "lastSeason": 2020,
+                "years": "2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0015970:2002_09_SF_OAK",
+                "name": "Justin Swift",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2002,
+                "lastSeason": 2002,
+                "years": "2002",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0033307:2017_14_SF_HOU",
+                "name": "Kendrick Bourne",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2017,
+                "lastSeason": 2017,
+                "years": "2017",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0029892:2020_06_LA_SF",
+                "name": "Kyle Juszczyk",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2020,
+                "lastSeason": 2020,
+                "years": "2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0029892:2024_01_NYJ_SF",
+                "name": "Kyle Juszczyk",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2024,
+                "lastSeason": 2024,
+                "years": "2024",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0027608:2011_13_STL_SF",
+                "name": "Kyle Williams",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2011,
+                "lastSeason": 2011,
+                "years": "2011",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0027089:2017_10_NYG_SF",
+                "name": "Louis Murphy",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2017,
+                "lastSeason": 2017,
+                "years": "2017",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0020797:2004_14_SF_ARI",
+                "name": "Maurice Hicks",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2004,
+                "lastSeason": 2004,
+                "years": "2004",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0020797:2005_11_SEA_SF",
+                "name": "Maurice Hicks",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2005,
+                "lastSeason": 2005,
+                "years": "2005",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0020797:2006_03_PHI_SF",
+                "name": "Maurice Hicks",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2006,
+                "lastSeason": 2006,
+                "years": "2006",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0020797:2007_07_SF_NYG",
+                "name": "Maurice Hicks",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2007,
+                "lastSeason": 2007,
+                "years": "2007",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0024315:2007_05_BAL_SF",
+                "name": "Michael Robinson",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2007,
+                "lastSeason": 2007,
+                "years": "2007",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0027780:2010_01_SF_SEA",
+                "name": "Nate Byham",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2010,
+                "lastSeason": 2010,
+                "years": "2010",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0034407:2022_01_SF_CHI",
+                "name": "Ray-Ray McCloud",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2022,
+                "lastSeason": 2022,
+                "years": "2022",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0029129:2016_14_NYJ_SF",
+                "name": "Rod Streater",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2016,
+                "lastSeason": 2016,
+                "years": "2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0015811:2003_14_ARI_SF",
+                "name": "Tai Streets",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2003,
+                "lastSeason": 2003,
+                "years": "2003",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0025396:2011_12_SF_BAL",
+                "name": "Ted Ginn",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2011,
+                "lastSeason": 2011,
+                "years": "2011",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0030470:2013_01_GB_SF",
+                "name": "Vance McDonald",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": null,
+                "length": 4,
+                "firstSeason": 2013,
+                "lastSeason": 2013,
+                "years": "2013",
                 "active": false,
                 "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 198,
+            "rank": 154,
             "tied": true
           },
           "lowerBound": false
@@ -5563,7 +5029,7 @@
       "id": "00-0036322:2020_01_GB_MIN",
       "playerId": "00-0036322",
       "name": "Justin Jefferson",
-      "length": 103,
+      "length": 104,
       "start": {
         "date": "2020-09-13",
         "season": 2020,
@@ -5572,11 +5038,11 @@
         "opponent": "GB"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_MIN_SF",
+        "game": "2026_12_ATL_MIN",
         "team": "MIN",
-        "opponent": "SF"
+        "opponent": "ATL"
       },
       "teams": [
         "MIN"
@@ -5593,7 +5059,7 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 103,
+          "length": 104,
           "rank": 32,
           "tied": false,
           "record": 274,
@@ -5639,8 +5105,8 @@
             ]
           },
           "next": {
-            "rank": 32,
-            "tied": false
+            "rank": 31,
+            "tied": true
           },
           "lowerBound": false
         },
@@ -5648,10 +5114,10 @@
           "scope": "MIN",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 103,
+          "length": 104,
           "rank": 1,
           "tied": false,
-          "record": 103,
+          "record": 104,
           "recordHolders": [
             {
               "id": "00-0036322:2020_01_GB_MIN",
@@ -5660,7 +5126,7 @@
                 "MIN"
               ],
               "opponent": null,
-              "length": 103,
+              "length": 104,
               "firstSeason": 2020,
               "lastSeason": 2026,
               "years": "2020–2026",
@@ -6296,7 +5762,7 @@
       "id": "00-0036900:2021_01_MIN_CIN",
       "playerId": "00-0036900",
       "name": "Ja'Marr Chase",
-      "length": 88,
+      "length": 89,
       "start": {
         "date": "2021-09-12",
         "season": 2021,
@@ -6305,11 +5771,11 @@
         "opponent": "MIN"
       },
       "last": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_CIN_WAS",
+        "game": "2026_12_NO_CIN",
         "team": "CIN",
-        "opponent": "WAS"
+        "opponent": "NO"
       },
       "teams": [
         "CIN"
@@ -6326,9 +5792,9 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 88,
-          "rank": 45,
-          "tied": false,
+          "length": 89,
+          "rank": 43,
+          "tied": true,
           "record": 274,
           "recordHolders": [
             {
@@ -6348,41 +5814,28 @@
             }
           ],
           "nextHigher": {
-            "length": 89,
-            "rank": 43,
+            "length": 90,
+            "rank": 42,
             "holders": [
               {
-                "id": "00-0027150:2013_01_NE_BUF",
-                "name": "Julian Edelman",
+                "id": "00-0024389:2012_11_CHI_SF",
+                "name": "Delanie Walker",
                 "teams": [
-                  "NE"
+                  "SF",
+                  "TEN"
                 ],
                 "opponent": null,
-                "length": 89,
-                "firstSeason": 2013,
-                "lastSeason": 2020,
-                "years": "2013–2020",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "00-0031408:2019_06_CAR_TB",
-                "name": "Mike Evans",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": null,
-                "length": 89,
-                "firstSeason": 2019,
-                "lastSeason": 2025,
-                "years": "2019–2025",
+                "length": 90,
+                "firstSeason": 2012,
+                "lastSeason": 2019,
+                "years": "2012–2019",
                 "active": false,
                 "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 43,
+            "rank": 42,
             "tied": true
           },
           "lowerBound": false
@@ -6391,7 +5844,7 @@
           "scope": "CIN",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 88,
+          "length": 89,
           "rank": 2,
           "tied": false,
           "record": 102,
@@ -6543,7 +5996,7 @@
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
           "length": 4,
-          "rank": 175,
+          "rank": 176,
           "tied": true,
           "record": 89,
           "recordHolders": [
@@ -7015,6 +6468,20 @@
                 "lowerBound": false
               },
               {
+                "id": "00-0036875:2026_07_NE_CHI",
+                "name": "Rhamondre Stevenson",
+                "teams": [
+                  "NE"
+                ],
+                "opponent": null,
+                "length": 5,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
                 "id": "00-0037816:2026_02_PIT_NE",
                 "name": "Romeo Doubs",
                 "teams": [
@@ -7113,7 +6580,7 @@
       "id": "00-0034960:2021_15_NE_IND",
       "playerId": "00-0034960",
       "name": "Jakobi Meyers",
-      "length": 75,
+      "length": 76,
       "start": {
         "date": "2021-12-18",
         "season": 2021,
@@ -7122,11 +6589,11 @@
         "opponent": "IND"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_JAX_NYG",
+        "game": "2026_12_TEN_JAX",
         "team": "JAX",
-        "opponent": "NYG"
+        "opponent": "TEN"
       },
       "teams": [
         "NE",
@@ -7145,8 +6612,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 75,
-          "rank": 64,
+          "length": 76,
+          "rank": 60,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7167,73 +6634,42 @@
             }
           ],
           "nextHigher": {
-            "length": 76,
-            "rank": 60,
+            "length": 77,
+            "rank": 58,
             "holders": [
               {
-                "id": "00-0035676:2021_05_TEN_JAX",
-                "name": "A.J. Brown",
+                "id": "00-0004541:2003_03_GB_ARI",
+                "name": "Donald Driver",
                 "teams": [
-                  "TEN",
-                  "PHI",
-                  "NE"
+                  "GB"
                 ],
                 "opponent": null,
-                "length": 76,
-                "firstSeason": 2021,
-                "lastSeason": 2026,
-                "years": "2021–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0036358:2020_08_DAL_PHI",
-                "name": "CeeDee Lamb",
-                "teams": [
-                  "DAL"
-                ],
-                "opponent": null,
-                "length": 76,
-                "firstSeason": 2020,
-                "lastSeason": 2025,
-                "years": "2020–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0022738:2004_10_CIN_WAS",
-                "name": "Chris Cooley",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 76,
-                "firstSeason": 2004,
-                "lastSeason": 2009,
-                "years": "2004–2009",
+                "length": 77,
+                "firstSeason": 2003,
+                "lastSeason": 2007,
+                "years": "2003–2007",
                 "active": false,
                 "lowerBound": true
               },
               {
-                "id": "00-0034775:2019_17_ARI_LA",
-                "name": "Christian Kirk",
+                "id": "00-0007744:1999_03_DET_KC",
+                "name": "Joe Horn",
                 "teams": [
-                  "ARI",
-                  "JAX",
-                  "HOU"
+                  "KC",
+                  "NO"
                 ],
                 "opponent": null,
-                "length": 76,
-                "firstSeason": 2019,
-                "lastSeason": 2025,
-                "years": "2019–2025",
+                "length": 77,
+                "firstSeason": 1999,
+                "lastSeason": 2003,
+                "years": "1999–2003",
                 "active": false,
-                "lowerBound": false
+                "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 60,
+            "rank": 58,
             "tied": true
           },
           "lowerBound": false
@@ -7242,8 +6678,8 @@
           "scope": "JAX",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 19,
-          "rank": 27,
+          "length": 20,
+          "rank": 24,
           "tied": true,
           "record": 86,
           "recordHolders": [
@@ -7263,55 +6699,41 @@
             }
           ],
           "nextHigher": {
-            "length": 20,
-            "rank": 24,
+            "length": 21,
+            "rank": 22,
             "holders": [
               {
-                "id": "00-0028052:2013_07_SD_JAX",
-                "name": "Cecil Shorts",
+                "id": "00-0032128:2019_07_JAX_CIN",
+                "name": "Chris Conley",
                 "teams": [
                   "JAX"
                 ],
                 "opponent": null,
-                "length": 20,
-                "firstSeason": 2013,
-                "lastSeason": 2014,
-                "years": "2013–2014",
+                "length": 21,
+                "firstSeason": 2019,
+                "lastSeason": 2020,
+                "years": "2019–2020",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0029293:2021_01_JAX_HOU",
-                "name": "Marvin Jones",
+                "id": "00-0028067:2015_05_JAX_TB",
+                "name": "Julius Thomas",
                 "teams": [
                   "JAX"
                 ],
                 "opponent": null,
-                "length": 20,
-                "firstSeason": 2021,
-                "lastSeason": 2022,
-                "years": "2021–2022",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027076:2009_03_JAX_HOU",
-                "name": "Mike Thomas",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": null,
-                "length": 20,
-                "firstSeason": 2009,
-                "lastSeason": 2010,
-                "years": "2009–2010",
+                "length": 21,
+                "firstSeason": 2015,
+                "lastSeason": 2016,
+                "years": "2015–2016",
                 "active": false,
                 "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 24,
+            "rank": 22,
             "tied": true
           },
           "lowerBound": false
@@ -7323,7 +6745,7 @@
       "id": "00-0033906:2021_05_NO_WAS",
       "playerId": "00-0033906",
       "name": "Alvin Kamara",
-      "length": 71,
+      "length": 72,
       "start": {
         "date": "2021-10-10",
         "season": 2021,
@@ -7332,11 +6754,11 @@
         "opponent": "WAS"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_NO_CHI",
+        "game": "2026_12_NO_CIN",
         "team": "NO",
-        "opponent": "CHI"
+        "opponent": "CIN"
       },
       "teams": [
         "NO"
@@ -7353,8 +6775,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 71,
-          "rank": 72,
+          "length": 72,
+          "rank": 70,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7375,44 +6797,27 @@
             }
           ],
           "nextHigher": {
-            "length": 72,
-            "rank": 70,
+            "length": 73,
+            "rank": 69,
             "holders": [
               {
-                "id": "00-0030035:2020_01_GB_MIN",
-                "name": "Adam Thielen",
+                "id": "00-0008560:1999_01_PIT_CLE",
+                "name": "Kevin Johnson",
                 "teams": [
-                  "MIN",
-                  "CAR"
+                  "CLE"
                 ],
                 "opponent": null,
-                "length": 72,
-                "firstSeason": 2020,
-                "lastSeason": 2024,
-                "years": "2020–2024",
+                "length": 73,
+                "firstSeason": 1999,
+                "lastSeason": 2003,
+                "years": "1999–2003",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027690:2011_17_KC_DEN",
-                "name": "Eric Decker",
-                "teams": [
-                  "DEN",
-                  "NYJ",
-                  "TEN"
-                ],
-                "opponent": null,
-                "length": 72,
-                "firstSeason": 2011,
-                "lastSeason": 2017,
-                "years": "2011–2017",
-                "active": false,
-                "lowerBound": false
+                "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 70,
+            "rank": 69,
             "tied": true
           },
           "lowerBound": false
@@ -7421,7 +6826,7 @@
           "scope": "NO",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 71,
+          "length": 72,
           "rank": 2,
           "tied": false,
           "record": 81,
@@ -7474,7 +6879,7 @@
       "id": "00-0034383:2022_07_DET_DAL",
       "playerId": "00-0034383",
       "name": "Dalton Schultz",
-      "length": 70,
+      "length": 71,
       "start": {
         "date": "2022-10-23",
         "season": 2022,
@@ -7483,11 +6888,11 @@
         "opponent": "DET"
       },
       "last": {
-        "date": "2026-11-19",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_IND_HOU",
+        "game": "2026_12_BAL_HOU",
         "team": "HOU",
-        "opponent": "IND"
+        "opponent": "BAL"
       },
       "teams": [
         "DAL",
@@ -7505,8 +6910,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 70,
-          "rank": 74,
+          "length": 71,
+          "rank": 73,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7527,9 +6932,24 @@
             }
           ],
           "nextHigher": {
-            "length": 71,
-            "rank": 72,
+            "length": 72,
+            "rank": 70,
             "holders": [
+              {
+                "id": "00-0030035:2020_01_GB_MIN",
+                "name": "Adam Thielen",
+                "teams": [
+                  "MIN",
+                  "CAR"
+                ],
+                "opponent": null,
+                "length": 72,
+                "firstSeason": 2020,
+                "lastSeason": 2024,
+                "years": "2020–2024",
+                "active": false,
+                "lowerBound": false
+              },
               {
                 "id": "00-0033906:2021_05_NO_WAS",
                 "name": "Alvin Kamara",
@@ -7537,7 +6957,7 @@
                   "NO"
                 ],
                 "opponent": null,
-                "length": 71,
+                "length": 72,
                 "firstSeason": 2021,
                 "lastSeason": 2026,
                 "years": "2021–2026",
@@ -7545,24 +6965,25 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0007681:2005_10_STL_SEA",
-                "name": "Torry Holt",
+                "id": "00-0027690:2011_17_KC_DEN",
+                "name": "Eric Decker",
                 "teams": [
-                  "LA",
-                  "JAX"
+                  "DEN",
+                  "NYJ",
+                  "TEN"
                 ],
                 "opponent": null,
-                "length": 71,
-                "firstSeason": 2005,
-                "lastSeason": 2009,
-                "years": "2005–2009",
+                "length": 72,
+                "firstSeason": 2011,
+                "lastSeason": 2017,
+                "years": "2011–2017",
                 "active": false,
-                "lowerBound": true
+                "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 72,
+            "rank": 70,
             "tied": true
           },
           "lowerBound": false
@@ -7571,7 +6992,7 @@
           "scope": "HOU",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 59,
+          "length": 60,
           "rank": 3,
           "tied": false,
           "record": 110,
@@ -7592,7 +7013,7 @@
             }
           ],
           "nextHigher": {
-            "length": 65,
+            "length": 66,
             "rank": 2,
             "holders": [
               {
@@ -7602,7 +7023,7 @@
                   "HOU"
                 ],
                 "opponent": null,
-                "length": 65,
+                "length": 66,
                 "firstSeason": 2021,
                 "lastSeason": 2026,
                 "years": "2021–2026",
@@ -7624,7 +7045,7 @@
       "id": "00-0035229:2021_11_DET_CLE",
       "playerId": "00-0035229",
       "name": "T.J. Hockenson",
-      "length": 69,
+      "length": 70,
       "start": {
         "date": "2021-11-21",
         "season": 2021,
@@ -7633,11 +7054,11 @@
         "opponent": "CLE"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_MIN_SF",
+        "game": "2026_12_ATL_MIN",
         "team": "MIN",
-        "opponent": "SF"
+        "opponent": "ATL"
       },
       "teams": [
         "DET",
@@ -7655,8 +7076,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 69,
-          "rank": 78,
+          "length": 70,
+          "rank": 75,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7677,23 +7098,9 @@
             }
           ],
           "nextHigher": {
-            "length": 70,
-            "rank": 74,
+            "length": 71,
+            "rank": 73,
             "holders": [
-              {
-                "id": "00-0036963:2021_08_PHI_DET",
-                "name": "Amon-Ra St. Brown",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2021,
-                "lastSeason": 2025,
-                "years": "2021–2025",
-                "active": false,
-                "lowerBound": false
-              },
               {
                 "id": "00-0034383:2022_07_DET_DAL",
                 "name": "Dalton Schultz",
@@ -7702,7 +7109,7 @@
                   "HOU"
                 ],
                 "opponent": null,
-                "length": 70,
+                "length": 71,
                 "firstSeason": 2022,
                 "lastSeason": 2026,
                 "years": "2022–2026",
@@ -7710,39 +7117,24 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0032688:2016_17_BUF_NYJ",
-                "name": "Robbie Chosen",
+                "id": "00-0007681:2005_10_STL_SEA",
+                "name": "Torry Holt",
                 "teams": [
-                  "NYJ",
-                  "CAR"
+                  "LA",
+                  "JAX"
                 ],
                 "opponent": null,
-                "length": 70,
-                "firstSeason": 2016,
-                "lastSeason": 2021,
-                "years": "2016–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0026364:2010_01_MIA_BUF",
-                "name": "Steve Johnson",
-                "teams": [
-                  "BUF",
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2010,
-                "lastSeason": 2014,
-                "years": "2010–2014",
+                "length": 71,
+                "firstSeason": 2005,
+                "lastSeason": 2009,
+                "years": "2005–2009",
                 "active": false,
                 "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 74,
+            "rank": 73,
             "tied": true
           },
           "lowerBound": false
@@ -7751,10 +7143,10 @@
           "scope": "MIN",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 59,
+          "length": 60,
           "rank": 4,
           "tied": false,
-          "record": 103,
+          "record": 104,
           "recordHolders": [
             {
               "id": "00-0036322:2020_01_GB_MIN",
@@ -7763,7 +7155,7 @@
                 "MIN"
               ],
               "opponent": null,
-              "length": 103,
+              "length": 104,
               "firstSeason": 2020,
               "lastSeason": 2026,
               "years": "2020–2026",
@@ -7804,7 +7196,7 @@
       "id": "00-0037744:2022_10_ARI_LA",
       "playerId": "00-0037744",
       "name": "Trey McBride",
-      "length": 69,
+      "length": 70,
       "start": {
         "date": "2022-11-13",
         "season": 2022,
@@ -7813,11 +7205,11 @@
         "opponent": "LA"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_ARI_KC",
+        "game": "2026_12_WAS_ARI",
         "team": "ARI",
-        "opponent": "KC"
+        "opponent": "WAS"
       },
       "teams": [
         "ARI"
@@ -7834,8 +7226,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 69,
-          "rank": 78,
+          "length": 70,
+          "rank": 75,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7856,23 +7248,9 @@
             }
           ],
           "nextHigher": {
-            "length": 70,
-            "rank": 74,
+            "length": 71,
+            "rank": 73,
             "holders": [
-              {
-                "id": "00-0036963:2021_08_PHI_DET",
-                "name": "Amon-Ra St. Brown",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2021,
-                "lastSeason": 2025,
-                "years": "2021–2025",
-                "active": false,
-                "lowerBound": false
-              },
               {
                 "id": "00-0034383:2022_07_DET_DAL",
                 "name": "Dalton Schultz",
@@ -7881,7 +7259,7 @@
                   "HOU"
                 ],
                 "opponent": null,
-                "length": 70,
+                "length": 71,
                 "firstSeason": 2022,
                 "lastSeason": 2026,
                 "years": "2022–2026",
@@ -7889,39 +7267,24 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0032688:2016_17_BUF_NYJ",
-                "name": "Robbie Chosen",
+                "id": "00-0007681:2005_10_STL_SEA",
+                "name": "Torry Holt",
                 "teams": [
-                  "NYJ",
-                  "CAR"
+                  "LA",
+                  "JAX"
                 ],
                 "opponent": null,
-                "length": 70,
-                "firstSeason": 2016,
-                "lastSeason": 2021,
-                "years": "2016–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0026364:2010_01_MIA_BUF",
-                "name": "Steve Johnson",
-                "teams": [
-                  "BUF",
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2010,
-                "lastSeason": 2014,
-                "years": "2010–2014",
+                "length": 71,
+                "firstSeason": 2005,
+                "lastSeason": 2009,
+                "years": "2005–2009",
                 "active": false,
                 "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 74,
+            "rank": 73,
             "tied": true
           },
           "lowerBound": false
@@ -7930,7 +7293,7 @@
           "scope": "ARI",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 69,
+          "length": 70,
           "rank": 2,
           "tied": false,
           "record": 256,
@@ -8036,7 +7399,7 @@
           ],
           "nextHigher": {
             "length": 69,
-            "rank": 78,
+            "rank": 80,
             "holders": [
               {
                 "id": "00-0029137:2012_16_CHI_ARI",
@@ -8068,35 +7431,6 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0035229:2021_11_DET_CLE",
-                "name": "T.J. Hockenson",
-                "teams": [
-                  "DET",
-                  "MIN"
-                ],
-                "opponent": null,
-                "length": 69,
-                "firstSeason": 2021,
-                "lastSeason": 2026,
-                "years": "2021–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0037744:2022_10_ARI_LA",
-                "name": "Trey McBride",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 69,
-                "firstSeason": 2022,
-                "lastSeason": 2026,
-                "years": "2022–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
                 "id": "00-0033009:2016_01_CIN_NYJ",
                 "name": "Tyler Boyd",
                 "teams": [
@@ -8113,7 +7447,7 @@
             ]
           },
           "next": {
-            "rank": 78,
+            "rank": 80,
             "tied": true
           },
           "lowerBound": false
@@ -8175,7 +7509,7 @@
       "id": "00-0036554:2021_14_SEA_HOU",
       "playerId": "00-0036554",
       "name": "Nico Collins",
-      "length": 65,
+      "length": 66,
       "start": {
         "date": "2021-12-12",
         "season": 2021,
@@ -8184,11 +7518,11 @@
         "opponent": "SEA"
       },
       "last": {
-        "date": "2026-11-19",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_IND_HOU",
+        "game": "2026_12_BAL_HOU",
         "team": "HOU",
-        "opponent": "IND"
+        "opponent": "BAL"
       },
       "teams": [
         "HOU"
@@ -8205,7 +7539,7 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 65,
+          "length": 66,
           "rank": 91,
           "tied": true,
           "record": 274,
@@ -8290,8 +7624,8 @@
             ]
           },
           "next": {
-            "rank": 91,
-            "tied": false
+            "rank": 87,
+            "tied": true
           },
           "lowerBound": false
         },
@@ -8299,7 +7633,7 @@
           "scope": "HOU",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 65,
+          "length": 66,
           "rank": 2,
           "tied": false,
           "record": 110,
@@ -8352,7 +7686,7 @@
       "id": "00-0037239:2022_01_NO_ATL",
       "playerId": "00-0037239",
       "name": "Chris Olave",
-      "length": 65,
+      "length": 66,
       "start": {
         "date": "2022-09-11",
         "season": 2022,
@@ -8361,11 +7695,11 @@
         "opponent": "ATL"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_NO_CHI",
+        "game": "2026_12_NO_CIN",
         "team": "NO",
-        "opponent": "CHI"
+        "opponent": "CIN"
       },
       "teams": [
         "NO"
@@ -8382,7 +7716,7 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 65,
+          "length": 66,
           "rank": 91,
           "tied": true,
           "record": 274,
@@ -8467,8 +7801,8 @@
             ]
           },
           "next": {
-            "rank": 91,
-            "tied": false
+            "rank": 87,
+            "tied": true
           },
           "lowerBound": false
         },
@@ -8476,7 +7810,7 @@
           "scope": "NO",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 65,
+          "length": 66,
           "rank": 3,
           "tied": false,
           "record": 81,
@@ -8497,7 +7831,7 @@
             }
           ],
           "nextHigher": {
-            "length": 71,
+            "length": 72,
             "rank": 2,
             "holders": [
               {
@@ -8507,7 +7841,7 @@
                   "NO"
                 ],
                 "opponent": null,
-                "length": 71,
+                "length": 72,
                 "firstSeason": 2021,
                 "lastSeason": 2026,
                 "years": "2021–2026",
@@ -8529,7 +7863,7 @@
       "id": "00-0033280:2022_01_CLE_CAR",
       "playerId": "00-0033280",
       "name": "Christian McCaffrey",
-      "length": 64,
+      "length": 65,
       "start": {
         "date": "2022-09-11",
         "season": 2022,
@@ -8538,11 +7872,11 @@
         "opponent": "CLE"
       },
       "last": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_11_MIN_SF",
+        "game": "2026_12_SEA_SF",
         "team": "SF",
-        "opponent": "MIN"
+        "opponent": "SEA"
       },
       "teams": [
         "CAR",
@@ -8560,8 +7894,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 64,
-          "rank": 97,
+          "length": 65,
+          "rank": 93,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -8582,23 +7916,9 @@
             }
           ],
           "nextHigher": {
-            "length": 65,
+            "length": 66,
             "rank": 91,
             "holders": [
-              {
-                "id": "00-0021547:2012_03_ATL_SD",
-                "name": "Antonio Gates",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 65,
-                "firstSeason": 2012,
-                "lastSeason": 2016,
-                "years": "2012–2016",
-                "active": false,
-                "lowerBound": true
-              },
               {
                 "id": "00-0037239:2022_01_NO_ATL",
                 "name": "Chris Olave",
@@ -8606,56 +7926,11 @@
                   "NO"
                 ],
                 "opponent": null,
-                "length": 65,
+                "length": 66,
                 "firstSeason": 2022,
                 "lastSeason": 2026,
                 "years": "2022–2026",
                 "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0035216:2020_05_PHI_PIT",
-                "name": "Diontae Johnson",
-                "teams": [
-                  "PIT",
-                  "CAR"
-                ],
-                "opponent": null,
-                "length": 65,
-                "firstSeason": 2020,
-                "lastSeason": 2024,
-                "years": "2020–2024",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0031408:2015_03_TB_HOU",
-                "name": "Mike Evans",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": null,
-                "length": 65,
-                "firstSeason": 2015,
-                "lastSeason": 2019,
-                "years": "2015–2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0029632:2015_14_PIT_CIN",
-                "name": "Mohamed Sanu",
-                "teams": [
-                  "CIN",
-                  "ATL",
-                  "NE"
-                ],
-                "opponent": null,
-                "length": 65,
-                "firstSeason": 2015,
-                "lastSeason": 2019,
-                "years": "2015–2019",
-                "active": false,
                 "lowerBound": false
               },
               {
@@ -8665,7 +7940,7 @@
                   "HOU"
                 ],
                 "opponent": null,
-                "length": 65,
+                "length": 66,
                 "firstSeason": 2021,
                 "lastSeason": 2026,
                 "years": "2021–2026",
@@ -8684,9 +7959,9 @@
           "scope": "SF",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 58,
+          "length": 59,
           "rank": 2,
-          "tied": true,
+          "tied": false,
           "record": 114,
           "recordHolders": [
             {
@@ -8797,7 +8072,7 @@
           ],
           "nextHigher": {
             "length": 64,
-            "rank": 97,
+            "rank": 98,
             "holders": [
               {
                 "id": "00-0032009:2016_01_TB_ATL",
@@ -8812,21 +8087,6 @@
                 "lastSeason": 2020,
                 "years": "2016–2020",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0033280:2022_01_CLE_CAR",
-                "name": "Christian McCaffrey",
-                "teams": [
-                  "CAR",
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 64,
-                "firstSeason": 2022,
-                "lastSeason": 2026,
-                "years": "2022–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -8921,7 +8181,7 @@
             ]
           },
           "next": {
-            "rank": 97,
+            "rank": 98,
             "tied": true
           },
           "lowerBound": false
@@ -9011,7 +8271,7 @@
       "id": "00-0038543:2023_01_LA_SEA",
       "playerId": "00-0038543",
       "name": "Jaxon Smith-Njigba",
-      "length": 61,
+      "length": 62,
       "start": {
         "date": "2023-09-10",
         "season": 2023,
@@ -9020,11 +8280,11 @@
         "opponent": "LA"
       },
       "last": {
-        "date": "2026-11-15",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_10_SEA_LV",
+        "game": "2026_12_SEA_SF",
         "team": "SEA",
-        "opponent": "LV"
+        "opponent": "SF"
       },
       "teams": [
         "SEA"
@@ -9041,8 +8301,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 61,
-          "rank": 110,
+          "length": 62,
+          "rank": 108,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -9063,42 +8323,58 @@
             }
           ],
           "nextHigher": {
-            "length": 62,
-            "rank": 108,
+            "length": 63,
+            "rank": 105,
             "holders": [
               {
-                "id": "00-0022084:2013_01_GB_SF",
-                "name": "Anquan Boldin",
+                "id": "00-0033699:2021_02_DAL_LAC",
+                "name": "Austin Ekeler",
                 "teams": [
-                  "SF",
-                  "DET"
+                  "LAC",
+                  "WAS"
                 ],
                 "opponent": null,
-                "length": 62,
-                "firstSeason": 2013,
-                "lastSeason": 2016,
-                "years": "2013–2016",
+                "length": 63,
+                "firstSeason": 2021,
+                "lastSeason": 2026,
+                "years": "2021–2026",
                 "active": false,
-                "lowerBound": true
+                "lowerBound": false
               },
               {
-                "id": "00-0002099:2000_01_DEN_STL",
-                "name": "Isaac Bruce",
+                "id": "00-0027061:2016_01_GB_JAX",
+                "name": "Jared Cook",
                 "teams": [
-                  "LA"
+                  "GB",
+                  "LV",
+                  "NO"
                 ],
                 "opponent": null,
-                "length": 62,
-                "firstSeason": 2000,
-                "lastSeason": 2003,
-                "years": "2000–2003",
+                "length": 63,
+                "firstSeason": 2016,
+                "lastSeason": 2020,
+                "years": "2016–2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0020536:2001_01_WAS_SD",
+                "name": "LaDainian Tomlinson",
+                "teams": [
+                  "LAC"
+                ],
+                "opponent": null,
+                "length": 63,
+                "firstSeason": 2001,
+                "lastSeason": 2004,
+                "years": "2001–2004",
                 "active": false,
                 "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 108,
+            "rank": 105,
             "tied": true
           },
           "lowerBound": false
@@ -9107,7 +8383,7 @@
           "scope": "SEA",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 61,
+          "length": 62,
           "rank": 5,
           "tied": false,
           "record": 177,
@@ -10161,7 +9437,7 @@
       "id": "00-0037238:2023_02_GB_ATL",
       "playerId": "00-0037238",
       "name": "Drake London",
-      "length": 54,
+      "length": 55,
       "start": {
         "date": "2023-09-17",
         "season": 2023,
@@ -10170,11 +9446,11 @@
         "opponent": "GB"
       },
       "last": {
-        "date": "2026-11-15",
+        "date": "2026-11-29",
         "season": 2026,
-        "game": "2026_10_KC_ATL",
+        "game": "2026_12_ATL_MIN",
         "team": "ATL",
-        "opponent": "KC"
+        "opponent": "MIN"
       },
       "teams": [
         "ATL"
@@ -10191,8 +9467,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 54,
-          "rank": 134,
+          "length": 55,
+          "rank": 130,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -10213,70 +9489,55 @@
             }
           ],
           "nextHigher": {
-            "length": 55,
-            "rank": 130,
+            "length": 56,
+            "rank": 127,
             "holders": [
               {
-                "id": "00-0030085:2016_06_PIT_MIA",
-                "name": "Kenny Stills",
+                "id": "00-0036261:2021_02_SF_PHI",
+                "name": "Brandon Aiyuk",
                 "teams": [
-                  "MIA",
-                  "HOU"
+                  "SF"
                 ],
                 "opponent": null,
-                "length": 55,
-                "firstSeason": 2016,
-                "lastSeason": 2019,
-                "years": "2016–2019",
+                "length": 56,
+                "firstSeason": 2021,
+                "lastSeason": 2024,
+                "years": "2021–2024",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0034983:2019_01_DEN_OAK",
+                "name": "Hunter Renfrow",
+                "teams": [
+                  "LV"
+                ],
+                "opponent": null,
+                "length": 56,
+                "firstSeason": 2019,
+                "lastSeason": 2022,
+                "years": "2019–2022",
                 "active": false,
                 "lowerBound": false
               },
               {
-                "id": "00-0034753:2018_15_TB_BAL",
-                "name": "Mark Andrews",
+                "id": "00-0039064:2023_01_HOU_BAL",
+                "name": "Zay Flowers",
                 "teams": [
                   "BAL"
                 ],
                 "opponent": null,
-                "length": 55,
-                "firstSeason": 2018,
-                "lastSeason": 2022,
-                "years": "2018–2022",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0020525:2001_01_WAS_SD",
-                "name": "Rod Gardner",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 55,
-                "firstSeason": 2001,
-                "lastSeason": 2004,
-                "years": "2001–2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027265:2011_02_STL_NYG",
-                "name": "Victor Cruz",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 55,
-                "firstSeason": 2011,
-                "lastSeason": 2016,
-                "years": "2011–2016",
+                "length": 56,
+                "firstSeason": 2023,
+                "lastSeason": 2026,
+                "years": "2023–2026",
                 "active": false,
                 "lowerBound": false
               }
             ]
           },
           "next": {
-            "rank": 130,
+            "rank": 127,
             "tied": true
           },
           "lowerBound": false
@@ -10285,7 +9546,7 @@
           "scope": "ATL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 54,
+          "length": 55,
           "rank": 4,
           "tied": false,
           "record": 128,
@@ -10391,7 +9652,7 @@
           ],
           "nextHigher": {
             "length": 54,
-            "rank": 134,
+            "rank": 135,
             "holders": [
               {
                 "id": "00-0033906:2017_01_NO_MIN",
@@ -10405,20 +9666,6 @@
                 "lastSeason": 2020,
                 "years": "2017–2020",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0037238:2023_02_GB_ATL",
-                "name": "Drake London",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": null,
-                "length": 54,
-                "firstSeason": 2023,
-                "lastSeason": 2026,
-                "years": "2023–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -10438,7 +9685,7 @@
             ]
           },
           "next": {
-            "rank": 134,
+            "rank": 135,
             "tied": true
           },
           "lowerBound": false
@@ -11270,7 +10517,7 @@
       "value": 192,
       "action": "Extended from 191 to 192 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_02_IND_KC",
@@ -11292,7 +10539,7 @@
       "value": 193,
       "action": "Extended from 192 to 193 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_03_KC_MIA",
@@ -11314,7 +10561,7 @@
       "value": 194,
       "action": "Extended from 193 to 194 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_04_KC_LV",
@@ -11336,7 +10583,7 @@
       "value": 195,
       "action": "Extended from 194 to 195 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_06_LAC_KC",
@@ -11358,7 +10605,7 @@
       "value": 196,
       "action": "Extended from 195 to 196 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_07_KC_SEA",
@@ -11380,7 +10627,7 @@
       "value": 197,
       "action": "Extended from 196 to 197 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_08_KC_DEN",
@@ -11402,7 +10649,7 @@
       "value": 198,
       "action": "Extended from 197 to 198 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_09_NYJ_KC",
@@ -11424,7 +10671,7 @@
       "value": 199,
       "action": "Extended from 198 to 199 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_10_KC_ATL",
@@ -11446,7 +10693,7 @@
       "value": 200,
       "action": "Extended from 199 to 200 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_11_ARI_KC",
@@ -11468,7 +10715,7 @@
       "value": 201,
       "action": "Extended from 200 to 201 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_12_KC_BUF",
@@ -11490,7 +10737,7 @@
       "value": 202,
       "action": "Extended from 201 to 202 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_01_WAS_PHI",
@@ -11512,7 +10759,7 @@
       "value": 162,
       "action": "Extended from 161 to 162 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_02_WAS_DAL",
@@ -11534,7 +10781,7 @@
       "value": 163,
       "action": "Extended from 162 to 163 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_03_SEA_WAS",
@@ -11556,7 +10803,7 @@
       "value": 164,
       "action": "Extended from 163 to 164 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_04_IND_WAS",
@@ -11578,7 +10825,7 @@
       "value": 165,
       "action": "Extended from 164 to 165 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_06_WAS_SF",
@@ -11600,7 +10847,7 @@
       "value": 166,
       "action": "Extended from 165 to 166 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_08_PHI_WAS",
@@ -11622,7 +10869,7 @@
       "value": 167,
       "action": "Extended from 166 to 167 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_09_LA_WAS",
@@ -11644,7 +10891,7 @@
       "value": 168,
       "action": "Extended from 167 to 168 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_10_WAS_NYG",
@@ -11666,7 +10913,7 @@
       "value": 169,
       "action": "Extended from 168 to 169 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_11_CIN_WAS",
@@ -11688,7 +10935,29 @@
       "value": 170,
       "action": "Extended from 169 to 170 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0031588:2015_04_MIN_DEN:2026_12_WAS_ARI",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "WAS",
+      "title": "Stefon Diggs: 171 straight appearances with a catch",
+      "detail": "Run began 2015-10-04. Length after this game: 171.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_WAS_ARI",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 170,
+      "after": 171,
+      "value": 171,
+      "action": "Extended from 170 to 171 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_01_SF_LA",
@@ -11710,7 +10979,7 @@
       "value": 160,
       "action": "Extended from 159 to 160 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_02_NYG_LA",
@@ -11732,7 +11001,7 @@
       "value": 161,
       "action": "Extended from 160 to 161 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_03_LA_DEN",
@@ -11754,7 +11023,7 @@
       "value": 162,
       "action": "Extended from 161 to 162 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_04_LA_PHI",
@@ -11776,7 +11045,7 @@
       "value": 163,
       "action": "Extended from 162 to 163 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_05_BUF_LA",
@@ -11798,7 +11067,7 @@
       "value": 164,
       "action": "Extended from 163 to 164 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_06_ARI_LA",
@@ -11820,7 +11089,7 @@
       "value": 165,
       "action": "Extended from 164 to 165 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_01_BAL_IND",
@@ -11842,7 +11111,7 @@
       "value": 104,
       "action": "Extended from 103 to 104 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_02_IND_KC",
@@ -11864,7 +11133,7 @@
       "value": 105,
       "action": "Extended from 104 to 105 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_03_HOU_IND",
@@ -11886,7 +11155,7 @@
       "value": 106,
       "action": "Extended from 105 to 106 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_05_IND_PIT",
@@ -11908,7 +11177,7 @@
       "value": 107,
       "action": "Extended from 106 to 107 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_06_TEN_IND",
@@ -11930,7 +11199,7 @@
       "value": 108,
       "action": "Extended from 107 to 108 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_07_IND_MIN",
@@ -11952,7 +11221,7 @@
       "value": 109,
       "action": "Extended from 108 to 109 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_08_IND_JAX",
@@ -11974,7 +11243,7 @@
       "value": 110,
       "action": "Extended from 109 to 110 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_09_DAL_IND",
@@ -11996,7 +11265,7 @@
       "value": 111,
       "action": "Extended from 110 to 111 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_10_SF_DAL",
@@ -12018,7 +11287,7 @@
       "value": 112,
       "action": "Extended from 111 to 112 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_11_MIN_SF",
@@ -12040,7 +11309,29 @@
       "value": 113,
       "action": "Extended from 112 to 113 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0030279:2018_16_BAL_LAC:2026_12_SEA_SF",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "SF",
+      "title": "Keenan Allen: 114 straight appearances with a catch",
+      "detail": "Run began 2018-12-22. Length after this game: 114.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_SEA_SF",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 113,
+      "after": 114,
+      "value": 114,
+      "action": "Extended from 113 to 114 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_01_ATL_PIT",
@@ -12062,7 +11353,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_02_PIT_NE",
@@ -12084,7 +11375,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_03_CIN_PIT",
@@ -12106,7 +11397,7 @@
       "value": 100,
       "action": "Extended from 99 to 100 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_04_PIT_CLE",
@@ -12128,7 +11419,7 @@
       "value": 101,
       "action": "Extended from 100 to 101 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_05_IND_PIT",
@@ -12150,7 +11441,7 @@
       "value": 102,
       "action": "Extended from 101 to 102 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_06_PIT_TB",
@@ -12172,7 +11463,7 @@
       "value": 103,
       "action": "Extended from 102 to 103 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_07_PIT_NO",
@@ -12194,7 +11485,7 @@
       "value": 104,
       "action": "Extended from 103 to 104 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_08_CLE_PIT",
@@ -12216,7 +11507,7 @@
       "value": 105,
       "action": "Extended from 104 to 105 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_10_PIT_CIN",
@@ -12238,7 +11529,7 @@
       "value": 106,
       "action": "Extended from 105 to 106 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_11_PIT_PHI",
@@ -12260,7 +11551,7 @@
       "value": 107,
       "action": "Extended from 106 to 107 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_12_DEN_PIT",
@@ -12282,7 +11573,7 @@
       "value": 108,
       "action": "Extended from 107 to 108 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_01_GB_MIN",
@@ -12304,7 +11595,7 @@
       "value": 95,
       "action": "Extended from 94 to 95 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_02_MIN_CHI",
@@ -12326,7 +11617,7 @@
       "value": 96,
       "action": "Extended from 95 to 96 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_03_MIN_TB",
@@ -12348,7 +11639,7 @@
       "value": 97,
       "action": "Extended from 96 to 97 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_05_MIN_NO",
@@ -12370,7 +11661,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_07_IND_MIN",
@@ -12392,7 +11683,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_08_MIN_DET",
@@ -12414,7 +11705,7 @@
       "value": 100,
       "action": "Extended from 99 to 100 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_09_BUF_MIN",
@@ -12436,7 +11727,7 @@
       "value": 101,
       "action": "Extended from 100 to 101 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_10_MIN_GB",
@@ -12458,7 +11749,7 @@
       "value": 102,
       "action": "Extended from 101 to 102 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_11_MIN_SF",
@@ -12480,7 +11771,29 @@
       "value": 103,
       "action": "Extended from 102 to 103 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0036322:2020_01_GB_MIN:2026_12_ATL_MIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "MIN",
+      "title": "Justin Jefferson: 104 straight appearances with a catch",
+      "detail": "Run began 2020-09-13. Length after this game: 104.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_ATL_MIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 103,
+      "after": 104,
+      "value": 104,
+      "action": "Extended from 103 to 104 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_01_ATL_PIT",
@@ -12502,7 +11815,7 @@
       "value": 96,
       "action": "Extended from 95 to 96 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_03_CIN_PIT",
@@ -12524,7 +11837,7 @@
       "value": 97,
       "action": "Extended from 96 to 97 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_04_PIT_CLE",
@@ -12546,7 +11859,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_12_DEN_PIT",
@@ -12568,7 +11881,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_01_TB_CIN",
@@ -12590,7 +11903,7 @@
       "value": 79,
       "action": "Extended from 78 to 79 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_02_CIN_HOU",
@@ -12612,7 +11925,7 @@
       "value": 80,
       "action": "Extended from 79 to 80 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_03_CIN_PIT",
@@ -12634,7 +11947,7 @@
       "value": 81,
       "action": "Extended from 80 to 81 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_04_JAX_CIN",
@@ -12656,7 +11969,7 @@
       "value": 82,
       "action": "Extended from 81 to 82 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_05_CIN_MIA",
@@ -12678,7 +11991,7 @@
       "value": 83,
       "action": "Extended from 82 to 83 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_07_CIN_BAL",
@@ -12700,7 +12013,7 @@
       "value": 84,
       "action": "Extended from 83 to 84 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_08_TEN_CIN",
@@ -12722,7 +12035,7 @@
       "value": 85,
       "action": "Extended from 84 to 85 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_09_CIN_ATL",
@@ -12744,7 +12057,7 @@
       "value": 86,
       "action": "Extended from 85 to 86 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_10_PIT_CIN",
@@ -12766,7 +12079,7 @@
       "value": 87,
       "action": "Extended from 86 to 87 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_11_CIN_WAS",
@@ -12788,7 +12101,29 @@
       "value": 88,
       "action": "Extended from 87 to 88 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0036900:2021_01_MIN_CIN:2026_12_NO_CIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "CIN",
+      "title": "Ja'Marr Chase: 89 straight appearances with a catch",
+      "detail": "Run began 2021-09-12. Length after this game: 89.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_NO_CIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 88,
+      "after": 89,
+      "value": 89,
+      "action": "Extended from 88 to 89 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_01_NE_SEA",
@@ -12810,7 +12145,7 @@
       "value": 73,
       "action": "Extended from 72 to 73 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_06_NYJ_NE",
@@ -12832,7 +12167,7 @@
       "value": 74,
       "action": "Extended from 73 to 74 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_07_NE_CHI",
@@ -12854,7 +12189,7 @@
       "value": 75,
       "action": "Extended from 74 to 75 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_10_NE_DET",
@@ -12876,7 +12211,7 @@
       "value": 76,
       "action": "Extended from 75 to 76 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_01_CLE_JAX",
@@ -12898,7 +12233,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_02_JAX_DEN",
@@ -12920,7 +12255,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_03_NE_JAX",
@@ -12942,7 +12277,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_04_JAX_CIN",
@@ -12964,7 +12299,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_05_PHI_JAX",
@@ -12986,7 +12321,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_06_HOU_JAX",
@@ -13008,7 +12343,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_08_IND_JAX",
@@ -13030,7 +12365,7 @@
       "value": 72,
       "action": "Extended from 71 to 72 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_09_JAX_BAL",
@@ -13052,7 +12387,7 @@
       "value": 73,
       "action": "Extended from 72 to 73 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_10_JAX_TEN",
@@ -13074,7 +12409,7 @@
       "value": 74,
       "action": "Extended from 73 to 74 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_11_JAX_NYG",
@@ -13096,7 +12431,29 @@
       "value": 75,
       "action": "Extended from 74 to 75 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0034960:2021_15_NE_IND:2026_12_TEN_JAX",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "JAX",
+      "title": "Jakobi Meyers: 76 straight appearances with a catch",
+      "detail": "Run began 2021-12-18. Length after this game: 76.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_TEN_JAX",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 75,
+      "after": 76,
+      "value": 76,
+      "action": "Extended from 75 to 76 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_02_NO_BAL",
@@ -13118,7 +12475,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_03_LV_NO",
@@ -13140,7 +12497,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_04_ATL_NO",
@@ -13162,7 +12519,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_05_MIN_NO",
@@ -13184,7 +12541,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_06_NO_NYG",
@@ -13206,7 +12563,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_07_PIT_NO",
@@ -13228,7 +12585,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_09_CLE_NO",
@@ -13250,7 +12607,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_10_CAR_NO",
@@ -13272,7 +12629,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_11_NO_CHI",
@@ -13294,7 +12651,29 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0033906:2021_05_NO_WAS:2026_12_NO_CIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "NO",
+      "title": "Alvin Kamara: 72 straight appearances with a catch",
+      "detail": "Run began 2021-10-10. Length after this game: 72.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_NO_CIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 71,
+      "after": 72,
+      "value": 72,
+      "action": "Extended from 71 to 72 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_01_BUF_HOU",
@@ -13316,7 +12695,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_02_CIN_HOU",
@@ -13338,7 +12717,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_03_HOU_IND",
@@ -13360,7 +12739,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_04_DAL_HOU",
@@ -13382,7 +12761,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_05_HOU_TEN",
@@ -13404,7 +12783,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_06_HOU_JAX",
@@ -13426,7 +12805,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_07_NYG_HOU",
@@ -13448,7 +12827,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_09_HOU_LAC",
@@ -13470,7 +12849,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_10_HOU_CLE",
@@ -13492,7 +12871,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_11_IND_HOU",
@@ -13514,7 +12893,29 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0034383:2022_07_DET_DAL:2026_12_BAL_HOU",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "HOU",
+      "title": "Dalton Schultz: 71 straight appearances with a catch",
+      "detail": "Run began 2022-10-23. Length after this game: 71.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_BAL_HOU",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 70,
+      "after": 71,
+      "value": 71,
+      "action": "Extended from 70 to 71 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_01_GB_MIN",
@@ -13536,7 +12937,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_02_MIN_CHI",
@@ -13558,7 +12959,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_03_MIN_TB",
@@ -13580,7 +12981,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_04_MIA_MIN",
@@ -13602,7 +13003,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_05_MIN_NO",
@@ -13624,7 +13025,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_07_IND_MIN",
@@ -13646,7 +13047,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_08_MIN_DET",
@@ -13668,7 +13069,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_09_BUF_MIN",
@@ -13690,7 +13091,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_11_MIN_SF",
@@ -13712,7 +13113,29 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0035229:2021_11_DET_CLE:2026_12_ATL_MIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "MIN",
+      "title": "T.J. Hockenson: 70 straight appearances with a catch",
+      "detail": "Run began 2021-11-21. Length after this game: 70.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_ATL_MIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 69,
+      "after": 70,
+      "value": 70,
+      "action": "Extended from 69 to 70 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_01_ARI_LAC",
@@ -13734,7 +13157,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_02_SEA_ARI",
@@ -13756,7 +13179,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_03_ARI_SF",
@@ -13778,7 +13201,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_04_ARI_NYG",
@@ -13800,7 +13223,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_05_DET_ARI",
@@ -13822,7 +13245,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_06_ARI_LA",
@@ -13844,7 +13267,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_07_DEN_ARI",
@@ -13866,7 +13289,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_08_ARI_DAL",
@@ -13888,7 +13311,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_09_ARI_SEA",
@@ -13910,7 +13333,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_10_LA_ARI",
@@ -13932,7 +13355,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_11_ARI_KC",
@@ -13954,7 +13377,29 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0037744:2022_10_ARI_LA:2026_12_WAS_ARI",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "ARI",
+      "title": "Trey McBride: 70 straight appearances with a catch",
+      "detail": "Run began 2022-11-13. Length after this game: 70.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_WAS_ARI",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 69,
+      "after": 70,
+      "value": 70,
+      "action": "Extended from 69 to 70 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_01_WAS_PHI",
@@ -13976,7 +13421,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_02_PHI_TEN",
@@ -13998,7 +13443,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_03_PHI_CHI",
@@ -14020,7 +13465,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_06_CAR_PHI",
@@ -14042,7 +13487,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_11_PIT_PHI",
@@ -14064,7 +13509,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_12_PHI_DAL",
@@ -14086,7 +13531,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_01_BUF_HOU",
@@ -14108,7 +13553,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_04_DAL_HOU",
@@ -14130,7 +13575,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_05_HOU_TEN",
@@ -14152,7 +13597,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_06_HOU_JAX",
@@ -14174,7 +13619,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_07_NYG_HOU",
@@ -14196,7 +13641,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_09_HOU_LAC",
@@ -14218,7 +13663,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_10_HOU_CLE",
@@ -14240,7 +13685,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_11_IND_HOU",
@@ -14262,7 +13707,29 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0036554:2021_14_SEA_HOU:2026_12_BAL_HOU",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "HOU",
+      "title": "Nico Collins: 66 straight appearances with a catch",
+      "detail": "Run began 2021-12-12. Length after this game: 66.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_BAL_HOU",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 65,
+      "after": 66,
+      "value": 66,
+      "action": "Extended from 65 to 66 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_01_NO_DET",
@@ -14284,7 +13751,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_02_NO_BAL",
@@ -14306,7 +13773,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_03_LV_NO",
@@ -14328,7 +13795,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_04_ATL_NO",
@@ -14350,7 +13817,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_05_MIN_NO",
@@ -14372,7 +13839,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_06_NO_NYG",
@@ -14394,7 +13861,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_07_PIT_NO",
@@ -14416,7 +13883,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_09_CLE_NO",
@@ -14438,7 +13905,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_10_CAR_NO",
@@ -14460,7 +13927,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_11_NO_CHI",
@@ -14482,7 +13949,29 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0037239:2022_01_NO_ATL:2026_12_NO_CIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "NO",
+      "title": "Chris Olave: 66 straight appearances with a catch",
+      "detail": "Run began 2022-09-11. Length after this game: 66.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_NO_CIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 65,
+      "after": 66,
+      "value": 66,
+      "action": "Extended from 65 to 66 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_01_SF_LA",
@@ -14504,7 +13993,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_02_MIA_SF",
@@ -14526,7 +14015,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_03_ARI_SF",
@@ -14548,7 +14037,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_04_DEN_SF",
@@ -14570,7 +14059,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_05_SF_SEA",
@@ -14592,7 +14081,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_06_WAS_SF",
@@ -14614,7 +14103,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_07_SF_ATL",
@@ -14636,7 +14125,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_09_LV_SF",
@@ -14658,7 +14147,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_10_SF_DAL",
@@ -14680,7 +14169,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_11_MIN_SF",
@@ -14702,7 +14191,29 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0033280:2022_01_CLE_CAR:2026_12_SEA_SF",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "SF",
+      "title": "Christian McCaffrey: 65 straight appearances with a catch",
+      "detail": "Run began 2022-09-11. Length after this game: 65.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_SEA_SF",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 64,
+      "after": 65,
+      "value": 65,
+      "action": "Extended from 64 to 65 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_04_IND_WAS",
@@ -14724,7 +14235,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_05_NYG_WAS",
@@ -14746,7 +14257,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_06_WAS_SF",
@@ -14768,7 +14279,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_08_PHI_WAS",
@@ -14790,7 +14301,7 @@
       "value": 63,
       "action": "A zero-catch appearance ended the run at 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_01_NE_SEA",
@@ -14812,7 +14323,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_02_SEA_ARI",
@@ -14834,7 +14345,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_03_SEA_WAS",
@@ -14856,7 +14367,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_04_LAC_SEA",
@@ -14878,7 +14389,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_05_SF_SEA",
@@ -14900,7 +14411,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_06_SEA_DEN",
@@ -14922,7 +14433,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_07_KC_SEA",
@@ -14944,7 +14455,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_08_CHI_SEA",
@@ -14966,7 +14477,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_09_ARI_SEA",
@@ -14988,7 +14499,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_10_SEA_LV",
@@ -15010,7 +14521,29 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0038543:2023_01_LA_SEA:2026_12_SEA_SF",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "SEA",
+      "title": "Jaxon Smith-Njigba: 62 straight appearances with a catch",
+      "detail": "Run began 2023-09-10. Length after this game: 62.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_SEA_SF",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 61,
+      "after": 62,
+      "value": 62,
+      "action": "Extended from 61 to 62 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_03_HOU_IND",
@@ -15032,7 +14565,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_04_IND_WAS",
@@ -15054,7 +14587,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_05_IND_PIT",
@@ -15076,7 +14609,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_06_TEN_IND",
@@ -15098,7 +14631,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_07_IND_MIN",
@@ -15120,7 +14653,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_08_IND_JAX",
@@ -15142,7 +14675,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_09_DAL_IND",
@@ -15164,7 +14697,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_10_KC_ATL",
@@ -15186,7 +14719,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_11_ARI_KC",
@@ -15208,7 +14741,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_12_KC_BUF",
@@ -15230,7 +14763,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_01_BAL_IND",
@@ -15252,7 +14785,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_03_BAL_DAL",
@@ -15274,7 +14807,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_04_TEN_BAL",
@@ -15296,7 +14829,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_05_BAL_ATL",
@@ -15318,7 +14851,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_06_BAL_CLE",
@@ -15340,7 +14873,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_07_CIN_BAL",
@@ -15362,7 +14895,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_08_BAL_BUF",
@@ -15384,7 +14917,7 @@
       "value": 56,
       "action": "A zero-catch appearance ended the run at 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_06_CHI_ATL",
@@ -15406,7 +14939,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_07_SF_ATL",
@@ -15428,7 +14961,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_08_ATL_TB",
@@ -15450,7 +14983,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_09_CIN_ATL",
@@ -15472,7 +15005,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_10_KC_ATL",
@@ -15494,7 +15027,29 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
+    },
+    {
+      "id": "00-0037238:2023_02_GB_ATL:2026_12_ATL_MIN",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "ATL",
+      "title": "Drake London: 55 straight appearances with a catch",
+      "detail": "Run began 2023-09-17. Length after this game: 55.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_12_ATL_MIN",
+      "date": "2026-11-29",
+      "season": 2026,
+      "week": 12,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 54,
+      "after": 55,
+      "value": 55,
+      "action": "Extended from 54 to 55 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_09_DET_MIA",
@@ -15516,7 +15071,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_10_NE_DET",
@@ -15538,7 +15093,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_11_TB_DET",
@@ -15560,7 +15115,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_12_CHI_DET",
@@ -15582,7 +15137,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039075:2023_01_LA_SEA:2026_08_LAC_LA",
@@ -15604,7 +15159,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0039075:2023_01_LA_SEA:2026_09_LA_WAS",
@@ -15626,7 +15181,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038117:2023_09_NYG_LV:2026_08_TEN_CIN",
@@ -15648,7 +15203,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038117:2023_09_NYG_LV:2026_10_JAX_TEN",
@@ -15670,7 +15225,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038542:2023_09_MIN_ATL:2026_07_SF_ATL",
@@ -15692,7 +15247,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     },
     {
       "id": "00-0038542:2023_09_MIN_ATL:2026_08_ATL_TB",
@@ -15714,7 +15269,7 @@
       "value": 50,
       "action": "A zero-catch appearance ended the run at 50 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-11-27"
+      "sourceThrough": "2026-11-29"
     }
   ]
 }
