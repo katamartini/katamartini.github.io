@@ -621,7 +621,7 @@ grid-template-columns:1fr}
 </main><script src="dlns/model.js?v=20261126-apac"></script>
 <script src="dlns/combinations.js?v=20261022-top20"></script>
 <script src="dlns/draft-edge.js?v=2"></script>
-<script src="dlns/draft-prediction.js?v=1"></script>
+<script src="dlns/draft-prediction.js?v=2"></script>
 <script src="dlns/local-store.js?v=20261111"></script>
 <script src="dlns/github-store.js?v=20261125-remember-browser"></script>
 <script src="dlns/database.js?v=20261126-apac"></script>
@@ -2405,7 +2405,7 @@ prepareSimLeaders();
 const edge=simDraftEdge();
 simPickRanks=DLNSModel.heroPickRanks(records,sim.slots.left.picks.concat(sim.slots.right.picks),window.DLNSMatchEntry?.editingMatchId);
 const modern=DLNSModel.banCount(sim.week,sim.region)===3,admin=window.DLNSDatabase?.auth?.admin,formatMismatch=window.DLNSMatchEntry?.formatMismatch;
-const forecast=c&&!formatMismatch?simEdgeCache.predict({type:c.type,order:c.n,bans:modern?3:2,region,team:team(c.side),opponent:team(other(c.side)),pool:edge.pool,used:u}):null;
+const forecast=c&&!formatMismatch?simEdgeCache.predict({type:c.type,order:c.n,bans:modern?3:2,region,team:team(c.side),opponent:team(other(c.side)),pool:edge.pool,used:u,allyPicks:sim.slots[c.side].picks,enemyPicks:sim.slots[other(c.side)].picks}):null;
 const format=admin||region==='APAC'?'<span class="small">'+(modern?'3 bans per team':'2 bans per team')+'</span>':
 '<label><div class="label">Draft format</div><select id="simDraftFormat"><option value="'+START+'" '+(modern?'selected':'')+'>Shift '+START+'+ · 3 bans/team</option><option value="'+(START-1)+'" '+(!modern?'selected':'')+'>Through Shift '+(START-1)+' · 2 bans/team</option></select></label>';
 root.innerHTML='<div class="simControls">'+format+'<label><div class="label">Region</div><select id="simRegion" '+(window.DLNSMatchEntry?.saving?'disabled':'')+'>'+DLNSModel.regions.map(value=>'<option '+(value===region?'selected':'')+'>'+value+'</option>').join('')+'</select></label><button onclick="undoSim()">Undo</button><button onclick="resetDraft()">Reset</button><button onclick="exportDraft()">Export draft</button></div>'+

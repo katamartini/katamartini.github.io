@@ -131,6 +131,18 @@ try{
  });
  for(const hero of mid.picks)await choose(hero);
  assert.deepEqual(await readEdge(),[mid.before,100-mid.before]);
+ const expectedBan=await page.evaluate(()=>{
+   const sim=draftSimState, region=document.querySelector('#simRegion').value;
+   const next=DLNSModel.sequence(sim.first,sim.week,sim.region)[sim.step];
+   const opponent=next.side==='left'?'right':'left';
+   return DLNSDraftPrediction.build(DLNSDatabase.matches,DLNSModel)({
+     type:next.type,order:next.order,bans:DLNSModel.banCount(sim.week,sim.region),region,
+     team:sim[next.side],opponent:sim[opponent],pool:DLNSModel.heroes,used:sim.events.map(e=>e.hero),
+     allyPicks:sim.slots[next.side].picks,enemyPicks:sim.slots[opponent].picks
+   });
+ });
+ assert.ok(expectedBan);
+ assert.equal(await page.locator('.simSlot.ban.active .simPrediction').getAttribute('data-hero'),expectedBan);
  await choose(mid.ban);
  assert.deepEqual(await readEdge(),[mid.after,100-mid.after],'mid-draft ban updates the lookahead');
  await page.getByRole('button',{name:'Undo',exact:true}).click();

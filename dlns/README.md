@@ -90,3 +90,5 @@ While slots are open, the score gives 40% weight to the additional contribution 
 ## Next-slot prediction
 
 When history is available, the active pick or ban slot previews one eligible hero. The estimate uses recent historical action frequencies, emphasizing the matching slot and draft format, then adjusts for the selected region, drafting team and past meetings with the opponent. Sparse samples fall back toward wider history. The preview excludes any hero already picked or banned and, when revisiting a saved match, uses only earlier maps. It never fills a slot, alters Draft Edge, or saves match data.
+
+The forecast also favors candidates that often complete a duo or trio with already picked heroes: the acting team's picks for a pick forecast, or its opponent's picks for a ban forecast. The combo signal measures co-picking relative to baseline hero popularity, not win rate. It favors recent, regional and relevant team lineups and shrinks sparse results; duos need two historical appearances and trios need three.
