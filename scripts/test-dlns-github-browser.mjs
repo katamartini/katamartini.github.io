@@ -52,6 +52,13 @@ try{
  assert.equal(await page.locator('.simSide.right .simSlot.ban').count(),2);
  await page.locator('#simDraftFormat').selectOption('62');
  assert.equal(await page.locator('.simSide.right .simSlot.ban').count(),3);
+ const forecast=page.locator('.simPrediction');
+ await forecast.waitFor();
+ assert.equal(await forecast.count(),1);
+ assert.equal(await page.locator('.simSlot.ban.active .simPrediction').count(),1);
+ assert.match(await forecast.getAttribute('aria-label'),/^Predicted ban: /);
+ assert.equal(await forecast.locator('img').evaluate(img=>Number(getComputedStyle(img).opacity)),.32);
+ assert.deepEqual(await page.evaluate(()=>draftSimState.events),[],'a forecast does not fill anything');
  const activeBan=side=>page.locator('.simSide.'+side+' .simSlot.ban').evaluateAll(slots=>slots.findIndex(slot=>slot.classList.contains('active')));
  assert.equal(await activeBan('left'),0,'the first modern ban highlights the outer-left slot');
  await page.locator('.simHeroBtn[data-hero="Abrams"]').click();
@@ -85,7 +92,14 @@ try{
  const choose=hero=>page.locator('.simHeroBtn[data-hero="'+hero+'"]').click();
  for(const hero of plan.bans)await choose(hero);
  assert.deepEqual(await readEdge(),[50,50],'opening bans restrict the same pool for both empty teams');
+ const pickForecast=page.locator('.simSlot.pick.active .simPrediction');
+ assert.match(await pickForecast.getAttribute('aria-label'),/^Predicted pick: /);
+ assert.ok(!plan.bans.includes(await pickForecast.getAttribute('data-hero')),'banned heroes cannot be previewed');
+ assert.equal(await page.locator('.simPlayerAssignment').count(),0,'forecast is not a player assignment');
+ if(process.env.DLNS_PREDICTION_SCREENSHOT)await page.locator('.simBoard').screenshot({path:process.env.DLNS_PREDICTION_SCREENSHOT});
  await choose(plan.hero);
+ assert.equal(await page.locator('.simSlot:not(.active) .simPrediction').count(),0);
+ assert.equal(await page.evaluate(()=>draftSimState.events.at(-1).hero),plan.hero,'only the actual choice is recorded');
  assert.deepEqual(await readEdge(),[plan.expected,100-plan.expected]);
  assert.equal(await page.locator('.simDraftEdge.favored').count(),1);
  assert.match(await page.locator('[data-draft-edge="left"]').getAttribute('title'),/legal completions/);

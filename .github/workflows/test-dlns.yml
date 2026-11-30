@@ -35,6 +35,7 @@ jobs:
       - run: node scripts/test-dlns-local.mjs
       - run: node scripts/test-dlns-public-export.mjs
       - run: node scripts/test-dlns-draft-edge.mjs
+      - run: node scripts/test-dlns-draft-prediction.mjs
       - run: node .cache/dlns-tools/node_modules/playwright/cli.js install --with-deps chromium
       - run: node scripts/test-dlns-local-browser.mjs
       - run: node scripts/test-dlns-github-browser.mjs

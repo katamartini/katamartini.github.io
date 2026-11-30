@@ -621,6 +621,7 @@ grid-template-columns:1fr}
 </main><script src="dlns/model.js?v=20261126-apac"></script>
 <script src="dlns/combinations.js?v=20261022-top20"></script>
 <script src="dlns/draft-edge.js?v=2"></script>
+<script src="dlns/draft-prediction.js?v=1"></script>
 <script src="dlns/local-store.js?v=20261111"></script>
 <script src="dlns/github-store.js?v=20261125-remember-browser"></script>
 <script src="dlns/database.js?v=20261126-apac"></script>
@@ -1895,6 +1896,29 @@ container-type:inline-size}
 .simSlot.active{
 outline:2px solid var(--a);
 box-shadow:0 0 0 3px rgba(125,211,252,.16)}
+.simPrediction{
+position:absolute;
+inset:0;
+display:grid;
+place-items:center}
+.simPrediction img{
+width:100%;
+height:100%;
+min-height:0;
+object-fit:cover;
+opacity:.32}
+.simPrediction b{
+position:absolute;
+bottom:3px;
+max-width:100%;
+text-align:center;
+padding:2px 3px;
+border-radius:3px;
+background:var(--p2);
+color:var(--a);
+font-size:9px;
+line-height:1}
+.simSlot.ban .simPrediction b{font-size:7px}
 .simSlot .dIcon{
 width:100%;
 height:100%;
@@ -2328,19 +2352,23 @@ function rankHTML(rank,variant,description){
 const badge=DLNSModel.heroPickBadge(rank.rank),label=hero+': '+description+' all-time pick rank '+rank.label+' ('+rank.picks+' picks); '+badge.name+' badge (ranks '+badge.minRank+'-'+badge.maxRank+')';
 return '<span class="simPickRank'+(variant?' '+variant:'')+'" data-rank-tier="'+badge.name+'" style="--sim-rank-badge:url('+esc(badge.image)+')" role="img" aria-label="'+esc(label)+'" title="'+esc(label)+'">'+rank.label+'</span>'}
 return improved?rankHTML(projected,'simPickRankProjected','projected')+rankHTML(current,'simPickRankCurrent','current'):rankHTML(current,'','current')}
-function slotHTML(side,type,i){
-const c=current(),active=c&&c.side===side&&c.type===type&&pos(side,type,filled(side,type))===i,h=sim.slots[side][type+'s'][i],portrait='<div class="simSlot '+type+' '+(active?'active':'')+'">'+(h?ih(h,type==='pick'?'dIcon':'mIcon')+(type==='pick'?simPickRankHTML(h):''):'')+'</div>';
+function simPredictionHTML(hero,type){
+if(!hero)return'';
+const label='Predicted '+type+': '+hero,src=ip(hero);
+return '<span class="simPrediction" data-hero="'+esc(hero)+'" role="img" aria-label="'+esc(label)+'" title="'+esc(label)+'">'+(src?'<img src="'+esc(src)+'" alt="" aria-hidden="true">':'<span>'+esc(hero)+'</span>')+'<b aria-hidden="true">Forecast</b></span>'}
+function slotHTML(side,type,i,forecast){
+const c=current(),active=c&&c.side===side&&c.type===type&&pos(side,type,filled(side,type))===i,h=sim.slots[side][type+'s'][i],portrait='<div class="simSlot '+type+' '+(active?'active':'')+'">'+(h?ih(h,type==='pick'?'dIcon':'mIcon')+(type==='pick'?simPickRankHTML(h):''):active?simPredictionHTML(forecast,type):'')+'</div>';
 return type==='pick'?'<div class="simPick">'+portrait+(h?'<div class="simPlayerAssignment" data-player-hero="'+esc(h)+'" data-player-side="'+side+'"></div>':'')+'</div>':portrait}
 let simEdgeCache=null;
 function simDraftEdge(){
 const before=window.DLNSMatchEntry?.editingMatchId||'';
 if(simEdgeCache?.records!==records||simEdgeCache.before!==before){
 const history=DLNSDatabase.matches;
-simEdgeCache={records,before,review:before&&history.find(match=>match.match_id===before),model:DLNSDraftEdge.train(history,DLNSModel,before)}}
+simEdgeCache={records,before,review:before&&history.find(match=>match.match_id===before),model:DLNSDraftEdge.train(history,DLNSModel,before),predict:DLNSDraftPrediction.build(history,DLNSModel,before)}}
 const {model,review}=simEdgeCache,{left,right}=sim.slots;
 const cutoff=DLNSModel.chronology(review||{week:sim.week,region:sim.region||'EU',round:'Finals',game:99});
 const pool=HEROES.filter(hero=>DLNSModel.chronology(DLNSModel.availability[hero])<=cutoff);
-return {...model.project(left.picks,right.picks,{pool,bans:left.bans.concat(right.bans)}),matches:model.matches}}
+return {...model.project(left.picks,right.picks,{pool,bans:left.bans.concat(right.bans)}),matches:model.matches,pool}}
 function simBanMeta(side,edge){
 const value=edge[side];
 const detail=edge.matches?'Draft-only estimate from '+num(edge.matches)+' completed DLNS maps. Scores heroes and same-team duos, trios and quads, favoring recent results. For open slots it adds 40% of the average remaining contribution from legal completions. Bans and opposing picks remove options; teams and player names are not scored. Not calibrated win odds.':'No completed draft history available; showing a neutral 50/50.';
@@ -2360,12 +2388,12 @@ return '<fieldset class="simSideControl"><legend>'+title+(kind==='Winner'?'<butt
 function simCenterHTML(c){
 const fillButton=window.DLNSDatabase?.auth?.admin?'<button type="button" class="simFillPlayers" id="simFillPlayers" title="Fill unassigned players from each team\'s latest picks for each hero" '+(window.DLNSMatchEntry?.saving||!sim.events.some(event=>event.type==='pick')?'disabled':'')+'>Fill players</button>':'';
 return '<section class="simCenter"><div class="simSeriesScores">'+simSeriesScore('left')+simSeriesScore('right')+'</div>'+simSideToggle('FirstPick','First pick',sim.first)+'<div><div class="label">Current turn</div><div class="simTurn">'+(c?esc(team(c.side))+'&#39;s '+(c.type==='pick'?'Pick':'Ban'):'Draft complete')+'</div><div class="muted">'+sim.step+' / '+seq().length+'</div></div>'+simSideToggle('Winner','Winner',window.DLNSMatchEntry?.winner||'')+fillButton+'</section>'}
-function sideHTML(side,edge){
-const meta=simBanMeta(side,edge),bans=sim.slots[side].bans.map((_,i)=>slotHTML(side,'ban',i)).join('');
+function sideHTML(side,edge,forecast){
+const meta=simBanMeta(side,edge),bans=sim.slots[side].bans.map((_,i)=>slotHTML(side,'ban',i,forecast)).join('');
 return '<section class="simSide '+side+'">'+
 '<div class="simTeamBar"><span class="simTeamName">'+simTeamSelect(side)+'</span><span class="simTeamMeta">'+simDraftRarity(side)+'<span class="small">'+(sim.first===side?'1st pick':'')+'</span></span></div>'+
 '<div class="simBans" style="--ban-count:'+sim.slots[side].bans.length+'">'+(side==='left'?meta+bans:bans+meta)+'</div>'+
-'<div class="simPicks">'+[0,1,2,3,4,5].map(i=>slotHTML(side,'pick',i)).join('')+'</div>'+
+'<div class="simPicks">'+[0,1,2,3,4,5].map(i=>slotHTML(side,'pick',i,forecast)).join('')+'</div>'+
 simPastDraftsHTML(side)+
 '</section>'}
 function renderSim(){
@@ -2377,13 +2405,14 @@ prepareSimLeaders();
 const edge=simDraftEdge();
 simPickRanks=DLNSModel.heroPickRanks(records,sim.slots.left.picks.concat(sim.slots.right.picks),window.DLNSMatchEntry?.editingMatchId);
 const modern=DLNSModel.banCount(sim.week,sim.region)===3,admin=window.DLNSDatabase?.auth?.admin,formatMismatch=window.DLNSMatchEntry?.formatMismatch;
+const forecast=c&&!formatMismatch?simEdgeCache.predict({type:c.type,order:c.n,bans:modern?3:2,region,team:team(c.side),opponent:team(other(c.side)),pool:edge.pool,used:u}):null;
 const format=admin||region==='APAC'?'<span class="small">'+(modern?'3 bans per team':'2 bans per team')+'</span>':
 '<label><div class="label">Draft format</div><select id="simDraftFormat"><option value="'+START+'" '+(modern?'selected':'')+'>Shift '+START+'+ · 3 bans/team</option><option value="'+(START-1)+'" '+(!modern?'selected':'')+'>Through Shift '+(START-1)+' · 2 bans/team</option></select></label>';
 root.innerHTML='<div class="simControls">'+format+'<label><div class="label">Region</div><select id="simRegion" '+(window.DLNSMatchEntry?.saving?'disabled':'')+'>'+DLNSModel.regions.map(value=>'<option '+(value===region?'selected':'')+'>'+value+'</option>').join('')+'</select></label><button onclick="undoSim()">Undo</button><button onclick="resetDraft()">Reset</button><button onclick="exportDraft()">Export draft</button></div>'+
 '<div id="simMatchEntry"></div><textarea id="simExportText" class="simExport hidden" readonly></textarea>'+
 '<div class="bar simHeroBar" style="margin-bottom:8px"><div class="title">Heroes</div>'+filterBadge+'</div>'+
 '<div class="simPool">'+HEROES.map(h=>'<button class="simHeroBtn '+(u.has(h)?'used ':'')+(simHeroFilter&&!simHeroMatches(h)?'filteredOut':'')+'" '+(u.has(h)||formatMismatch?'disabled':'')+' data-hero="'+esc(h)+'">'+ih(h)+'<span>'+esc(h)+'</span></button>').join('')+'</div>'+
-'<div class="simWorkspace"><div class="simDraftMain"><div class="simBoard">'+sideHTML('left',edge)+simCenterHTML(c)+sideHTML('right',edge)+'</div><section class="coverageStats" id="coverageStats"></section><section class="simLeaders" id="simLeaders" aria-label="Likely unseen combinations"></section></div>'+simSuggestions()+'</div>';
+'<div class="simWorkspace"><div class="simDraftMain"><div class="simBoard">'+sideHTML('left',edge,forecast)+simCenterHTML(c)+sideHTML('right',edge,forecast)+'</div><section class="coverageStats" id="coverageStats"></section><section class="simLeaders" id="simLeaders" aria-label="Likely unseen combinations"></section></div>'+simSuggestions()+'</div>';
 const selector=$('simDraftFormat');if(selector)selector.onchange=e=>{
 const week=Number(e.target.value);
 if(sim.events.length&&!window.confirm('Changing draft format clears the current draft. Continue?')){selector.value=String(modern?START:START-1);return}
