@@ -68,6 +68,40 @@ try{
  assert.equal(await activeBan('left'),1,'legacy bans still begin at the inside-left slot');
  await page.locator('#simDraftFormat').selectOption('62');
 
+ // Draft edge lives in the ban strip and reacts only to picks.
+ {
+ const readEdge=()=>page.locator('.simBans [data-draft-edge] strong').evaluateAll(labels=>labels.map(label=>parseInt(label.textContent,10)));
+ assert.deepEqual(await readEdge(),[50,50]);
+ const plan=await page.evaluate(()=>{
+   const model=DLNSDraftEdge.train(DLNSDatabase.matches,DLNSModel);
+   const hero=DLNSModel.heroes.find(name=>model.estimate([name],[]).left!==50);
+   return {hero,bans:DLNSModel.heroes.filter(name=>name!==hero).slice(0,4),expected:model.estimate([hero],[]).left};
+ });
+ assert.ok(plan.hero,'history provides at least one non-neutral hero');
+ const choose=hero=>page.locator('.simHeroBtn[data-hero="'+hero+'"]').click();
+ for(const hero of plan.bans)await choose(hero);
+ assert.deepEqual(await readEdge(),[50,50],'bans do not count as picks');
+ await choose(plan.hero);
+ assert.deepEqual(await readEdge(),[plan.expected,100-plan.expected]);
+ assert.equal(await page.locator('.simDraftEdge.favored').count(),1);
+ for(const width of [1440,390,320]){
+   await page.setViewportSize({width,height:900});
+   assert.ok(await page.locator('.simBans').evaluateAll(strips=>strips.every(strip=>{
+     const edge=strip.querySelector('.simDraftEdge').getBoundingClientRect();
+     const bounds=strip.getBoundingClientRect();
+     return edge.width>0 && edge.left>=bounds.left && edge.right<=bounds.right &&
+       [...strip.querySelectorAll('.simSlot')].every(slot=>{
+         const ban=slot.getBoundingClientRect();
+         return edge.right<=ban.left || edge.left>=ban.right;
+       });
+   })),`draft edge fits without overlapping bans at ${width}px`);
+ }
+ await page.setViewportSize({width:1280,height:720});
+ await page.getByRole('button',{name:'Undo',exact:true}).click();
+ assert.deepEqual(await readEdge(),[50,50]);
+ await page.getByRole('button',{name:'Reset',exact:true}).click();
+ }
+
  // The Top 20 list keeps its ranking; only a same-team live combo turns green.
  const duoRow=page.locator('#simLeaders [data-size="2"] .simLeaderRow').first();
  await duoRow.waitFor();

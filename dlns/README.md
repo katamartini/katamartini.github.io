@@ -65,6 +65,7 @@ npm install --prefix .cache/dlns-tools --ignore-scripts fake-indexeddb@6.2.4 pla
 node scripts/test-dlns-github.mjs
 node scripts/test-dlns-local.mjs
 node scripts/test-dlns-public-export.mjs
+node scripts/test-dlns-draft-edge.mjs
 node scripts/test-dlns-database.mjs
 node .cache/dlns-tools/node_modules/playwright/cli.js install chromium
 node scripts/test-dlns-local-browser.mjs
@@ -79,3 +80,7 @@ To use a system Chromium, set `CHROMIUM_PATH=/usr/bin/chromium` for the browser 
 APAC keeps its own official numbering (`1-APAC-C-1` is the APAC #1 Challenger), with the three-ban draft from its first event. The EDL schedule in `model.js` records known event dates without assuming an APAC event every week. For an unlisted APAC shift, enter the match date when saving; a recorded date overrides the schedule. Older undated EU/NA history keeps its existing order. APAC #1 belongs to the same calendar week as EU/NA #63 and sorts after NA #63 but before EU #64.
 
 New Match and Autofill suggest the earliest unfinished game in the latest entered calendar week, including scheduled APAC events. Select a region on an empty draft to work in that region independently. Games 2 and 3 copy the saved Game 1 team positions for the same region, shift and round. Use the same scope in stats to distinguish all-region first appearances from regional first appearances.
+
+## Draft edge
+
+The simulator shows a complementary draft edge beside both teams' ban slots. It starts at 50/50 and updates only from locked picks, not bans, team names, or player assignments. The score compares hero and same-team duo signals fitted to completed historical maps with known winners. Older matches keep a baseline weight, and the extra weight on recent shifts halves every 12 shifts. Sparse results are pulled toward neutral. When editing a saved map the fit uses only earlier maps. These percentages describe a historical draft signal, not calibrated win odds.
