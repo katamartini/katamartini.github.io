@@ -620,7 +620,7 @@ grid-template-columns:1fr}
 </section>
 </main><script src="dlns/model.js?v=20261126-apac"></script>
 <script src="dlns/combinations.js?v=20261022-top20"></script>
-<script src="dlns/draft-edge.js?v=1"></script>
+<script src="dlns/draft-edge.js?v=2"></script>
 <script src="dlns/local-store.js?v=20261111"></script>
 <script src="dlns/github-store.js?v=20261125-remember-browser"></script>
 <script src="dlns/database.js?v=20261126-apac"></script>
@@ -2335,12 +2335,15 @@ let simEdgeCache=null;
 function simDraftEdge(){
 const before=window.DLNSMatchEntry?.editingMatchId||'';
 if(simEdgeCache?.records!==records||simEdgeCache.before!==before){
-simEdgeCache={records,before,model:DLNSDraftEdge.train(DLNSDatabase.matches,DLNSModel,before)}}
-const {model}=simEdgeCache;
-return {...model.estimate(sim.slots.left.picks,sim.slots.right.picks),matches:model.matches}}
+const history=DLNSDatabase.matches;
+simEdgeCache={records,before,review:before&&history.find(match=>match.match_id===before),model:DLNSDraftEdge.train(history,DLNSModel,before)}}
+const {model,review}=simEdgeCache,{left,right}=sim.slots;
+const cutoff=DLNSModel.chronology(review||{week:sim.week,region:sim.region||'EU',round:'Finals',game:99});
+const pool=HEROES.filter(hero=>DLNSModel.chronology(DLNSModel.availability[hero])<=cutoff);
+return {...model.project(left.picks,right.picks,{pool,bans:left.bans.concat(right.bans)}),matches:model.matches}}
 function simBanMeta(side,edge){
 const value=edge[side];
-const detail=edge.matches?'Draft-only estimate from '+num(edge.matches)+' completed DLNS maps. Uses hero and same-team duo results, with extra weight on recent shifts. Bans, teams and players are not scored. Not a calibrated win probability.':'No completed draft history available; showing a neutral 50/50.';
+const detail=edge.matches?'Draft-only estimate from '+num(edge.matches)+' completed DLNS maps. Scores heroes and same-team duos, trios and quads, favoring recent results. For open slots it adds 40% of the average remaining contribution from legal completions. Bans and opposing picks remove options; teams and player names are not scored. Not calibrated win odds.':'No completed draft history available; showing a neutral 50/50.';
 return '<div class="simBanMeta">'+simUniqueBadge(side)+'<span class="simDraftEdge'+(value>50?' favored':'')+'" data-draft-edge="'+side+'" title="'+esc(detail)+'" role="img" aria-label="'+esc(team(side)+': '+value+'% draft edge. '+detail)+'">Draft edge <strong>'+value+'%</strong></span></div>'}
 function simTeamSelect(side){
 const region=window.DLNSMatchEntry?.region||'EU',teams=DLNSModel.teamsForRegion(records,region,DLNSDatabase.teams),fallback=side==='left'?'Team 1':'Team 2';

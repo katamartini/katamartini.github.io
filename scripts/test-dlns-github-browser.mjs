@@ -68,22 +68,27 @@ try{
  assert.equal(await activeBan('left'),1,'legacy bans still begin at the inside-left slot');
  await page.locator('#simDraftFormat').selectOption('62');
 
- // Draft edge lives in the ban strip and reacts only to picks.
+ // Draft edge lives in the ban strip and accounts for legal completions.
  {
  const readEdge=()=>page.locator('.simBans [data-draft-edge] strong').evaluateAll(labels=>labels.map(label=>parseInt(label.textContent,10)));
  assert.deepEqual(await readEdge(),[50,50]);
  const plan=await page.evaluate(()=>{
    const model=DLNSDraftEdge.train(DLNSDatabase.matches,DLNSModel);
-   const hero=DLNSModel.heroes.find(name=>model.estimate([name],[]).left!==50);
-   return {hero,bans:DLNSModel.heroes.filter(name=>name!==hero).slice(0,4),expected:model.estimate([hero],[]).left};
+   const pool=DLNSModel.heroes;
+   for(const hero of pool){
+     const bans=pool.filter(name=>name!==hero).slice(0,4),expected=model.project([hero],[],{pool,bans}).left;
+     if(expected!==50)return {hero,bans,expected};
+   }
+   return null;
  });
- assert.ok(plan.hero,'history provides at least one non-neutral hero');
+ assert.ok(plan?.hero,'history provides at least one non-neutral opening pick');
  const choose=hero=>page.locator('.simHeroBtn[data-hero="'+hero+'"]').click();
  for(const hero of plan.bans)await choose(hero);
- assert.deepEqual(await readEdge(),[50,50],'bans do not count as picks');
+ assert.deepEqual(await readEdge(),[50,50],'opening bans restrict the same pool for both empty teams');
  await choose(plan.hero);
  assert.deepEqual(await readEdge(),[plan.expected,100-plan.expected]);
  assert.equal(await page.locator('.simDraftEdge.favored').count(),1);
+ assert.match(await page.locator('[data-draft-edge="left"]').getAttribute('title'),/legal completions/);
  for(const width of [1440,390,320]){
    await page.setViewportSize({width,height:900});
    assert.ok(await page.locator('.simBans').evaluateAll(strips=>strips.every(strip=>{
@@ -99,6 +104,23 @@ try{
  await page.setViewportSize({width:1280,height:720});
  await page.getByRole('button',{name:'Undo',exact:true}).click();
  assert.deepEqual(await readEdge(),[50,50]);
+ const mid=await page.evaluate(()=>{
+   const pool=DLNSModel.heroes, model=DLNSDraftEdge.train(DLNSDatabase.matches,DLNSModel);
+   const bans=draftSimState.slots.left.bans.concat(draftSimState.slots.right.bans).filter(Boolean);
+   // Keep all six picks legal even when one of the initial bans is in the first ten.
+   const picks=pool.filter(hero=>!bans.includes(hero)).slice(0,6);
+   const left=[picks[0],picks[3],picks[5]], right=[picks[1],picks[2],picks[4]];
+   const before=model.project(left,right,{pool,bans}).left;
+   const remaining=pool.filter(hero=>!bans.includes(hero)&&!picks.includes(hero));
+   const ban=remaining.find(hero=>model.project(left,right,{pool,bans:[...bans,hero]}).left!==before) || remaining[0];
+   return {picks,ban,before,after:model.project(left,right,{pool,bans:[...bans,ban]}).left};
+ });
+ for(const hero of mid.picks)await choose(hero);
+ assert.deepEqual(await readEdge(),[mid.before,100-mid.before]);
+ await choose(mid.ban);
+ assert.deepEqual(await readEdge(),[mid.after,100-mid.after],'mid-draft ban updates the lookahead');
+ await page.getByRole('button',{name:'Undo',exact:true}).click();
+ assert.deepEqual(await readEdge(),[mid.before,100-mid.before],'undo restores projected options');
  await page.getByRole('button',{name:'Reset',exact:true}).click();
  }
 

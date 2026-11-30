@@ -35,4 +35,33 @@ assert.deepEqual(fitted.estimate(duplicatePicks,right),projected);
 
 const balanced=[...newerWins,...newerWins.map((game,i)=>({...game,match_id:'loss'+i,winner:'right'}))];
 assert.deepEqual(edge.train(balanced,model).estimate(left,right),{left:50,right:50,share:.5});
-console.log('PASS draft edge: neutral, complementary, side swap, live partial picks, recency, invalid history exclusion, and no future data in review.');
+
+const logit = p => Math.log(p/(1-p));
+const close = (x,y) => assert.ok(Math.abs(x-y)<1e-10,`${x} != ${y}`);
+function isolatedCombo(fit,heroes){
+  let contribution=0;
+  for(let mask=0;mask<2**heroes.length;mask++){
+    const subset=heroes.filter((_,i)=>mask&(1<<i));
+    contribution+=(-1)**(heroes.length-subset.length)*logit(fit.estimate(subset,[]).share);
+  }
+  return contribution;
+}
+const learn=edge.train(newerWins,model), sparse=edge.train(newerWins.slice(0,2),model);
+for(const size of [3,4]){
+  assert.ok(isolatedCombo(learn,left.slice(0,size))>.001,`fit a real ${size}-hero contribution`);
+  close(isolatedCombo(sparse,left.slice(0,size)),0);
+}
+const l=left.slice(0,5),r=right.slice(0,5),candidates=[left[5],right[5],'Neutral'];
+const pool=[...l,...r,...candidates,'Yamato'];
+const withBan=learn.project(l,r,{pool,bans:['Yamato']});
+assert.notEqual(withBan.share,learn.project(l,r,{pool}).share,'removing a legal option changes the projection');
+assert.deepEqual(withBan,learn.project(l,r,{pool:candidates}),'already locked and banned heroes are not in the remaining pool');
+const scores=candidates.flatMap(a=>candidates.filter(b=>b!==a).map(b=>logit(learn.estimate([...l,a],[...r,b]).share)));
+const locked=logit(learn.estimate(l,r).share);
+close(logit(withBan.share),.60*locked+.40*scores.reduce((sum,x)=>sum+x,0)/scores.length);
+close(withBan.share+learn.project(r,l,{pool,bans:['Yamato']}).share,1);
+assert.equal(withBan.left+withBan.right,100);
+assert.deepEqual(learn.project([],[],{pool}),{left:50,right:50,share:.5});
+assert.deepEqual(learn.project(left,right,{pool}),learn.estimate(left,right),'no lookahead after the final pick');
+assert.deepEqual(learn.project(l,r,{pool:['Neutral']}),learn.estimate(l,r),'no lookahead if both teams cannot finish');
+console.log('PASS draft edge: higher-order terms and sparse-history guards, exact legal-completion average, bans, side symmetry, completed drafts, recency, and historical cutoff.');
