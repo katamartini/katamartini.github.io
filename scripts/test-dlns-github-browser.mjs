@@ -68,6 +68,39 @@ try{
  assert.equal(await activeBan('left'),1,'legacy bans still begin at the inside-left slot');
  await page.locator('#simDraftFormat').selectOption('62');
 
+ // The Top 20 list keeps its ranking; only a same-team live combo turns green.
+ const duoRow=page.locator('#simLeaders [data-size="2"] .simLeaderRow').first();
+ await duoRow.waitFor();
+ const duoKey=await duoRow.getAttribute('data-combo-key');
+ const duo=duoKey.split('|');
+ const highlighted=()=>duoRow.evaluate(row=>row.classList.contains('simComboComplete'));
+ const pick=hero=>page.locator('.simHeroBtn[data-hero="'+hero+'"]').click();
+ const undo=()=>page.getByRole('button',{name:'Undo',exact:true}).click();
+ const spare=(await page.locator('.simHeroBtn:not([disabled])').evaluateAll(buttons=>buttons.map(button=>button.dataset.hero)))
+   .filter(hero=>!duo.includes(hero)).slice(0,6);
+ assert.equal(await highlighted(),false,'an unpicked row is not green');
+ await pick(duo[0]);
+ assert.equal(await duoRow.getAttribute('data-possible'),'false','banning a member rules the combo out');
+ assert.equal(await highlighted(),false);
+ await undo();
+ for(const hero of spare.slice(0,4))await pick(hero);
+ await pick(duo[0]);
+ assert.equal(await duoRow.locator('.simPicked').count(),1,'partial combos retain the individual pick outline');
+ assert.equal(await highlighted(),false);
+ await pick(duo[1]);
+ assert.equal(await duoRow.getAttribute('data-possible'),'false','split picks cannot complete a combo');
+ assert.equal(await highlighted(),false);
+ await undo();
+ for(const hero of spare.slice(4))await pick(hero);
+ await pick(duo[1]);
+ assert.equal(await duoRow.getAttribute('data-combo-key'),duoKey,'the live combo keeps its rank');
+ assert.equal(await highlighted(),true,'two picks on the same team highlight the full row');
+ assert.match(await duoRow.getAttribute('title'),/; Picked by /);
+ assert.notEqual(await duoRow.evaluate(row=>getComputedStyle(row).backgroundColor),'rgba(0, 0, 0, 0)');
+ await undo();
+ assert.equal(await highlighted(),false,'undoing the final pick removes the highlight');
+ await page.getByRole('button',{name:'Reset',exact:true}).click();
+
  assert.equal(await page.locator('a[href*="storage=local"]').count(),0);
  assert.match(await page.locator('#simSignIn').innerText(),/Sign in with GitHub/);
  await page.locator('#simSignIn').click();

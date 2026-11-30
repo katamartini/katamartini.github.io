@@ -2018,12 +2018,14 @@ display:flex;
 align-items:center;
 gap:6px;
 min-height:42px;
-padding:8px 0;
+padding:8px 6px;
 border-top:1px solid var(--b)}
 .simLeaderRank{
 min-width:16px;
 font-size:11px;
 color:var(--m)}
+.simLeaderRow.simComboComplete .simLeaderRank{
+color:var(--t)}
 .simLeaderHeroes{
 display:flex;
 align-items:center;
@@ -2224,8 +2226,11 @@ if(stage<=5)setTimeout(step,0)}
 setTimeout(step,0)}
 function simLeaderBox(size,label,items,progress){
 return '<section class="simLeaderGroup" data-size="'+size+'"><h4>'+label+'</h4>'+(progress===null?'':'<div class="simLeaderStatus" role="status">Calculating '+progress+'%...</div>')+'<ol class="simLeaderList">'+items.map((item,index)=>{
-const status=DLNSCombinations.possibility(item.heroes,sim),picked=new Set(status.selected),available=status.possible?'Possible for '+[status.leftPossible?team('left'):'',status.rightPossible?team('right'):''].filter(Boolean).join(' or '):'Impossible for either team';
-return '<li class="simLeaderRow '+(status.possible?'':'simLeaderImpossible')+'" data-combo-key="'+esc(item.key||keyOf(item.heroes))+'" data-possible="'+status.possible+'" title="'+esc(item.heroes.join(' + ')+'; '+available+'; likelihood score '+fmt(item.total,3))+'"><span class="simLeaderRank mono">#'+(index+1)+'</span><div class="simLeaderHeroes">'+item.heroes.map(hero=>simComboHero(hero,picked.has(hero))).join('')+'</div></li>'}).join('')+'</ol>'+(!items.length&&progress===null?'<div class="small">No unseen combinations.</div>':'')+'</section>'}
+const status=DLNSCombinations.possibility(item.heroes,sim),picked=new Set(status.selected);
+// All heroes selected and still possible means they were picked by the same team.
+const complete=status.possible&&picked.size===item.heroes.length;
+const available=complete?'Picked by '+team(status.leftPossible?'left':'right'):status.possible?'Possible for '+[status.leftPossible?team('left'):'',status.rightPossible?team('right'):''].filter(Boolean).join(' or '):'Impossible for either team';
+return '<li class="simLeaderRow'+(complete?' simComboComplete':status.possible?'':' simLeaderImpossible')+'" data-combo-key="'+esc(item.key||keyOf(item.heroes))+'" data-possible="'+status.possible+'" title="'+esc(item.heroes.join(' + ')+'; '+available+'; likelihood score '+fmt(item.total,3))+'"><span class="simLeaderRank mono">#'+(index+1)+'</span><div class="simLeaderHeroes">'+item.heroes.map(hero=>simComboHero(hero,picked.has(hero))).join('')+'</div></li>'}).join('')+'</ol>'+(!items.length&&progress===null?'<div class="small">No unseen combinations.</div>':'')+'</section>'}
 function renderSimLeaders(){
 const root=$('simLeaders');if(!root)return;
 const signature=currentCoverageMaps?raritySignature(currentHeroUniverse,currentCoverageMaps,currentLikelyWeights()):'',cache=simLeaderCache?.maps===currentCoverageMaps&&simLeaderCache.signature===signature?simLeaderCache:null;
