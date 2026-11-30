@@ -45,6 +45,24 @@ assert.ok(!fs.readFileSync(new URL('../dlns/github-store.js',import.meta.url),'u
 const published=validate(JSON.parse(fs.readFileSync(new URL('../dlns/published-history.json',import.meta.url))));
 const archive=new Map(archiveSnapshot().matches.map(match=>[match.match_id,match]));
 for(const match of published.matches){
-  if(match.source==='google-sheet')assert.deepEqual(match,archive.get(match.match_id),match.match_id);
+  if(match.source!=='google-sheet')continue;
+  const baseline=archive.get(match.match_id);
+  assert.ok(baseline,match.match_id);
+  const restored=structuredClone(match);
+  let filled=0;
+  for(const [i,action] of restored.actions.entries()){
+    const prior=baseline.actions[i];
+    if(prior?.type==='pick' && !prior.player && action.player){
+      action.player=prior.player;
+      filled++;
+    }
+  }
+  if(filled){
+    assert.ok(match.revision>baseline.revision && Number.isFinite(Date.parse(match.updated_at)),match.match_id);
+    restored.revision=baseline.revision;
+    if(Object.hasOwn(baseline,'updated_at'))restored.updated_at=baseline.updated_at;
+    else delete restored.updated_at;
+  }
+  assert.deepEqual(restored,baseline,match.match_id);
 }
-console.log('PASS GitHub owner/token validation, public dataset preservation, UTF-8, revisions, duplicate/invalid/stale rejection, conflict and ambiguous-write lockout, disconnect, immutable original snapshot.');
+console.log('PASS GitHub owner/token validation, public dataset preservation, UTF-8, revisions, duplicate/invalid/stale rejection, conflict and ambiguous-write lockout, disconnect, and original snapshot preservation with blank-only player backfills.');
