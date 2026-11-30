@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 12,
-  "sourceHash": "df25b413ce2840bcd37f35a4c544d7399c6fb528f1b5f4f23d7983a0fb48be47",
+  "sourceHash": "45787d28c11aa1d97d5fd39ee9f1b73d419a68078376b7dfc1002562de6be63c",
   "careerYards": [
     0,
     26,
@@ -108,7 +108,8 @@ window.JJ23K_DATA = {
     8815,
     8873,
     8947,
-    9033
+    9033,
+    9107
   ],
   "leaders": [
     [
@@ -284,11 +285,11 @@ window.JJ23K_DATA = {
     [
       18,
       "Mike Evans",
-      13581,
-      899,
+      13620,
+      901,
       15.1,
       112,
-      529,
+      568,
       3
     ],
     [
@@ -374,11 +375,11 @@ window.JJ23K_DATA = {
     [
       27,
       "Keenan Allen",
-      12501,
-      1103,
+      12514,
+      1105,
       11.3,
       71,
-      450,
+      463,
       6
     ],
     [
@@ -444,11 +445,11 @@ window.JJ23K_DATA = {
     [
       34,
       "Stefon Diggs",
-      11935,
-      982,
-      12.2,
+      12001,
+      989,
+      12.1,
       80,
-      431,
+      497,
       4
     ],
     [
@@ -833,6 +834,16 @@ window.JJ23K_DATA = {
     ],
     [
       73,
+      "Justin Jefferson",
+      9107,
+      634,
+      14.4,
+      46,
+      627,
+      25
+    ],
+    [
+      74,
       "Vincent Jackson",
       9080,
       540,
@@ -842,7 +853,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      74,
+      75,
       "Tony Martin",
       9065,
       593,
@@ -850,16 +861,6 @@ window.JJ23K_DATA = {
       56,
       null,
       null
-    ],
-    [
-      75,
-      "Justin Jefferson",
-      9033,
-      626,
-      14.4,
-      46,
-      553,
-      23
     ],
     [
       76,
@@ -1033,36 +1034,46 @@ window.JJ23K_DATA = {
     ],
     [
       93,
+      "Cooper Kupp",
+      8679,
+      708,
+      12.3,
+      63,
+      310,
+      8
+    ],
+    [
+      94,
       "CeeDee Lamb",
       8658,
       666,
       13,
       50,
       1242,
-      26
-    ],
-    [
-      94,
-      "Cooper Kupp",
-      8641,
-      704,
-      12.3,
-      62,
-      272,
-      7
+      25
     ],
     [
       95,
+      "George Kittle",
+      8654,
+      644,
+      13.4,
+      60,
+      646,
+      13
+    ],
+    [
+      96,
       "Zach Ertz",
       8614,
       828,
       10.4,
       57,
       22,
-      -3
+      -4
     ],
     [
-      96,
+      97,
       "Laveranues Coles",
       8609,
       674,
@@ -1070,16 +1081,6 @@ window.JJ23K_DATA = {
       49,
       null,
       null
-    ],
-    [
-      97,
-      "George Kittle",
-      8599,
-      642,
-      13.4,
-      59,
-      591,
-      11
     ],
     [
       98,
