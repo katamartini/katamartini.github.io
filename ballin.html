@@ -2122,6 +2122,7 @@
         <button class="dashboard-tab" id="worstThroughTab" type="button" role="tab" aria-selected="false" aria-controls="worstThroughPanel" data-dashboard-tab="worst" tabindex="-1">Worst of</button>
         <button class="dashboard-tab" id="breakdownTab" type="button" role="tab" aria-selected="false" aria-controls="breakdownPanel" data-dashboard-tab="breakdown" tabindex="-1">Breakdown by 10</button>
         <button class="dashboard-tab" id="runsTab" type="button" role="tab" aria-selected="false" aria-controls="runsPanel" data-dashboard-tab="runs" tabindex="-1">Every run</button>
+        <button class="dashboard-tab" id="streaksTab" type="button" role="tab" aria-selected="false" aria-controls="streaksPanel" data-dashboard-tab="streaks" tabindex="-1">Streaks</button>
         <button class="dashboard-tab" id="thousandsTab" type="button" role="tab" aria-selected="false" aria-controls="thousandsPanel" data-dashboard-tab="thousands" tabindex="-1">Every 1,000 shots</button>
       </div>
       <div class="dashboard-layout">
@@ -2247,6 +2248,17 @@
           </div>
           <div class="breakdown-table-wrap" role="region" aria-label="Statistics for every run" tabindex="0">
             <table class="breakdown-table" aria-describedby="runsChartNote"><thead><tr><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="number">Run <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="date">Date <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="format">Format <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="attempts">Attempts <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="makes">Makes <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="misses">Misses <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="percentage">Make % <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="first">First 50 % <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="second">Next 50 % <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="makeStreak">Best make streak <span aria-hidden="true">↕</span></button></th><th scope="col" aria-sort="none"><button class="breakdown-sort" type="button" data-run-sort="missStreak">Longest miss streak <span aria-hidden="true">↕</span></button></th></tr></thead><tbody id="allRunsTableBody"></tbody></table>
+          </div>
+        </section>
+
+        <section class="breakdown-panel panel" id="streaksPanel" role="tabpanel" aria-labelledby="streaksTab" tabindex="0" hidden>
+          <div class="panel-title"><h2>Make streaks of 10+</h2><span id="streaksCount"></span></div>
+          <p class="chart-note" id="streaksNote">Every streak of 10 or more consecutive makes within a run, longest first. Older runs logged only in sets of 10 are excluded because individual shot order is unknown. Select a run number to see its differential.</p>
+          <div class="breakdown-table-wrap" role="region" aria-label="Make streaks of 10 or more" tabindex="0">
+            <table class="breakdown-table" aria-describedby="streaksNote">
+              <thead><tr><th scope="col">Streak</th><th scope="col">Run</th><th scope="col">Date</th><th scope="col">Shots</th><th scope="col">Run score</th></tr></thead>
+              <tbody id="streaksTableBody"></tbody>
+            </table>
           </div>
         </section>
 
@@ -2689,7 +2701,8 @@
         worst: "worst-through-x",
         breakdown: "breakdown-by-10",
         thousands: "every-1000-shots",
-        runs: "every-run"
+        runs: "every-run",
+        streaks: "streaks"
       };
 
       const elements = {
@@ -2699,6 +2712,9 @@
         overviewPanel: document.querySelector("#overviewPanel"),
         bestThroughPanel: document.querySelector("#bestThroughPanel"),
         worstThroughPanel: document.querySelector("#worstThroughPanel"),
+        streaksPanel: document.querySelector("#streaksPanel"),
+        streaksCount: document.querySelector("#streaksCount"),
+        streaksTableBody: document.querySelector("#streaksTableBody"),
         runsPanel: document.querySelector("#runsPanel"),
         runsChartCount: document.querySelector("#runsChartCount"),
         allRunsChart: document.querySelector("#allRunsChart"),
@@ -4496,6 +4512,57 @@
         panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
 
+      function makeStreakRows(runs) {
+        const rows = [];
+        runs.forEach((run, index) => {
+          if (run.format !== "exact") return;
+          let length = 0;
+          for (let i = 0; i <= run.shots.length; i++) {
+            if (run.shots[i] === true) {
+              length++;
+            } else {
+              if (length >= 10) rows.push({ run, number: index + 1, length, start: i - length + 1, end: i });
+              length = 0;
+            }
+          }
+        });
+        return rows.sort((a, b) => b.length - a.length || b.number - a.number || a.start - b.start);
+      }
+
+      function renderStreaks() {
+        const rows = makeStreakRows(chronologicalRuns());
+        elements.streaksCount.textContent = rows.length === 1 ? "1 streak" : rows.length + " streaks";
+        const body = elements.streaksTableBody;
+        body.replaceChildren();
+        if (!rows.length) {
+          const cell = body.insertRow().insertCell();
+          cell.colSpan = 5;
+          cell.textContent = "No streaks of 10 or more makes yet.";
+          return;
+        }
+        rows.forEach(({ run, number, length, start, end }) => {
+          const row = body.insertRow();
+          const heading = document.createElement("th");
+          heading.scope = "row";
+          heading.textContent = length + " straight";
+          row.appendChild(heading);
+          const link = document.createElement("button");
+          link.type = "button";
+          link.className = "breakdown-sort";
+          link.textContent = "#" + number;
+          link.setAttribute("aria-label", "Show differential for run " + number + ", " + formatDate(run.date));
+          link.addEventListener("click", () => {
+            selectDashboardTab("runs", false, true);
+            selectRunDetail(run);
+          });
+          row.insertCell().appendChild(link);
+          const total = runSummary(run);
+          [formatDate(run.date), start + "–" + end, total.makes + "/" + total.attempts].forEach((value) => {
+            row.insertCell().textContent = value;
+          });
+        });
+      }
+
       function renderAllRuns() {
         const rows = allRunRows(chronologicalRuns(), allRunsSort);
         const runs = rows.map((row) => row.run);
@@ -5482,7 +5549,7 @@
       }
 
       function selectDashboardTab(name, focus = false, updateHash = false) {
-        if (!["overview", "best", "worst", "breakdown", "thousands", "runs"].includes(name)) return;
+        if (!Object.prototype.hasOwnProperty.call(DASHBOARD_TAB_HASHES, name)) return;
         activeDashboardTab = name;
         elements.dashboardTabs.forEach((tab) => {
           const selected = tab.dataset.dashboardTab === name;
@@ -5495,6 +5562,7 @@
         elements.worstThroughPanel.hidden = name !== "worst";
         elements.breakdownPanel.hidden = name !== "breakdown";
         elements.thousandsPanel.hidden = name !== "thousands";
+        elements.streaksPanel.hidden = name !== "streaks";
         elements.runsPanel.hidden = name !== "runs";
         chartTooltip.hidden = true;
         if (updateHash) updateDashboardTabHash(name);
@@ -5534,6 +5602,7 @@
         renderCheckpoints();
         renderBreakdown();
         renderThousands();
+        renderStreaks();
         renderAllRuns();
         renderTheoreticalRunControls();
         renderTheoreticalCumulativeMakes();
