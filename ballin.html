@@ -373,6 +373,32 @@
       font-weight: 850;
     }
 
+    #allRunsTableBody .run-personal-best > * {
+      background: #1b392b;
+    }
+
+    #allRunsTableBody td.run-stat-best {
+      background: #493818;
+      color: #ffe3a1;
+      font-weight: 700;
+    }
+
+    .run-pb-badge {
+      display: inline-block;
+      margin-left: .4em;
+      padding: .08em .32em;
+      border: 1px solid currentColor;
+      border-radius: .3em;
+      color: inherit;
+      font-size: .65rem;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+
+    #allRunsTableBody .run-personal-best > th .run-pb-badge {
+      color: #abf0c5;
+    }
+
     .breakdown-table td.breakdown-score-0 {
       background: #090c10;
       color: #f7f9fb;
@@ -2242,7 +2268,7 @@
 
         <section class="breakdown-panel panel" id="runsPanel" role="tabpanel" aria-labelledby="runsTab" tabindex="0" hidden>
           <div class="panel-title"><h2>Every run</h2><span id="runsChartCount"></span></div>
-          <p class="chart-note" id="runsChartNote">Click a bar or run number to open that run’s differential directly beneath its table row. Each bar shows one run's make percentage on a 0–100% scale. Select a table heading to sort both chart and table; select it again to reverse. Run numbers keep their original chronological meaning. Unknown values sort last. Scroll across to see every run; legacy streaks are unavailable.</p>
+          <p class="chart-note" id="runsChartNote">Click a bar or run number to open that run’s differential directly beneath its table row. Each bar shows one run's make percentage on a 0–100% scale. Select a table heading to sort both chart and table; select it again to reverse. Run numbers keep their original chronological meaning. Unknown values sort last. Scroll across to see all columns. Green rows mark new overall personal bests; gold cells mark new bests for the first 50, second 50, or make streak. Records are set in chronological order; ties don’t count. Half records need 50 attempts, and legacy streaks are unavailable.</p>
           <div class="breakdown-table-wrap" role="region" aria-label="Make percentage for every run" tabindex="0">
             <svg id="allRunsChart" style="height:240px;display:block" role="group" aria-labelledby="allRunsChartTitle allRunsChartDescription"></svg>
           </div>
@@ -2253,10 +2279,10 @@
 
         <section class="breakdown-panel panel" id="streaksPanel" role="tabpanel" aria-labelledby="streaksTab" tabindex="0" hidden>
           <div class="panel-title"><h2>Make streaks of 10+</h2><span id="streaksCount"></span></div>
-          <p class="chart-note" id="streaksNote">Every streak of 10 or more consecutive makes within a run, longest first. Older runs logged only in sets of 10 are excluded because individual shot order is unknown. Select a run number to see its differential.</p>
+          <p class="chart-note" id="streaksNote">Every streak of 10 or more consecutive makes within a run. Select a column heading to sort, and select it again to reverse. Shots sorts by the first shot in the streak. Older runs with no shot order are excluded. Select a run number to see its differential.</p>
           <div class="breakdown-table-wrap" role="region" aria-label="Make streaks of 10 or more" tabindex="0">
             <table class="breakdown-table" aria-describedby="streaksNote">
-              <thead><tr><th scope="col">Streak</th><th scope="col">Run</th><th scope="col">Date</th><th scope="col">Shots</th><th scope="col">Run score</th></tr></thead>
+              <thead><tr><th scope="col" aria-sort="descending"><button class="breakdown-sort" type="button" data-streak-sort="length">Streak <span class="breakdown-sort-indicator" aria-hidden="true">↓</span></button></th><th scope="col"><button class="breakdown-sort" type="button" data-streak-sort="number">Run <span class="breakdown-sort-indicator" aria-hidden="true">↕</span></button></th><th scope="col"><button class="breakdown-sort" type="button" data-streak-sort="date">Date <span class="breakdown-sort-indicator" aria-hidden="true">↕</span></button></th><th scope="col"><button class="breakdown-sort" type="button" data-streak-sort="start">Shots <span class="breakdown-sort-indicator" aria-hidden="true">↕</span></button></th><th scope="col"><button class="breakdown-sort" type="button" data-streak-sort="score">Run score <span class="breakdown-sort-indicator" aria-hidden="true">↕</span></button></th></tr></thead>
               <tbody id="streaksTableBody"></tbody>
             </table>
           </div>
@@ -2715,6 +2741,7 @@
         streaksPanel: document.querySelector("#streaksPanel"),
         streaksCount: document.querySelector("#streaksCount"),
         streaksTableBody: document.querySelector("#streaksTableBody"),
+        streakSortButtons: document.querySelectorAll("[data-streak-sort]"),
         runsPanel: document.querySelector("#runsPanel"),
         runsChartCount: document.querySelector("#runsChartCount"),
         allRunsChart: document.querySelector("#allRunsChart"),
@@ -2847,6 +2874,7 @@
       let breakdownSort = { key: "run", direction: "asc" };
       let selectedRunId = null;
       let allRunsSort = { key: "number", direction: "asc" };
+      let streakSort = { key: "length", direction: "desc" };
       let activeDashboardTab = dashboardTabFromHash(location.hash) || "overview";
       let trendRange = { start: null, end: null };
       let trendWindowSize = Number(elements.trendWindowSize.value);
@@ -4458,12 +4486,29 @@
       }
 
       function allRunRows(runs, sort) {
+        // Calculate records in chronological order, before applying the display sort.
+        const best = {};
+        const setBestRate = (key, summary, minAttempts = 1) => {
+          if (summary.attempts < minAttempts) return false;
+          const previous = best[key];
+          if (previous && summary.makes * previous.attempts <= previous.makes * summary.attempts) return false;
+          best[key] = summary;
+          return true;
+        };
         const rows = runs.map((run, index) => {
           const total = runSummary(run);
           const first = combineSummaries(Array.from({ length: 5 }, (_, i) => tenSetSummary(run, i)));
           const second = combineSummaries(Array.from({ length: 5 }, (_, i) => tenSetSummary(run, i + 5)));
+          const makeStreak = run.format === "exact" ? longestStreak(run.shots, true).length : null;
+          const records = {
+            overall: setBestRate("overall", total),
+            first: setBestRate("first", first, 50),
+            second: setBestRate("second", second, 50),
+            makeStreak: makeStreak !== null && makeStreak > (best.makeStreak ?? 0)
+          };
+          if (records.makeStreak) best.makeStreak = makeStreak;
           return { run, number: index + 1, date: run.date, format: run.format, ...total, first: first.percentage, second: second.percentage,
-            makeStreak: run.format === "exact" ? longestStreak(run.shots, true).length : null,
+            firstSummary: first, secondSummary: second, makeStreak, records,
             missStreak: run.format === "exact" ? longestStreak(run.shots, false).length : null };
         });
         return rows.sort((a, b) => {
@@ -4512,7 +4557,7 @@
         panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
 
-      function makeStreakRows(runs) {
+      function makeStreakRows(runs, sort) {
         const rows = [];
         runs.forEach((run, index) => {
           if (run.format !== "exact") return;
@@ -4521,16 +4566,31 @@
             if (run.shots[i] === true) {
               length++;
             } else {
-              if (length >= 10) rows.push({ run, number: index + 1, length, start: i - length + 1, end: i });
+              if (length >= 10) {
+                const total = runSummary(run);
+                rows.push({ run, number: index + 1, date: run.date, length, start: i - length + 1, end: i, total,
+                  score: total.makes / total.attempts });
+              }
               length = 0;
             }
           }
         });
-        return rows.sort((a, b) => b.length - a.length || b.number - a.number || a.start - b.start);
+        return rows.sort((a, b) => {
+          const left = a[sort.key], right = b[sort.key];
+          const order = typeof left === "string" ? left.localeCompare(right) : left - right;
+          return (sort.direction === "asc" ? order : -order) || b.length - a.length || b.number - a.number || a.start - b.start;
+        });
       }
 
       function renderStreaks() {
-        const rows = makeStreakRows(chronologicalRuns());
+        const rows = makeStreakRows(chronologicalRuns(), streakSort);
+        elements.streakSortButtons.forEach((button) => {
+          const heading = button.closest("th");
+          const active = button.dataset.streakSort === streakSort.key;
+          if (active) heading.setAttribute("aria-sort", streakSort.direction === "asc" ? "ascending" : "descending");
+          else heading.removeAttribute("aria-sort");
+          button.querySelector("span").textContent = active ? (streakSort.direction === "asc" ? "↑" : "↓") : "↕";
+        });
         elements.streaksCount.textContent = rows.length === 1 ? "1 streak" : rows.length + " streaks";
         const body = elements.streaksTableBody;
         body.replaceChildren();
@@ -4540,7 +4600,7 @@
           cell.textContent = "No streaks of 10 or more makes yet.";
           return;
         }
-        rows.forEach(({ run, number, length, start, end }) => {
+        rows.forEach(({ run, number, length, start, end, total }) => {
           const row = body.insertRow();
           const heading = document.createElement("th");
           heading.scope = "row";
@@ -4556,7 +4616,6 @@
             selectRunDetail(run);
           });
           row.insertCell().appendChild(link);
-          const total = runSummary(run);
           [formatDate(run.date), start + "–" + end, total.makes + "/" + total.attempts].forEach((value) => {
             row.insertCell().textContent = value;
           });
@@ -4565,24 +4624,23 @@
 
       function renderAllRuns() {
         const rows = allRunRows(chronologicalRuns(), allRunsSort);
-        const runs = rows.map((row) => row.run);
         document.querySelectorAll("[data-run-sort]").forEach((button) => {
           const active = button.dataset.runSort === allRunsSort.key;
           button.closest("th").setAttribute("aria-sort", active ? (allRunsSort.direction === "asc" ? "ascending" : "descending") : "none");
           button.querySelector("span").textContent = active ? (allRunsSort.direction === "asc" ? "↑" : "↓") : "↕";
         });
-        elements.runsChartCount.textContent = `${runs.length} ${runs.length === 1 ? "run" : "runs"}`;
+        elements.runsChartCount.textContent = `${rows.length} ${rows.length === 1 ? "run" : "runs"}`;
         const chart = elements.allRunsChart;
         chart.replaceChildren();
         elements.allRunsTableBody.querySelectorAll("svg").forEach((chart) => chart.readoutCleanup?.());
         elements.allRunsTableBody.replaceChildren();
-        const width = Math.max(700, runs.length * 32 + 64);
+        const width = Math.max(700, rows.length * 32 + 64);
         chart.setAttribute("viewBox", `0 0 ${width} 240`);
         chart.style.width = `${width}px`;
         const title = svgElement("title", { id: "allRunsChartTitle" });
         title.textContent = "Make percentage for every run";
         const description = svgElement("desc", { id: "allRunsChartDescription" });
-        description.textContent = `${runs.length} runs, sorted by ${allRunsSort.key} ${allRunsSort.direction === "asc" ? "ascending" : "descending"}. Run numbers identify original chronological position. Full values are in the table below.`;
+        description.textContent = `${rows.length} runs, sorted by ${allRunsSort.key} ${allRunsSort.direction === "asc" ? "ascending" : "descending"}. Run numbers identify original chronological position. Full values are in the table below.`;
         chart.append(title, description);
         for (const percent of [0, 25, 50, 75, 100]) {
           const y = 200 - percent * 1.7;
@@ -4591,16 +4649,26 @@
           label.textContent = `${percent}%`;
           chart.appendChild(label);
         }
-        const slot = (width - 64) / Math.max(1, runs.length);
-        runs.forEach((run, index) => {
-          const runNumber = rows[index].number;
-          const total = runSummary(run);
-          const first = combineSummaries(Array.from({ length: 5 }, (_, i) => tenSetSummary(run, i)));
-          const second = combineSummaries(Array.from({ length: 5 }, (_, i) => tenSetSummary(run, i + 5)));
-          const makeStreak = run.format === "exact" ? longestStreak(run.shots, true).length : "—";
-          const missStreak = run.format === "exact" ? longestStreak(run.shots, false).length : "—";
+        const slot = (width - 64) / Math.max(1, rows.length);
+        rows.forEach((total, index) => {
+          const { run, number: runNumber, firstSummary: first, secondSummary: second, records } = total;
           const row = document.createElement("tr");
-          const values = [runNumber, formatDate(run.date), run.format === "exact" ? "Exact" : "Legacy", total.attempts, total.makes, total.misses, formatPercentage(total.percentage), formatPercentage(first.percentage), formatPercentage(second.percentage), makeStreak, missStreak];
+          row.classList.toggle("run-personal-best", records.overall);
+          const values = [runNumber, formatDate(run.date), run.format === "exact" ? "Exact" : "Legacy", total.attempts, total.makes, total.misses, formatPercentage(total.percentage), formatPercentage(first.percentage), formatPercentage(second.percentage), total.makeStreak ?? "—", total.missStreak ?? "—"];
+          const statRecords = {
+            7: records.first && "New personal best for the first 50 shots",
+            8: records.second && "New personal best for the second 50 shots",
+            9: records.makeStreak && "New personal best make streak"
+          };
+          const appendRecordBadge = (cell, label) => {
+            const badge = document.createElement("span");
+            badge.className = "run-pb-badge";
+            badge.textContent = "PB";
+            badge.setAttribute("role", "img");
+            badge.setAttribute("aria-label", label);
+            badge.title = label;
+            cell.append(" ", badge);
+          };
           values.forEach((value, column) => {
             const cell = document.createElement(column === 0 ? "th" : "td");
             if (column === 0) cell.scope = "row";
@@ -4616,6 +4684,11 @@
               if (run.id === selectedRunId) select.setAttribute("aria-controls", "selectedRunDetail");
               select.addEventListener("click", () => selectRunDetail(run));
               cell.replaceChildren(select);
+              if (records.overall) appendRecordBadge(cell, "New overall personal best");
+            }
+            if (statRecords[column]) {
+              cell.classList.add("run-stat-best");
+              appendRecordBadge(cell, statRecords[column]);
             }
             if (column === 7 || column === 8) cell.title = `${column === 7 ? first.attempts : second.attempts} recorded attempts in this half`;
             row.appendChild(cell);
@@ -5668,6 +5741,16 @@
         if (trendRange.start > currentEnd) trendRange.end = trendRange.start;
         else trendRange.end = currentEnd;
         renderTrend();
+      });
+      elements.streakSortButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const key = button.dataset.streakSort;
+          const direction = streakSort.key === key
+            ? (streakSort.direction === "asc" ? "desc" : "asc")
+            : (key === "start" ? "asc" : "desc");
+          streakSort = { key, direction };
+          renderStreaks();
+        });
       });
       document.querySelectorAll("[data-run-sort]").forEach((button) => {
         button.addEventListener("click", () => {
