@@ -149,6 +149,76 @@
     return player;
   }
 
+
+  // Match the entire draft at once: each named player can occupy at most one
+  // slot, even if historical records list that name on both teams.
+  function suggestDraftPlayers(records, sim, assigned = {}, beforeMatch = null) {
+    const sides = ['left','right'];
+    const playerKey = name => text(name).toLowerCase();
+    const selected = sides.flatMap(side => sim.slots[side].picks.filter(Boolean)
+      .map(hero => ({hero,team:playerKey(sim[side])})));
+    const reserved = new Set(selected.map(({hero}) => playerKey(assigned[hero])).filter(Boolean));
+    const open = selected.filter(({hero}) => !playerKey(assigned[hero]));
+    if (!open.length) return {};
+
+    const teams = new Map(open.map(({team}) => [team,new Map()]));
+    const cutoff = beforeMatch ? chronology(beforeMatch) : Infinity;
+    const excluded = beforeMatch ? matchId(beforeMatch) : null;
+    for (const row of records) {
+      const maps = teams.get(playerKey(row.team));
+      if (!maps || row.region !== sim.region || playerKey(row.type) !== 'pick'
+          || !row.matchid || row.matchid === excluded) continue;
+      const order = chronology(row.matchid,row.played_on);
+      if (order >= cutoff) continue;
+      if (!maps.has(row.matchid)) maps.set(row.matchid,{order,rows:[]});
+      maps.get(row.matchid).rows.push(row);
+    }
+
+    const candidates = new Map();
+    for (const [team,maps] of teams) {
+      const past = [...maps.values()].sort((a,b) => b.order-a.order);
+      const slotOf = new Map(open.flatMap((slot,i) => slot.team === team ? [[slot.hero,i]] : []));
+      past.forEach(({order,rows},age) => {
+        const weight = Math.pow(0.5,age/10);
+        const counted = new Map();
+        for (const row of rows) {
+          const i = slotOf.get(row.hero), name = text(row.player), key = playerKey(name);
+          if (i === undefined || !key || reserved.has(key)) continue;
+          if (!counted.has(i)) counted.set(i,new Set());
+          if (counted.get(i).has(key)) continue;
+          counted.get(i).add(key);
+          if (!candidates.has(key)) candidates.set(key,{name,order,scores:new Map()});
+          const candidate = candidates.get(key);
+          if (order > candidate.order) { candidate.name = name; candidate.order = order; }
+          candidate.scores.set(i,(candidate.scores.get(i) || 0) + weight);
+        }
+      });
+    }
+
+    // Bitmask DP over the at-most-12 draft slots. Each round consumes one
+    // candidate, so a choice cannot block a better lineup through greedy order.
+    let states = new Map([[0,{score:0,count:0}]]);
+    for (const [,candidate] of [...candidates].sort(([a],[b]) => a.localeCompare(b))) {
+      const next = new Map(states);
+      for (const [mask,state] of states) for (const [i,weight] of candidate.scores) {
+        const bit = 1 << i;
+        if (mask & bit) continue;
+        const target = mask | bit, score = state.score + weight;
+        if (!next.has(target) || score > next.get(target).score + 1e-10) {
+          next.set(target,{score,count:state.count+1,i,name:candidate.name,previous:state});
+        }
+      }
+      states = next;
+    }
+    let best = states.get(0);
+    for (const state of states.values()) {
+      if (state.count > best.count || (state.count === best.count && state.score > best.score + 1e-10)) best = state;
+    }
+    const entries = [];
+    for (let node = best; node.previous; node = node.previous) entries.push([open[node.i].hero,node.name]);
+    return Object.fromEntries(entries);
+  }
+
   function heroPickRanks(records, pickedHeroes = [], replacingMatchId = null) {
     const picks = records.filter(row=>text(row.type).toLowerCase() === 'pick' && row.hero);
     const selected = new Set(pickedHeroes.filter(Boolean));
@@ -318,5 +388,5 @@
     return {week:match.week,region:match.region,left:match.left_team,right:match.right_team,first:match.first_pick,step:events.length,events,slots};
   }
 
-  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,latestHeroPlayer,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
+  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,latestHeroPlayer,suggestDraftPlayers,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
 });

@@ -104,17 +104,13 @@
 
   function fillPlayers() {
     if (saving || autofilling || loginBusy || addingTeam || !db.auth.admin) return;
-    const sim = app.getSim(), records = app.getRecords();
-    let filled = 0;
-    for (const side of ['left','right']) {
-      for (const hero of sim.slots[side].picks.filter(Boolean)) {
-        if (entry.players[hero]) continue;
-        const player = model.latestHeroPlayer(records,sim[side],hero,entry.region);
-        if (!player) continue;
-        entry.players[hero] = player;
-        filled++;
-      }
-    }
+    const sim = {...app.getSim(),region:entry.region};
+    const week = draftWeek();
+    const before = entry.editing && week ? {week,region:entry.region,round:entry.round,
+      game:Number(entry.game),played_on:entry.played_on} : null;
+    const suggestions = model.suggestDraftPlayers(app.getRecords(),sim,entry.players,before);
+    const filled = Object.keys(suggestions).length;
+    Object.assign(entry.players,suggestions);
     if (filled) persist();
     setMessage(filled ? `Filled ${filled} player assignment${filled === 1 ? '' : 's'}.` : 'No player assignments changed.',filled ? 'success' : '');
     render();
