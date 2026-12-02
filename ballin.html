@@ -383,6 +383,36 @@
       font-weight: 700;
     }
 
+    #runsPanel .breakdown-table {
+      min-width: 1050px;
+    }
+
+    #runsPanel .breakdown-table th:nth-child(2) {
+      width: 116px;
+    }
+
+    #runsPanel .breakdown-table th:nth-child(n+8):nth-child(-n+10) {
+      width: 112px;
+    }
+
+    .run-pb-line {
+      display: grid;
+      grid-template-columns: minmax(1.65rem, 1fr) auto minmax(1.65rem, 1fr);
+      align-items: center;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .run-pb-line > :first-child {
+      grid-area: 1 / 2;
+    }
+
+    .run-pb-line > .run-pb-badge {
+      grid-area: 1 / 3;
+      justify-self: start;
+      margin-left: .25rem;
+    }
+
     .run-pb-badge {
       display: inline-block;
       margin-left: .4em;
@@ -4660,6 +4690,13 @@
             8: records.second && "New personal best for the second 50 shots",
             9: records.makeStreak && "New personal best make streak"
           };
+          const setRecordLine = (cell, value, label) => {
+            const line = document.createElement("div");
+            line.className = "run-pb-line";
+            line.appendChild(value);
+            if (label) appendRecordBadge(line, label);
+            cell.replaceChildren(line);
+          };
           const appendRecordBadge = (cell, label) => {
             const badge = document.createElement("span");
             badge.className = "run-pb-badge";
@@ -4667,7 +4704,7 @@
             badge.setAttribute("role", "img");
             badge.setAttribute("aria-label", label);
             badge.title = label;
-            cell.append(" ", badge);
+            cell.appendChild(badge);
           };
           values.forEach((value, column) => {
             const cell = document.createElement(column === 0 ? "th" : "td");
@@ -4683,12 +4720,12 @@
               select.setAttribute("aria-expanded", String(run.id === selectedRunId));
               if (run.id === selectedRunId) select.setAttribute("aria-controls", "selectedRunDetail");
               select.addEventListener("click", () => selectRunDetail(run));
-              cell.replaceChildren(select);
-              if (records.overall) appendRecordBadge(cell, "New overall personal best");
-            }
-            if (statRecords[column]) {
-              cell.classList.add("run-stat-best");
-              appendRecordBadge(cell, statRecords[column]);
+              setRecordLine(cell, select, records.overall && "New overall personal best");
+            } else if (Object.hasOwn(statRecords, column)) {
+              const number = document.createElement("span");
+              number.textContent = value;
+              setRecordLine(cell, number, statRecords[column]);
+              cell.classList.toggle("run-stat-best", Boolean(statRecords[column]));
             }
             if (column === 7 || column === 8) cell.title = `${column === 7 ? first.attempts : second.attempts} recorded attempts in this half`;
             row.appendChild(cell);
