@@ -2503,7 +2503,7 @@
             <g id="bestSegmentsCharts"></g>
           </svg>
         </div>
-        <p class="chart-note">Best and worst through X show the highest and lowest totals from shot 1 to X. Best and worst run of X show the most and fewest makes in a consecutive X-shot stretch of a fully logged run. Theoretical best lines stitch together the best complete 1-shot (each position), 5-shot (1–5, 6–10, …), 10-shot (1–10, 11–20, …), or 20-shot (1–20, 21–40, …) blocks. Ties use the earliest run, then its earliest matching stretch; node colors identify the source run.</p>
+        <p class="chart-note">Best and worst through X show the highest and lowest totals from shot 1 to X. Best and worst run of X show the most and fewest makes in a consecutive X-shot stretch of a fully logged run. Theoretical best lines stitch together the best complete 10-shot (1–10, 11–20, …) or 20-shot (1–20, 21–40, …) blocks. Ties use the earliest run, then its earliest matching stretch; node colors identify the source run.</p>
           </section>
 
           <section class="analytics-grid">
@@ -2740,8 +2740,6 @@
       const WORST_THROUGH_COLOR = "var(--red)";
       const WORST_RUN_COLOR = "#d18dcf";
       const THEORETICAL_VARIANTS = [
-        { size: 1, color: "#f2dc72", dash: "16 5", storageKey: "ballin.bestSegments1Visible.v1" },
-        { size: 5, color: "#55e1d3", dash: "8 5", storageKey: "ballin.bestSegmentsVisible.v1" },
         { size: 10, color: "#7db5ff", dash: "12 4 2 4", storageKey: "ballin.bestSegments10Visible.v1" },
         { size: 20, color: "#e4a0ff", dash: "2 5", storageKey: "ballin.bestSegments20Visible.v1" }
       ];
@@ -2916,7 +2914,7 @@
       let worstRunVisible = loadChartVisibility(WORST_RUN_VISIBLE_KEY);
       const theoreticalVariants = THEORETICAL_VARIANTS.map((variant) => ({
         ...variant,
-        label: `Theoretical best · ${variant.size} ${variant.size === 1 ? "shot" : "shots"}`,
+        label: `Theoretical best · ${variant.size} shots`,
         visible: loadChartVisibility(variant.storageKey)
       }));
 
