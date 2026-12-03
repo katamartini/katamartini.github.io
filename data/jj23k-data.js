@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 12,
-  "sourceHash": "82f598006bc73ead68ad80862b9a15eb7414b6828cc4c9be830bbb754cfafd3e",
+  "sourceHash": "779ab42de0a8a0c7acbb669025f57099a19f2fbcf6a54b6cf0a64162f1ca05ef",
   "careerYards": [
     0,
     26,
