@@ -44,6 +44,16 @@ assert.ok(!fs.readFileSync(new URL('../dlns/github-store.js',import.meta.url),'u
 // Validate the real maintained snapshot separately without mocking its contents.
 const published=validate(JSON.parse(fs.readFileSync(new URL('../dlns/published-history.json',import.meta.url))));
 const archive=new Map(archiveSnapshot().matches.map(match=>[match.match_id,match]));
+// Only these independently verified historical fields may differ from the archive.
+const corrections=new Map([
+  ['44-NA-F-1',[{order:3,side:'right',field:'player',before:'Lomein',after:'AVG'}]],
+  ['45-NA-F-3',[{order:10,side:'right',field:'player',before:'Saiah',after:'Fishcake'}]],
+  ['53-EU-F-1',[
+    {order:11,side:'right',field:'hero',before:'Paradox',after:'Mirage'},
+    {order:12,side:'left',field:'hero',before:'Mirage',after:'Paradox'}
+  ]]
+]);
+const verifiedCorrections=new Set();
 for(const match of published.matches){
   if(match.source!=='google-sheet')continue;
   const baseline=archive.get(match.match_id);
@@ -57,7 +67,18 @@ for(const match of published.matches){
       filled++;
     }
   }
-  if(filled){
+  const fixes=corrections.get(match.match_id);
+  if(fixes){
+    for(const {order,side,field,before,after} of fixes){
+      const i=baseline.actions.findIndex(action=>action.type==='pick'&&action.order===order&&action.side===side);
+      assert.notEqual(i,-1,match.match_id);
+      assert.equal(baseline.actions[i][field],before,match.match_id);
+      assert.equal(restored.actions[i][field],after,match.match_id);
+      restored.actions[i][field]=before;
+    }
+    verifiedCorrections.add(match.match_id);
+  }
+  if(filled||fixes){
     assert.ok(match.revision>baseline.revision && Number.isFinite(Date.parse(match.updated_at)),match.match_id);
     restored.revision=baseline.revision;
     if(Object.hasOwn(baseline,'updated_at'))restored.updated_at=baseline.updated_at;
@@ -65,4 +86,5 @@ for(const match of published.matches){
   }
   assert.deepEqual(restored,baseline,match.match_id);
 }
-console.log('PASS GitHub owner/token validation, public dataset preservation, UTF-8, revisions, duplicate/invalid/stale rejection, conflict and ambiguous-write lockout, disconnect, and original snapshot preservation with blank-only player backfills.');
+assert.deepEqual(verifiedCorrections,new Set(corrections.keys()));
+console.log('PASS GitHub owner/token validation, public dataset preservation, UTF-8, revisions, duplicate/invalid/stale rejection, conflict and ambiguous-write lockout, disconnect, and original snapshot preservation with blank-only player backfills and explicit historical corrections.');
