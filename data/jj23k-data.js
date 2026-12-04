@@ -2,8 +2,8 @@
 window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
-  "throughWeek": 12,
-  "sourceHash": "779ab42de0a8a0c7acbb669025f57099a19f2fbcf6a54b6cf0a64162f1ca05ef",
+  "throughWeek": 13,
+  "sourceHash": "78c72dfcd09b01d2fcffe72e3b2bb116a3c88aa894348805fca2b5776bb32fa3",
   "careerYards": [
     0,
     26,
@@ -275,11 +275,11 @@ window.JJ23K_DATA = {
     [
       17,
       "Travis Kelce",
-      13659,
-      1125,
+      13673,
+      1128,
       12.1,
       86,
-      657,
+      671,
       6
     ],
     [
