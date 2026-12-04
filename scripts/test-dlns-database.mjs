@@ -344,7 +344,21 @@ assert.equal(openId([]),'1-EU-C-1');
 assert.equal(openId([euC,euF]),'80-EU-F-2');
 assert.equal(openId([euC,euF,second(euF,'right'),naC,naF,second(naF)]),'80-EU-F-3');
 assert.equal(openId([euC,euF,second(euF),naC]),'80-NA-F-1');
-assert.equal(openId([euC,euF,second(euF),naC,naF,second(naF)]),'81-EU-C-1');
+assert.equal(openId([euC,euF,second(euF),naC,naF,second(naF)]),'18-APAC-C-1');
+const regionalSweep=(week,region,played_on='')=>[
+  {...euC,week,region,played_on}, {...euF,week,region,played_on}, {...second(euF),week,region,played_on}
+];
+const shift67=[...regionalSweep(67,'EU'),...regionalSweep(67,'NA')];
+assert.equal(openId(shift67),'5-APAC-C-1');
+assert.equal(model.nextOpenMatch(shift67).played_on,undefined);
+assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').slice(0,1)]),'5-APAC-F-1');
+assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').slice(0,2)]),'5-APAC-F-2');
+assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').map(m=>m.game===2?{...m,winner:'right'}:m)]),'5-APAC-F-3');
+assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04')]),'68-EU-C-1');
+const shift68=[...shift67,...regionalSweep(5,'APAC','2026-12-04'),...regionalSweep(68,'EU'),...regionalSweep(68,'NA')];
+assert.equal(openId(shift68),'6-APAC-C-1');
+assert.equal(model.matchId(model.nextOpenMatch(shift68,'NA')),'69-NA-C-1');
+assert.equal(openId([...regionalSweep(62,'EU'),...regionalSweep(62,'NA')]),'63-EU-C-1');
 assert.equal(openId([euC,naC,naF,second(naF)]),'80-EU-F-1');
 assert.throws(()=>openId([euC,euF,second(euF,null)]),/need winners/);
 assert.equal(openId(history.matches),'55-EU-C-1');

@@ -332,8 +332,8 @@
       return missingGame(entry(week,regionPreference)) || entry(nextWeek(week),regionPreference);
     }
     if (!matches.length) return nextMatch(matches);
-    // Like legacy New Match, start at the latest active calendar week, not old gaps.
-    // Include scheduled APAC stops and APAC events entered manually with real dates.
+    // Sort known stops by their real dates. Beyond the last known APAC date,
+    // still reserve an APAC stop after NA without inventing a play date.
     const week = Math.max(...matches.map(timelineWeek));
     const eventDates = new Map();
     for (const match of matches) {
@@ -342,13 +342,19 @@
     }
     const datesApplied = event => ({...event,played_on:eventDates.get(eventKey(event)) || scheduledOn(event)});
     const events = [datesApplied(entry(week,'EU')),datesApplied(entry(week,'NA'))];
-    for (const key of new Set([...Object.keys(schedule),...eventDates.keys()])) {
-      const {week:shift,region} = parseId(key);
-      if (region!=='APAC') continue;
-      const event = datesApplied(entry(shift,region));
-      if (timelineWeek(event)===week) events.push(event);
-    }
+    const apacEvents = [...new Set([...Object.keys(schedule),...eventDates.keys()])]
+      .map(parseId).filter(event=>event.region==='APAC')
+      .map(({week:shift})=>datesApplied(entry(shift,'APAC')));
+    const thisWeek = apacEvents.filter(event=>timelineWeek(event)===week);
+    events.push(...thisWeek);
     events.sort((a,b)=>chronology(a)-chronology(b));
+    if (week>=FIRST_APAC_WEEK && !thisWeek.length) {
+      const anchor = apacEvents.filter(event=>timelineWeek(event)<week)
+        .sort((a,b)=>timelineWeek(b)-timelineWeek(a)||b.week-a.week)[0];
+      const shift = anchor ? anchor.week + week - timelineWeek(anchor) : week-FIRST_APAC_WEEK+1;
+      // If this shift already has a real date in another week, respect that date.
+      if (!apacEvents.some(event=>event.week===shift)) events.push(entry(shift,'APAC'));
+    }
     for (const event of events) {
       const next = missingGame(event);
       if (next) return next;
