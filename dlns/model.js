@@ -39,18 +39,20 @@
   const playedOn = match => match.played_on || scheduledOn(match);
   const hasModernTimeline = ({region,week}) => region==='APAC' || Number(week)>=FIRST_APAC_WEEK;
   const dayOffset = d => (Date.parse(d)-EPOCH)/DAY;
+  // APAC uses local shift numbers; #1 belongs to the same cycle as EU/NA #63.
+  const nominalTimelineWeek = match => Number(match.week)+(match.region==='APAC'?FIRST_APAC_WEEK-1:0);
   const timelineWeek = match => {
     const day = match.region==='APAC' ? playedOn(match) : scheduledOn(match);
-    return day ? FIRST_APAC_WEEK+Math.floor((dayOffset(day)+2)/7) : Number(match.week);
+    return day ? FIRST_APAC_WEEK+Math.floor((dayOffset(day)+2)/7) : nominalTimelineWeek(match);
   };
   const chronology = (idOrMatch,date) => {
     const m = typeof idOrMatch==='object' ? idOrMatch : {...parseId(idOrMatch),played_on:date};
     const week = Number(m.week)||0, phase = (m.round==='Finals' ? 1000 : 0)+(Number(m.game)||0);
     if (!hasModernTimeline(m)) return week*100000+(m.region==='NA'?2000:0)+phase;
     const day = playedOn(m);
-    // Keep historic undated shifts in their established order; later undated EU/NA
-    // shifts use their usual weekly position until a play date is supplied.
-    const offset = day ? dayOffset(day) : (week-FIRST_APAC_WEEK)*7+(m.region==='NA'?1:0);
+    // Use the usual EU → NA → APAC positions when a match has no known date.
+    // This is an ordering fallback, not a play date.
+    const offset = day ? dayOffset(day) : (nominalTimelineWeek(m)-FIRST_APAC_WEEK)*7+Math.max(0,regions.indexOf(m.region));
     return FIRST_APAC_WEEK*100000+offset*100000+(Math.max(0,regions.indexOf(m.region))*2000)+phase;
   };
   const banCount = (week,region) => region==='APAC' || Number(week) >= THREE_BAN_START ? 3 : 2;

@@ -355,6 +355,18 @@ assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').slice(0,
 assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').slice(0,2)]),'5-APAC-F-2');
 assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04').map(m=>m.game===2?{...m,winner:'right'}:m)]),'5-APAC-F-3');
 assert.equal(openId([...shift67,...regionalSweep(5,'APAC','2026-12-04')]),'68-EU-C-1');
+// An unscheduled APAC final still uses its shared week for draft hero eligibility.
+const apacFinal={week:5,region:'APAC',round:'Finals',game:1};
+assert.equal(model.playedOn(apacFinal),'');
+assert.equal(model.timelineWeek(apacFinal),67);
+assert.ok(model.chronology('67-NA-F-2') < model.chronology(apacFinal));
+assert.ok(model.chronology(apacFinal) < model.chronology('68-EU-C-1'));
+assert.ok(model.chronology({...apacFinal,played_on:'2026-12-11'}) > model.chronology('68-EU-C-1'));
+const legalInApac=model.heroes.filter(hero=>model.chronology(model.availability[hero])<=model.chronology(apacFinal));
+assert.deepEqual(legalInApac,model.heroes);
+const forecast=require('../dlns/draft-prediction.js').build(history.matches,model);
+assert.ok(legalInApac.includes(forecast({type:'ban',order:1,bans:3,region:'APAC',pool:legalInApac})));
+assert.ok(legalInApac.includes(forecast({type:'pick',order:1,bans:3,region:'APAC',pool:legalInApac})));
 const shift68=[...shift67,...regionalSweep(5,'APAC','2026-12-04'),...regionalSweep(68,'EU'),...regionalSweep(68,'NA')];
 assert.equal(openId(shift68),'6-APAC-C-1');
 assert.equal(model.matchId(model.nextOpenMatch(shift68,'NA')),'69-NA-C-1');
