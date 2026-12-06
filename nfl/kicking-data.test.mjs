@@ -71,6 +71,55 @@ test('FG view ignores extra-point misses; combined view counts both kick types i
   assert.equal(views.all.length, 0);
 });
 
+test('under-50 views skip long makes and misses but count 49-yard attempts and optional extra points', () => {
+  const attempts = [
+    kick(0, 'FG', false, { distance: 49 }),
+    ...Array.from({ length: 40 }, (_, i) => kick(i + 1, i % 2 ? 'XP' : 'FG', true, { distance: i % 2 ? null : 49 })),
+    kick(41, 'FG', true, { distance: 50 }),
+    kick(42, 'FG', false, { distance: 50 }),
+    kick(43, 'FG', false, { distance: 61, result: 'blocked' }),
+    kick(44, 'XP', false, { distance: null }),
+    kick(45, 'FG', true, { distance: 49 }),
+    kick(46, 'FG', false, { distance: 49, result: 'blocked' }),
+  ];
+  const views = calculateKickingStreaks(attempts.reverse(), player, new Set(['kicker']));
+  assert.equal(kickingView('#under-50-fg'), 'under-50-fg');
+  assert.equal(kickingView('#under-50-all'), 'under-50-all');
+  const [fg] = views['under-50-fg'];
+  assert.deepEqual([fg.length, fg.start.play, fg.last.play, fg.endedBy.play], [21, 1, 45, 46]);
+  assert.equal(fg.endedBy.result, 'blocked');
+  assert.equal(fg.extraPoints, 0);
+  const [all] = views['under-50-all'];
+  assert.deepEqual([all.length, all.fieldGoals, all.extraPoints, all.last.play, all.endedBy.play], [40, 20, 20, 40, 44]);
+  assert.equal(all.endedBy.type, 'XP');
+  assert.equal(views.fg[0].endedBy.play, 42);
+  assert.equal(views.all[0].endedBy.play, 42);
+});
+
+test('under-50 runs mark unclassified field-goal attempts as gaps, not misses or known makes', () => {
+  const attempts = [
+    ...Array.from({ length: 40 }, (_, i) => kick(i)),
+    kick(40, 'FG', true, { distance: null }),
+    ...Array.from({ length: 40 }, (_, i) => kick(i + 41)),
+    kick(81, 'FG', false, { distance: 55 }),
+  ];
+  const views = calculateKickingStreaks(attempts, player, new Set(['kicker']));
+  for (const view of ['under-50-fg', 'under-50-all']) {
+    const [before, after] = views[view];
+    assert.equal(views[view].length, 2);
+    assert.deepEqual([before.length, after.length], [40, 40]);
+    assert.equal(before.endedBy, null);
+    assert.equal(before.active, false);
+    assert.equal(before.gapAfter.reason, 'unknown-distance');
+    assert.equal(before.lowerBound, true);
+    assert.equal(after.startUnknown, true);
+    assert.equal(after.active, true);
+    assert.equal(after.endedBy, null);
+  }
+  assert.equal(views.fg[0].length, 81);
+  assert.equal(views.fg[0].endedBy.play, 81);
+});
+
 test('every qualifying maximal streak is retained, including active streaks and exact cutoffs', () => {
   const attempts = [kick(0, 'FG', false), ...Array.from({ length: 40 }, (_, i) => kick(i + 1, i % 2 ? 'XP' : 'FG')),
     kick(41, 'FG', false), ...Array.from({ length: 40 }, (_, i) => kick(i + 42, i % 2 ? 'XP' : 'FG'))];
@@ -126,6 +175,7 @@ test('saved history retains known record streaks and internally consistent dates
   assert.equal(data.schemaVersion, 1); // Cached flawless-only pages still expect version 1.
   assert.equal(data.views['near-fg'].length, 100);
   assert.equal(data.views['near-all'].length, 100);
+  for (const key of ['under-50-fg', 'under-50-all']) assert.ok(data.views[key]?.length > 0);
   assert.equal(data.sources.length, data.season - 1999 + 1);
   const vinatieri = data.views.fg.find(row => row.name === 'Adam Vinatieri' && row.start.date === '2015-10-04');
   assert.equal(vinatieri.length, 44);
@@ -141,6 +191,13 @@ test('saved history retains known record streaks and internally consistent dates
       const config = KICKING_VIEWS[view];
       assert.ok(row.length >= config.minimum);
       assert.equal(row.fieldGoals + row.extraPoints, row.length - (config.near ? 1 : 0));
+      if (config.under50) {
+        assert.ok(!row.archive);
+        if (!config.combined) assert.equal(row.extraPoints, 0);
+        for (const kick of [row.start, row.last, row.endedBy]) {
+          if (kick?.type === 'FG') assert.ok(kick.distance > 0 && kick.distance < 50);
+        }
+      }
       if (config.near) {
         assert.ok(!row.archive && row.beforeMiss > 0 && row.afterMiss > 0);
         assert.equal(row.beforeMiss + row.afterMiss + 1, row.length);

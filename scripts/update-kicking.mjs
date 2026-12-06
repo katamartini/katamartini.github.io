@@ -92,7 +92,7 @@ const weeklyResults = ['fg', 'all'].flatMap(view => playerWeeklyResults(views[vi
     .map(kick => ({ ...kick, playerId: kick.id })), summaryGames,
   { season, category: 'kicking', minimum: view === 'fg' ? 20 : 40, unit: 'kicks',
     label: view === 'fg' ? 'consecutive field goals made' : 'consecutive kicks made', href: `/nfl/kicking.html#${view}`, through: latestDate }));
-// Near-streak views are additive. Keep version 1 so previously cached flawless
+// Near-streak and under-50 views are additive. Keep version 1 so previously cached flawless
 // pages can still read their unchanged fg/all records during a deployment.
 const schemaVersion = 1;
 const sourceHash = createHash('sha256').update(JSON.stringify({ schemaVersion, season, rosterWeek: roster.week, through: latestDate, historicalSources: history.sources, gaps: history.gaps, views, weeklyResults })).digest('hex');
@@ -105,5 +105,5 @@ else {
   await writeFile(destination, `${JSON.stringify({ schemaVersion, checkedAt: now.toISOString(), firstSeason: FIRST_SEASON, season,
     through: latestDate, latestWeek, rosterWeek: roster.week, sourceHash, sources, historicalSources: history.sources,
     gaps: history.gaps.map(({ id, shortName, date, game, source }) => ({ playerId: id, name: shortName, date, game, source })), views, weeklyResults }, null, 2)}\n`);
-  console.log(`Saved ${views.fg.length} field-goal streaks, ${views.all.length} combined streaks, and ${views['near-fg'].length + views['near-all'].length} near-streaks, through ${latestDate}.`);
+  console.log(`Saved ${views.fg.length} field-goal streaks, ${views.all.length} combined streaks, and ${views['near-fg'].length + views['near-all'].length} near-streaks, and ${views['under-50-fg'].length + views['under-50-all'].length} under-50 streaks, through ${latestDate}.`);
 }

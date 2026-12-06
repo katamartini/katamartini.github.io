@@ -5,6 +5,8 @@ export const FIRST_SEASON = 1999;
 export const KICKING_VIEWS = {
   fg: { label: 'Field goals', minimum: 20, combined: false },
   all: { label: 'Field goals + extra points', minimum: 40, combined: true },
+  'under-50-fg': { label: 'Field goals under 50 yards', minimum: 20, combined: false, under50: true },
+  'under-50-all': { label: 'Field goals under 50 yards + extra points', minimum: 40, combined: true, under50: true },
   'near-fg': { label: 'Field-goal near-streaks', minimum: 20, combined: false, near: true, limit: 100 },
   'near-all': { label: 'FG + extra-point near-streaks', minimum: 40, combined: true, near: true, limit: 100 },
 };
@@ -121,7 +123,7 @@ export function calculateKickingStreaks(attempts, players = new Map(), currentId
   const result = {};
   const point = kick => ({ date: kick.date, team: kick.team, opponent: kick.opponent, game: kick.game, play: kick.play, type: kick.type, distance: kick.distance });
   for (const [view, config] of Object.entries(KICKING_VIEWS)) {
-    if (splitByTeam && config.near) continue;
+    if (splitByTeam && (config.near || config.under50)) continue;
     const states = new Map(), streaks = [];
     const save = (state, miss = null, gap = null) => {
       const before = config.near ? state.beforeMiss : null;
@@ -137,16 +139,22 @@ export function calculateKickingStreaks(attempts, players = new Map(), currentId
         teams: before ? [...new Set([...before.teams, state.miss.team, ...state.teams])] : [...state.teams],
         start, last: state.last, endedBy: miss ? { ...point(miss), result: miss.result } : null,
         active: !miss && !gap && currentIds.has(state.id), startUnknown: !knownStart,
-        lowerBound: !knownStart || !!gap, gapAfter: gap ? { date: gap.date, game: gap.game, source: gap.source } : null,
+        lowerBound: !knownStart || !!gap, gapAfter: gap ? { date: gap.date, game: gap.game, source: gap.source,
+          ...(gap.reason ? { reason: gap.reason } : {}) } : null,
         ...(config.near ? { missed: state.miss, beforeMiss: before.length, afterMiss: state.length } : {}) });
     };
     for (const kick of ordered) {
       if (!config.combined && kick.type !== 'FG' && kick.type !== 'gap') continue;
+      // Filter attempts before finding runs, rather than filtering completed
+      // streaks. A long attempt, made or missed, has no effect on these views.
+      const rangedFG = config.under50 && kick.type === 'FG';
+      const unknownDistance = rangedFG && (!Number.isFinite(kick.distance) || kick.distance <= 0);
+      if (rangedFG && !unknownDistance && kick.distance >= 50) continue;
       if (!states.has(kick.id)) states.set(kick.id, { id: kick.id, name: kick.shortName, length: 0,
         knownStart: Number(players.get(kick.id)?.rookieSeason || 0) >= FIRST_SEASON, teams: new Set(), fg: 0, xp: 0 });
       const state = states.get(kick.id);
-      if (kick.type === 'gap') {
-        save(state, null, kick);
+      if (kick.type === 'gap' || unknownDistance) {
+        save(state, null, unknownDistance ? { ...kick, reason: 'unknown-distance' } : kick);
         state.length = 0; state.fg = 0; state.xp = 0; state.teams = new Set(); state.knownStart = false;
         state.beforeMiss = null; state.miss = null;
         continue;

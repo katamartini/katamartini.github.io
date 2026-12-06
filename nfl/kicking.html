@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NFL kicking streaks and one-miss near-streaks: field goals and combined field goals plus extra points, with play-by-play since 1999.">
+  <meta name="description" content="NFL kicking streaks and one-miss near-streaks: field goals and combined field goals plus extra points, including under-50-yard views, with play-by-play since 1999.">
   <meta name="theme-color" content="#f4f5f1">
   <link rel="canonical" href="https://kmartini.com/nfl/kicking.html">
   <link rel="icon" type="image/svg+xml" href="/nfl/football.svg">
@@ -57,8 +57,8 @@
   <main>
     <a class="back" href="/nfl">← NFL index</a>
     <h1>Kicking streaks</h1>
-    <p class="intro">Flawless runs of made kicks, plus near-streaks with just one miss in the middle. Every qualifying run in the available play-by-play since 1999 is listed. The flawless views also include a partial archive of documented older runs.</p>
-    <nav class="views" aria-label="Kicking views"><a href="#fg">20+ field goals</a><a href="#all">40+ FG + extra points</a><a href="#near-fg">Top 100 FG near-streaks</a><a href="#near-all">Top 100 FG + XP near-streaks</a></nav>
+    <p class="intro">Flawless runs of made kicks, plus near-streaks with just one miss in the middle. Compare all distances or just field goals under 50 yards, with or without extra points. The all-distance flawless views also include a partial archive of documented older runs.</p>
+    <nav class="views" aria-label="Kicking views"><a href="#fg">20+ field goals</a><a href="#all">40+ FG + extra points</a><a href="#under-50-fg">Under 50 yards · FG</a><a href="#under-50-all">Under 50 yards · FG + XP</a><a href="#near-fg">Top 100 FG near-streaks</a><a href="#near-all">Top 100 FG + XP near-streaks</a></nav>
     <h2 id="view-heading">Consecutive made field goals</h2>
     <p id="status" class="meta" role="status">Loading streaks…</p>
     <div class="toolbar">
@@ -74,9 +74,9 @@
     <noscript><p>Enable JavaScript to display the kicking streaks.</p></noscript>
     <div class="method">
       <p id="view-note">Only field-goal attempts count in this view; an extra-point miss does not end a field-goal streak.</p>
-      <p>Near-streaks contain exactly one missed or blocked kick, with at least one make on each side. Each row joins the complete make-runs immediately before and after that miss; the next miss ends it. Neighboring near-streaks can overlap. “Made / attempts” includes the lone miss in the attempt total; the split below it shows makes before + one miss + makes after. The 20/40 cutoffs and ranks use total attempts: the flawless streak that would exist if that one kick had been made. FG and XP columns count actual makes. Each near-streak view is limited to its top 100 runs; filters and column sorting operate within that list.</p>
-      <p>Regular-season attempts only; postseason and preseason games are excluded. Streaks carry across seasons and team changes. A miss or blocked kick ends a streak. Two-point tries, fake/aborted tries with no kick, and plays nullified by penalty do not count.</p>
-      <p>Start and most recent dates are the first and last made kicks in the run. “Ended by” is the next missed or blocked attempt. “Unbroken · inactive” means no later miss is recorded, but the kicker is not on a current roster. Active roster status includes injured/reserve and practice-squad players.</p>
+      <p id="near-note" hidden>Near-streaks contain exactly one missed or blocked kick, with at least one make on each side. Each row joins the complete make-runs immediately before and after that miss; the next miss ends it. Neighboring near-streaks can overlap. “Made / attempts” includes the lone miss in the attempt total; the split below it shows makes before + one miss + makes after. The 20/40 cutoffs and ranks use total attempts: the flawless streak that would exist if that one kick had been made. FG and XP columns count actual makes. Each near-streak view is limited to its top 100 runs; filters and column sorting operate within that list.</p>
+      <p>Regular-season attempts only; postseason and preseason games are excluded. Streaks carry across seasons and team changes. In the flawless views, a qualifying miss or block ends a streak. Two-point tries, fake/aborted tries with no kick, and plays nullified by penalty do not count.</p>
+      <p>Start and most recent dates are the first and last made kicks in the run. “Ended by” is the next missed or blocked attempt that counts in that view. “Unbroken · inactive” means no later miss is recorded, but the kicker is not on a current roster. Active roster status includes injured/reserve and practice-squad players.</p>
       <p>Play-by-play coverage starts in 1999. Older rows are a partial archive of individually verified regular-season records, with source links under the kicker’s name. A season range is not an exact start date; unverified dates are left blank. “Documented” does not mean all older streaks have been found.</p>
       <p>A ≥ total is a lower bound where a start or end crosses missing attempt data, or only a segment is documented. Gary Anderson’s combined row includes his perfect 1998 regular season (35 FG + 59 XP), not an exact full multi-season streak. Playoff totals are not substituted for regular-season streaks. Near-streaks use only the available attempt sequences since 1999 and never bridge a data gap; older documented flawless runs are not stitched together. Rank stays the same when filtering.</p>
       <p id="gap-note"></p>
@@ -86,7 +86,7 @@
   <script type="module">
     import { TEAMS } from './divstreaks-data.mjs';
     import { normalizeName } from './franchise-leaders-data.mjs';
-    import { KICKING_VIEWS, kickingView } from './kicking-data.mjs?v=near-top100-1';
+    import { KICKING_VIEWS, kickingView } from './kicking-data.mjs?v=under-50-1';
     const head = document.getElementById('table-head'), body = document.getElementById('table-body');
     const filter = document.getElementById('team-filter'), search = document.getElementById('kicker-search'), activeOnly = document.getElementById('active-only');
     const status = document.getElementById('status'), headers = new Map();
@@ -99,7 +99,7 @@
     function render() {
       if (!data) return;
       const config = KICKING_VIEWS[view];
-      status.textContent = `Regular season · Play-by-play: 1999–${data.season}${config.near ? ' · One miss per run' : ' · Partial pre-1999 archive'} · Games through ${dateText(data.through)} · Rosters: ${data.season} Week ${data.rosterWeek}`;
+      status.textContent = `Regular season · Play-by-play: 1999–${data.season}${config.near ? ' · One miss per run' : config.under50 ? '' : ' · Partial pre-1999 archive'} · Games through ${dateText(data.through)} · Rosters: ${data.season} Week ${data.rosterWeek}`;
       const query = normalizeName(search.value);
       const rows = data.views[view].slice(0, config.limit).map((row, i) => ({ ...row, rank: i + 1 })).filter(row =>
         (filter.value === 'all' || row.teams.includes(filter.value)) && normalizeName(row.name).includes(query) && (!activeOnly.checked || row.active));
@@ -125,7 +125,7 @@
         const missCell = miss => { const cell = make('td', 'date', miss ? dateText(miss.date) : '—'); if (miss) cell.append(make('span', 'detail', `${miss.result === 'blocked' ? 'Blocked' : 'Missed'} ${miss.distance && miss.type === 'FG' ? `${miss.distance}-yd ` : ''}${miss.type} vs ${TEAMS[miss.opponent].name}`)); return cell; };
         if (config.near) tr.append(missCell(row.missed));
         const ended = missCell(row.endedBy);
-        if (row.gapAfter) { ended.textContent = dateText(row.gapAfter.date); ended.append(make('span', 'detail', 'Attempt order unavailable')); }
+        if (row.gapAfter) { ended.textContent = dateText(row.gapAfter.date); ended.append(make('span', 'detail', row.gapAfter.reason === 'unknown-distance' ? 'Field-goal distance unavailable' : 'Attempt order unavailable')); }
         if (row.archive && !row.endedBy) ended.append(make('span', 'detail', row.segment ? 'Full run not reconstructed' : 'Date unverified'));
         tr.append(ended, make('td', row.active ? 'active-label' : '', statusText(row))); fragment.append(tr);
       }
@@ -139,15 +139,23 @@
       const config = KICKING_VIEWS[view];
       document.getElementById('view-heading').textContent = config.near
         ? `Top 100 near-streaks: ${config.combined ? 'FG + extra points' : 'field goals'}`
+        : config.under50 ? `Longest streaks: ${config.label}`
         : config.combined ? 'Consecutive made kicks: FG + extra points' : 'Consecutive made field goals';
-      document.getElementById('view-note').textContent = (config.combined
-        ? 'Every field goal and extra point is one attempt, in game order. These are consecutive kicks, not a point total.'
-        : 'Only field-goal attempts count in this view; extra-point misses are ignored.') +
-        (config.near ? ' One miss is allowed inside the run; a second miss ends it.' : ' A missed or blocked attempt ends the streak.');
+      document.getElementById('near-note').hidden = !config.near;
+      document.getElementById('view-note').textContent = config.under50
+        ? `Field goals from 50 yards or farther are skipped, whether made or missed. ${config.combined
+          ? 'Extra-point makes count; extra-point misses or blocks end the streak.'
+          : 'Extra points are skipped.'} A missed or blocked field goal under 50 yards ends the streak. Runs are not joined across unknown field-goal distances. Showing runs of ${config.minimum}+ since 1999.`
+        : (config.combined
+          ? 'Every field goal and extra point is one attempt, in game order. These are consecutive kicks, not a point total.'
+          : 'Only field-goal attempts count in this view; extra-point misses are ignored.') +
+          (config.near ? ' One miss is allowed inside the run; a second miss ends it.' : ' A missed or blocked attempt ends the streak.');
       document.getElementById('active-hint').textContent = config.near
         ? 'Green rows: ongoing near-streaks by current roster kickers, with makes after the lone miss and no second miss yet.'
         : 'Green rows: unbroken streaks by kickers currently on an NFL roster.';
-      document.getElementById('table-caption').textContent = `${config.minimum}+ ${config.combined ? 'field-goal and extra-point' : 'field-goal'} attempts ${config.near ? 'with exactly one internal miss, since 1999' : 'without a miss, since 1999 plus partial older archive'}`;
+      document.getElementById('table-caption').textContent = config.under50
+        ? `${config.minimum}+ consecutive makes: ${config.label}, since 1999`
+        : `${config.minimum}+ ${config.combined ? 'field-goal and extra-point' : 'field-goal'} attempts ${config.near ? 'with exactly one internal miss, since 1999' : 'without a miss, since 1999 plus partial older archive'}`;
       document.querySelector('table').classList.toggle('combined', config.combined);
       document.querySelector('table').classList.toggle('near', !!config.near);
       for (const link of document.querySelectorAll('.views a')) { if (link.hash === `#${view}`) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current'); }
@@ -163,7 +171,7 @@
     filter.addEventListener('change', render); search.addEventListener('input', render); activeOnly.addEventListener('change', render);
     window.addEventListener('hashchange', selectView); selectView();
     try {
-      const response = await fetch('../data/kicking.json?v=near-top100-1', { cache: 'no-cache' }); if (!response.ok) throw new Error('Data unavailable');
+      const response = await fetch('../data/kicking.json?v=under-50-1', { cache: 'no-cache' }); if (!response.ok) throw new Error('Data unavailable');
       const saved = await response.json();
       if (![1, 2].includes(saved.schemaVersion) || saved.firstSeason !== 1999 || Object.entries(KICKING_VIEWS).some(([key, config]) =>
         !Array.isArray(saved.views?.[key]) || saved.views[key].some(row => typeof row.name !== 'string' || !Number.isInteger(row.length) || row.length < config.minimum ||
@@ -171,6 +179,8 @@
           (config.near && (!row.missed?.date || !TEAMS[row.missed.opponent] || !['FG', 'XP'].includes(row.missed.type) ||
             !['missed', 'failed', 'blocked'].includes(row.missed.result) || !Number.isInteger(row.beforeMiss) || row.beforeMiss < 1 ||
             !Number.isInteger(row.afterMiss) || row.afterMiss < 1 || row.beforeMiss + row.afterMiss + 1 !== row.length || row.archive)) ||
+          (config.under50 && (row.archive || [row.start, row.last, row.endedBy].some(kick => kick?.type === 'FG' &&
+            (!Number.isFinite(kick.distance) || kick.distance <= 0 || kick.distance >= 50)))) ||
           (!row.archive && (!row.start?.date || !row.last?.date)) || (row.archive && (!row.period || !row.source?.startsWith('https://') || row.active || !row.note || !row.start || !row.last)) || typeof row.active !== 'boolean'))) throw new Error('Incomplete data');
       data = saved; render();
       const gapNote = document.getElementById('gap-note');
