@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 13,
-  "sourceHash": "08ad70ffb4642d022348be9b78a5075469cd8b7a9a6d4ce130dc17c828f2aed7",
+  "sourceHash": "31cff30ff771bb7fb8591e4dde430bfe7be3d833ecf6020b8e791b198ef72cd1",
   "careerYards": [
     0,
     26,
@@ -109,7 +109,8 @@ window.JJ23K_DATA = {
     8873,
     8947,
     9033,
-    9107
+    9107,
+    9326
   ],
   "leaders": [
     [
@@ -274,23 +275,23 @@ window.JJ23K_DATA = {
     ],
     [
       17,
+      "Mike Evans",
+      13674,
+      905,
+      15.1,
+      112,
+      622,
+      4
+    ],
+    [
+      18,
       "Travis Kelce",
       13673,
       1128,
       12.1,
       86,
       671,
-      6
-    ],
-    [
-      18,
-      "Mike Evans",
-      13620,
-      901,
-      15.1,
-      112,
-      568,
-      3
+      5
     ],
     [
       19,
@@ -375,11 +376,11 @@ window.JJ23K_DATA = {
     [
       27,
       "Keenan Allen",
-      12514,
-      1105,
+      12613,
+      1112,
       11.3,
-      71,
-      463,
+      72,
+      562,
       6
     ],
     [
@@ -445,11 +446,11 @@ window.JJ23K_DATA = {
     [
       34,
       "Stefon Diggs",
-      12001,
-      989,
+      12031,
+      992,
       12.1,
       80,
-      497,
+      527,
       4
     ],
     [
@@ -774,6 +775,16 @@ window.JJ23K_DATA = {
     ],
     [
       67,
+      "Justin Jefferson",
+      9326,
+      647,
+      14.4,
+      47,
+      846,
+      31
+    ],
+    [
+      68,
       "Rob Gronkowski",
       9286,
       621,
@@ -783,7 +794,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      68,
+      69,
       "Raymond Berry",
       9275,
       631,
@@ -793,7 +804,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      69,
+      70,
       "Emmanuel Sanders",
       9245,
       704,
@@ -803,7 +814,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      70,
+      71,
       "Herman Moore",
       9174,
       670,
@@ -813,7 +824,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      71,
+      72,
       "Anthony Miller",
       9148,
       595,
@@ -823,7 +834,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      72,
+      73,
       "Charley Taylor",
       9110,
       649,
@@ -831,16 +842,6 @@ window.JJ23K_DATA = {
       79,
       null,
       null
-    ],
-    [
-      73,
-      "Justin Jefferson",
-      9107,
-      634,
-      14.4,
-      46,
-      627,
-      25
     ],
     [
       74,
@@ -984,6 +985,16 @@ window.JJ23K_DATA = {
     ],
     [
       88,
+      "DJ Moore",
+      8729,
+      645,
+      13.5,
+      45,
+      516,
+      17
+    ],
+    [
+      89,
       "John Stallworth",
       8723,
       537,
@@ -993,7 +1004,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      89,
+      90,
       "Johnnie Morton",
       8719,
       624,
@@ -1003,17 +1014,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      90,
-      "DJ Moore",
-      8694,
-      641,
-      13.6,
-      45,
-      481,
-      15
+      91,
+      "George Kittle",
+      8712,
+      647,
+      13.5,
+      61,
+      704,
+      17
     ],
     [
-      91,
+      92,
       "Cliff Branch",
       8685,
       501,
@@ -1023,7 +1034,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      92,
+      93,
       "Greg Olsen",
       8683,
       742,
@@ -1033,34 +1044,24 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      93,
+      94,
       "Cooper Kupp",
       8679,
       708,
       12.3,
       63,
       310,
-      8
+      7
     ],
     [
-      94,
+      95,
       "CeeDee Lamb",
       8658,
       666,
       13,
       50,
       1242,
-      25
-    ],
-    [
-      95,
-      "George Kittle",
-      8654,
-      644,
-      13.4,
-      60,
-      646,
-      13
+      24
     ],
     [
       96,
