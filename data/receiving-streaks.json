@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T19:05:30.444Z",
+  "checkedAt": "2026-12-08T18:09:52.832Z",
   "season": 2026,
-  "through": "2026-12-06",
+  "through": "2026-12-07",
   "latestWeek": 13,
   "rosterWeek": 13,
   "firstStatsSeason": 1999,
@@ -38,7 +38,7 @@
       "reason": "Unassigned catches; game excluded conservatively"
     }
   ],
-  "sourceHash": "6911aae7bfe1e094dc39bdf326d178ea38bfdd8e553283eabbc63d0fe0d2f5cb",
+  "sourceHash": "229baa58530672d3140ee2116ec4765903942875510e7670af9fb7dc638fd256",
   "sources": [
     {
       "kind": "stats",
@@ -7755,7 +7755,7 @@
       "id": "00-0038543:2023_01_LA_SEA",
       "playerId": "00-0038543",
       "name": "Jaxon Smith-Njigba",
-      "length": 62,
+      "length": 63,
       "start": {
         "date": "2023-09-10",
         "season": 2023,
@@ -7764,11 +7764,11 @@
         "opponent": "LA"
       },
       "last": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "season": 2026,
-        "game": "2026_12_SEA_SF",
+        "game": "2026_13_DAL_SEA",
         "team": "SEA",
-        "opponent": "SF"
+        "opponent": "DAL"
       },
       "teams": [
         "SEA"
@@ -7785,8 +7785,8 @@
           "scope": "Recorded NFL",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 62,
-          "rank": 108,
+          "length": 63,
+          "rank": 105,
           "tied": true,
           "record": 274,
           "recordHolders": [
@@ -7807,34 +7807,18 @@
             }
           ],
           "nextHigher": {
-            "length": 63,
-            "rank": 105,
+            "length": 64,
+            "rank": 98,
             "holders": [
               {
-                "id": "00-0033699:2021_02_DAL_LAC",
-                "name": "Austin Ekeler",
+                "id": "00-0032009:2016_01_TB_ATL",
+                "name": "Adam Humphries",
                 "teams": [
-                  "LAC",
-                  "WAS"
+                  "TB",
+                  "TEN"
                 ],
                 "opponent": null,
-                "length": 63,
-                "firstSeason": 2021,
-                "lastSeason": 2026,
-                "years": "2021–2026",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0027061:2016_01_GB_JAX",
-                "name": "Jared Cook",
-                "teams": [
-                  "GB",
-                  "LV",
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 63,
+                "length": 64,
                 "firstSeason": 2016,
                 "lastSeason": 2020,
                 "years": "2016–2020",
@@ -7842,23 +7826,98 @@
                 "lowerBound": false
               },
               {
-                "id": "00-0020536:2001_01_WAS_SD",
-                "name": "LaDainian Tomlinson",
+                "id": "00-0028434:2014_01_GB_SEA",
+                "name": "Doug Baldwin",
                 "teams": [
-                  "LAC"
+                  "SEA"
                 ],
                 "opponent": null,
-                "length": 63,
-                "firstSeason": 2001,
-                "lastSeason": 2004,
-                "years": "2001–2004",
+                "length": 64,
+                "firstSeason": 2014,
+                "lastSeason": 2017,
+                "years": "2014–2017",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0030472:2013_01_PHI_WAS",
+                "name": "Jordan Reed",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": null,
+                "length": 64,
+                "firstSeason": 2013,
+                "lastSeason": 2018,
+                "years": "2013–2018",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0029664:2012_01_PHI_CLE",
+                "name": "Josh Gordon",
+                "teams": [
+                  "CLE",
+                  "NE",
+                  "SEA",
+                  "KC"
+                ],
+                "opponent": null,
+                "length": 64,
+                "firstSeason": 2012,
+                "lastSeason": 2021,
+                "years": "2012–2021",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0000339:1999_01_NE_NYJ",
+                "name": "Richie Anderson",
+                "teams": [
+                  "NYJ"
+                ],
+                "opponent": null,
+                "length": 64,
+                "firstSeason": 1999,
+                "lastSeason": 2002,
+                "years": "1999–2002",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "00-0032385:2016_13_NYG_PIT",
+                "name": "Sterling Shepard",
+                "teams": [
+                  "NYG"
+                ],
+                "opponent": null,
+                "length": 64,
+                "firstSeason": 2016,
+                "lastSeason": 2022,
+                "years": "2016–2022",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "00-0022427:2011_01_NE_MIA",
+                "name": "Wes Welker",
+                "teams": [
+                  "NE",
+                  "DEN",
+                  "LA"
+                ],
+                "opponent": null,
+                "length": 64,
+                "firstSeason": 2011,
+                "lastSeason": 2015,
+                "years": "2011–2015",
                 "active": false,
                 "lowerBound": true
               }
             ]
           },
           "next": {
-            "rank": 105,
+            "rank": 98,
             "tied": true
           },
           "lowerBound": false
@@ -7867,7 +7926,7 @@
           "scope": "SEA",
           "coverage": "1999+ game logs plus documented older records",
           "partial": true,
-          "length": 62,
+          "length": 63,
           "rank": 5,
           "tied": false,
           "record": 177,
@@ -7908,8 +7967,8 @@
             ]
           },
           "next": {
-            "rank": 5,
-            "tied": false
+            "rank": 4,
+            "tied": true
           },
           "lowerBound": false
         },
@@ -9978,7 +10037,7 @@
       "value": 192,
       "action": "Extended from 191 to 192 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_02_IND_KC",
@@ -10000,7 +10059,7 @@
       "value": 193,
       "action": "Extended from 192 to 193 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_03_KC_MIA",
@@ -10022,7 +10081,7 @@
       "value": 194,
       "action": "Extended from 193 to 194 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_04_KC_LV",
@@ -10044,7 +10103,7 @@
       "value": 195,
       "action": "Extended from 194 to 195 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_06_LAC_KC",
@@ -10066,7 +10125,7 @@
       "value": 196,
       "action": "Extended from 195 to 196 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_07_KC_SEA",
@@ -10088,7 +10147,7 @@
       "value": 197,
       "action": "Extended from 196 to 197 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_08_KC_DEN",
@@ -10110,7 +10169,7 @@
       "value": 198,
       "action": "Extended from 197 to 198 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_09_NYJ_KC",
@@ -10132,7 +10191,7 @@
       "value": 199,
       "action": "Extended from 198 to 199 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_10_KC_ATL",
@@ -10154,7 +10213,7 @@
       "value": 200,
       "action": "Extended from 199 to 200 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_11_ARI_KC",
@@ -10176,7 +10235,7 @@
       "value": 201,
       "action": "Extended from 200 to 201 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_12_KC_BUF",
@@ -10198,7 +10257,7 @@
       "value": 202,
       "action": "Extended from 201 to 202 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030506:2014_01_TEN_KC:2026_13_KC_LA",
@@ -10220,7 +10279,7 @@
       "value": 203,
       "action": "Extended from 202 to 203 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_01_WAS_PHI",
@@ -10242,7 +10301,7 @@
       "value": 162,
       "action": "Extended from 161 to 162 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_02_WAS_DAL",
@@ -10264,7 +10323,7 @@
       "value": 163,
       "action": "Extended from 162 to 163 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_03_SEA_WAS",
@@ -10286,7 +10345,7 @@
       "value": 164,
       "action": "Extended from 163 to 164 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_04_IND_WAS",
@@ -10308,7 +10367,7 @@
       "value": 165,
       "action": "Extended from 164 to 165 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_06_WAS_SF",
@@ -10330,7 +10389,7 @@
       "value": 166,
       "action": "Extended from 165 to 166 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_08_PHI_WAS",
@@ -10352,7 +10411,7 @@
       "value": 167,
       "action": "Extended from 166 to 167 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_09_LA_WAS",
@@ -10374,7 +10433,7 @@
       "value": 168,
       "action": "Extended from 167 to 168 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_10_WAS_NYG",
@@ -10396,7 +10455,7 @@
       "value": 169,
       "action": "Extended from 168 to 169 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_11_CIN_WAS",
@@ -10418,7 +10477,7 @@
       "value": 170,
       "action": "Extended from 169 to 170 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_12_WAS_ARI",
@@ -10440,7 +10499,7 @@
       "value": 171,
       "action": "Extended from 170 to 171 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031588:2015_04_MIN_DEN:2026_13_WAS_TEN",
@@ -10462,7 +10521,7 @@
       "value": 172,
       "action": "Extended from 171 to 172 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_01_SF_LA",
@@ -10484,7 +10543,7 @@
       "value": 160,
       "action": "Extended from 159 to 160 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_02_NYG_LA",
@@ -10506,7 +10565,7 @@
       "value": 161,
       "action": "Extended from 160 to 161 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_03_LA_DEN",
@@ -10528,7 +10587,7 @@
       "value": 162,
       "action": "Extended from 161 to 162 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_04_LA_PHI",
@@ -10550,7 +10609,7 @@
       "value": 163,
       "action": "Extended from 162 to 163 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_05_BUF_LA",
@@ -10572,7 +10631,7 @@
       "value": 164,
       "action": "Extended from 163 to 164 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0031381:2015_08_GB_DEN:2026_06_ARI_LA",
@@ -10594,7 +10653,7 @@
       "value": 165,
       "action": "Extended from 164 to 165 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_01_BAL_IND",
@@ -10616,7 +10675,7 @@
       "value": 104,
       "action": "Extended from 103 to 104 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_02_IND_KC",
@@ -10638,7 +10697,7 @@
       "value": 105,
       "action": "Extended from 104 to 105 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_03_HOU_IND",
@@ -10660,7 +10719,7 @@
       "value": 106,
       "action": "Extended from 105 to 106 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_05_IND_PIT",
@@ -10682,7 +10741,7 @@
       "value": 107,
       "action": "Extended from 106 to 107 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_06_TEN_IND",
@@ -10704,7 +10763,7 @@
       "value": 108,
       "action": "Extended from 107 to 108 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_07_IND_MIN",
@@ -10726,7 +10785,7 @@
       "value": 109,
       "action": "Extended from 108 to 109 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_08_IND_JAX",
@@ -10748,7 +10807,7 @@
       "value": 110,
       "action": "Extended from 109 to 110 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_09_DAL_IND",
@@ -10770,7 +10829,7 @@
       "value": 111,
       "action": "Extended from 110 to 111 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_10_SF_DAL",
@@ -10792,7 +10851,7 @@
       "value": 112,
       "action": "Extended from 111 to 112 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_11_MIN_SF",
@@ -10814,7 +10873,7 @@
       "value": 113,
       "action": "Extended from 112 to 113 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_12_SEA_SF",
@@ -10836,7 +10895,7 @@
       "value": 114,
       "action": "Extended from 113 to 114 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0030279:2018_16_BAL_LAC:2026_13_SF_NYG",
@@ -10858,7 +10917,7 @@
       "value": 115,
       "action": "Extended from 114 to 115 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_01_ATL_PIT",
@@ -10880,7 +10939,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_02_PIT_NE",
@@ -10902,7 +10961,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_03_CIN_PIT",
@@ -10924,7 +10983,7 @@
       "value": 100,
       "action": "Extended from 99 to 100 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_04_PIT_CLE",
@@ -10946,7 +11005,7 @@
       "value": 101,
       "action": "Extended from 100 to 101 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_05_IND_PIT",
@@ -10968,7 +11027,7 @@
       "value": 102,
       "action": "Extended from 101 to 102 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_06_PIT_TB",
@@ -10990,7 +11049,7 @@
       "value": 103,
       "action": "Extended from 102 to 103 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_07_PIT_NO",
@@ -11012,7 +11071,7 @@
       "value": 104,
       "action": "Extended from 103 to 104 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_08_CLE_PIT",
@@ -11034,7 +11093,7 @@
       "value": 105,
       "action": "Extended from 104 to 105 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_10_PIT_CIN",
@@ -11056,7 +11115,7 @@
       "value": 106,
       "action": "Extended from 105 to 106 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_11_PIT_PHI",
@@ -11078,7 +11137,7 @@
       "value": 107,
       "action": "Extended from 106 to 107 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_12_DEN_PIT",
@@ -11100,7 +11159,7 @@
       "value": 108,
       "action": "Extended from 107 to 108 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035640:2019_17_SF_SEA:2026_13_HOU_PIT",
@@ -11122,7 +11181,7 @@
       "value": 109,
       "action": "Extended from 108 to 109 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_01_GB_MIN",
@@ -11144,7 +11203,7 @@
       "value": 95,
       "action": "Extended from 94 to 95 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_02_MIN_CHI",
@@ -11166,7 +11225,7 @@
       "value": 96,
       "action": "Extended from 95 to 96 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_03_MIN_TB",
@@ -11188,7 +11247,7 @@
       "value": 97,
       "action": "Extended from 96 to 97 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_05_MIN_NO",
@@ -11210,7 +11269,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_07_IND_MIN",
@@ -11232,7 +11291,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_08_MIN_DET",
@@ -11254,7 +11313,7 @@
       "value": 100,
       "action": "Extended from 99 to 100 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_09_BUF_MIN",
@@ -11276,7 +11335,7 @@
       "value": 101,
       "action": "Extended from 100 to 101 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_10_MIN_GB",
@@ -11298,7 +11357,7 @@
       "value": 102,
       "action": "Extended from 101 to 102 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_11_MIN_SF",
@@ -11320,7 +11379,7 @@
       "value": 103,
       "action": "Extended from 102 to 103 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_12_ATL_MIN",
@@ -11342,7 +11401,7 @@
       "value": 104,
       "action": "Extended from 103 to 104 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036322:2020_01_GB_MIN:2026_13_CAR_MIN",
@@ -11364,7 +11423,7 @@
       "value": 105,
       "action": "Extended from 104 to 105 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_01_ATL_PIT",
@@ -11386,7 +11445,7 @@
       "value": 96,
       "action": "Extended from 95 to 96 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_03_CIN_PIT",
@@ -11408,7 +11467,7 @@
       "value": 97,
       "action": "Extended from 96 to 97 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_04_PIT_CLE",
@@ -11430,7 +11489,7 @@
       "value": 98,
       "action": "Extended from 97 to 98 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_12_DEN_PIT",
@@ -11452,7 +11511,7 @@
       "value": 99,
       "action": "Extended from 98 to 99 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036252:2020_01_IND_JAX:2026_13_HOU_PIT",
@@ -11474,7 +11533,7 @@
       "value": 100,
       "action": "Extended from 99 to 100 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_01_TB_CIN",
@@ -11496,7 +11555,7 @@
       "value": 79,
       "action": "Extended from 78 to 79 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_02_CIN_HOU",
@@ -11518,7 +11577,7 @@
       "value": 80,
       "action": "Extended from 79 to 80 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_03_CIN_PIT",
@@ -11540,7 +11599,7 @@
       "value": 81,
       "action": "Extended from 80 to 81 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_04_JAX_CIN",
@@ -11562,7 +11621,7 @@
       "value": 82,
       "action": "Extended from 81 to 82 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_05_CIN_MIA",
@@ -11584,7 +11643,7 @@
       "value": 83,
       "action": "Extended from 82 to 83 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_07_CIN_BAL",
@@ -11606,7 +11665,7 @@
       "value": 84,
       "action": "Extended from 83 to 84 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_08_TEN_CIN",
@@ -11628,7 +11687,7 @@
       "value": 85,
       "action": "Extended from 84 to 85 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_09_CIN_ATL",
@@ -11650,7 +11709,7 @@
       "value": 86,
       "action": "Extended from 85 to 86 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_10_PIT_CIN",
@@ -11672,7 +11731,7 @@
       "value": 87,
       "action": "Extended from 86 to 87 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_11_CIN_WAS",
@@ -11694,7 +11753,7 @@
       "value": 88,
       "action": "Extended from 87 to 88 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_12_NO_CIN",
@@ -11716,7 +11775,7 @@
       "value": 89,
       "action": "Extended from 88 to 89 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036900:2021_01_MIN_CIN:2026_13_CIN_CLE",
@@ -11738,7 +11797,7 @@
       "value": 90,
       "action": "Extended from 89 to 90 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_01_CLE_JAX",
@@ -11760,7 +11819,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_02_JAX_DEN",
@@ -11782,7 +11841,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_03_NE_JAX",
@@ -11804,7 +11863,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_04_JAX_CIN",
@@ -11826,7 +11885,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_05_PHI_JAX",
@@ -11848,7 +11907,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_06_HOU_JAX",
@@ -11870,7 +11929,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_08_IND_JAX",
@@ -11892,7 +11951,7 @@
       "value": 72,
       "action": "Extended from 71 to 72 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_09_JAX_BAL",
@@ -11914,7 +11973,7 @@
       "value": 73,
       "action": "Extended from 72 to 73 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_10_JAX_TEN",
@@ -11936,7 +11995,7 @@
       "value": 74,
       "action": "Extended from 73 to 74 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_11_JAX_NYG",
@@ -11958,7 +12017,7 @@
       "value": 75,
       "action": "Extended from 74 to 75 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_12_TEN_JAX",
@@ -11980,7 +12039,7 @@
       "value": 76,
       "action": "Extended from 75 to 76 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034960:2021_15_NE_IND:2026_13_JAX_CHI",
@@ -12002,7 +12061,7 @@
       "value": 77,
       "action": "Extended from 76 to 77 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_01_NE_SEA",
@@ -12024,7 +12083,7 @@
       "value": 73,
       "action": "Extended from 72 to 73 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_06_NYJ_NE",
@@ -12046,7 +12105,7 @@
       "value": 74,
       "action": "Extended from 73 to 74 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_07_NE_CHI",
@@ -12068,7 +12127,7 @@
       "value": 75,
       "action": "Extended from 74 to 75 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035676:2021_05_TEN_JAX:2026_10_NE_DET",
@@ -12090,7 +12149,7 @@
       "value": 76,
       "action": "Extended from 75 to 76 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_02_NO_BAL",
@@ -12112,7 +12171,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_03_LV_NO",
@@ -12134,7 +12193,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_04_ATL_NO",
@@ -12156,7 +12215,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_05_MIN_NO",
@@ -12178,7 +12237,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_06_NO_NYG",
@@ -12200,7 +12259,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_07_PIT_NO",
@@ -12222,7 +12281,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_09_CLE_NO",
@@ -12244,7 +12303,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_10_CAR_NO",
@@ -12266,7 +12325,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_11_NO_CHI",
@@ -12288,7 +12347,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_12_NO_CIN",
@@ -12310,7 +12369,7 @@
       "value": 72,
       "action": "Extended from 71 to 72 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033906:2021_05_NO_WAS:2026_13_GB_NO",
@@ -12332,7 +12391,7 @@
       "value": 73,
       "action": "Extended from 72 to 73 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_01_BUF_HOU",
@@ -12354,7 +12413,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_02_CIN_HOU",
@@ -12376,7 +12435,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_03_HOU_IND",
@@ -12398,7 +12457,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_04_DAL_HOU",
@@ -12420,7 +12479,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_05_HOU_TEN",
@@ -12442,7 +12501,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_06_HOU_JAX",
@@ -12464,7 +12523,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_07_NYG_HOU",
@@ -12486,7 +12545,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_09_HOU_LAC",
@@ -12508,7 +12567,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_10_HOU_CLE",
@@ -12530,7 +12589,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_11_IND_HOU",
@@ -12552,7 +12611,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_12_BAL_HOU",
@@ -12574,7 +12633,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0034383:2022_07_DET_DAL:2026_13_HOU_PIT",
@@ -12596,7 +12655,7 @@
       "value": 72,
       "action": "Extended from 71 to 72 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_01_GB_MIN",
@@ -12618,7 +12677,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_02_MIN_CHI",
@@ -12640,7 +12699,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_03_MIN_TB",
@@ -12662,7 +12721,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_04_MIA_MIN",
@@ -12684,7 +12743,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_05_MIN_NO",
@@ -12706,7 +12765,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_07_IND_MIN",
@@ -12728,7 +12787,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_08_MIN_DET",
@@ -12750,7 +12809,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_09_BUF_MIN",
@@ -12772,7 +12831,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_11_MIN_SF",
@@ -12794,7 +12853,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_12_ATL_MIN",
@@ -12816,7 +12875,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0035229:2021_11_DET_CLE:2026_13_CAR_MIN",
@@ -12838,7 +12897,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_01_ARI_LAC",
@@ -12860,7 +12919,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_02_SEA_ARI",
@@ -12882,7 +12941,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_03_ARI_SF",
@@ -12904,7 +12963,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_04_ARI_NYG",
@@ -12926,7 +12985,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_05_DET_ARI",
@@ -12948,7 +13007,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_06_ARI_LA",
@@ -12970,7 +13029,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_07_DEN_ARI",
@@ -12992,7 +13051,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_08_ARI_DAL",
@@ -13014,7 +13073,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_09_ARI_SEA",
@@ -13036,7 +13095,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_10_LA_ARI",
@@ -13058,7 +13117,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_11_ARI_KC",
@@ -13080,7 +13139,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_12_WAS_ARI",
@@ -13102,7 +13161,7 @@
       "value": 70,
       "action": "Extended from 69 to 70 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037744:2022_10_ARI_LA:2026_13_PHI_ARI",
@@ -13124,7 +13183,7 @@
       "value": 71,
       "action": "Extended from 70 to 71 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_01_WAS_PHI",
@@ -13146,7 +13205,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_02_PHI_TEN",
@@ -13168,7 +13227,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_03_PHI_CHI",
@@ -13190,7 +13249,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_06_CAR_PHI",
@@ -13212,7 +13271,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_11_PIT_PHI",
@@ -13234,7 +13293,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_12_PHI_DAL",
@@ -13256,7 +13315,7 @@
       "value": 68,
       "action": "Extended from 67 to 68 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036912:2022_02_MIN_PHI:2026_13_PHI_ARI",
@@ -13278,7 +13337,7 @@
       "value": 69,
       "action": "Extended from 68 to 69 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_01_BUF_HOU",
@@ -13300,7 +13359,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_04_DAL_HOU",
@@ -13322,7 +13381,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_05_HOU_TEN",
@@ -13344,7 +13403,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_06_HOU_JAX",
@@ -13366,7 +13425,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_07_NYG_HOU",
@@ -13388,7 +13447,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_09_HOU_LAC",
@@ -13410,7 +13469,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_10_HOU_CLE",
@@ -13432,7 +13491,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_11_IND_HOU",
@@ -13454,7 +13513,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_12_BAL_HOU",
@@ -13476,7 +13535,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0036554:2021_14_SEA_HOU:2026_13_HOU_PIT",
@@ -13498,7 +13557,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_01_NO_DET",
@@ -13520,7 +13579,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_02_NO_BAL",
@@ -13542,7 +13601,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_03_LV_NO",
@@ -13564,7 +13623,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_04_ATL_NO",
@@ -13586,7 +13645,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_05_MIN_NO",
@@ -13608,7 +13667,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_06_NO_NYG",
@@ -13630,7 +13689,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_07_PIT_NO",
@@ -13652,7 +13711,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_09_CLE_NO",
@@ -13674,7 +13733,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_10_CAR_NO",
@@ -13696,7 +13755,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_11_NO_CHI",
@@ -13718,7 +13777,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_12_NO_CIN",
@@ -13740,7 +13799,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037239:2022_01_NO_ATL:2026_13_GB_NO",
@@ -13762,7 +13821,7 @@
       "value": 67,
       "action": "Extended from 66 to 67 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_01_SF_LA",
@@ -13784,7 +13843,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_02_MIA_SF",
@@ -13806,7 +13865,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_03_ARI_SF",
@@ -13828,7 +13887,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_04_DEN_SF",
@@ -13850,7 +13909,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_05_SF_SEA",
@@ -13872,7 +13931,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_06_WAS_SF",
@@ -13894,7 +13953,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_07_SF_ATL",
@@ -13916,7 +13975,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_09_LV_SF",
@@ -13938,7 +13997,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_10_SF_DAL",
@@ -13960,7 +14019,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_11_MIN_SF",
@@ -13982,7 +14041,7 @@
       "value": 64,
       "action": "Extended from 63 to 64 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_12_SEA_SF",
@@ -14004,7 +14063,7 @@
       "value": 65,
       "action": "Extended from 64 to 65 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033280:2022_01_CLE_CAR:2026_13_SF_NYG",
@@ -14026,7 +14085,7 @@
       "value": 66,
       "action": "Extended from 65 to 66 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_04_IND_WAS",
@@ -14048,7 +14107,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_05_NYG_WAS",
@@ -14070,7 +14129,7 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_06_WAS_SF",
@@ -14092,7 +14151,7 @@
       "value": 63,
       "action": "Extended from 62 to 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0033699:2021_02_DAL_LAC:2026_08_PHI_WAS",
@@ -14114,7 +14173,7 @@
       "value": 63,
       "action": "A zero-catch appearance ended the run at 63 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_01_NE_SEA",
@@ -14136,7 +14195,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_02_SEA_ARI",
@@ -14158,7 +14217,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_03_SEA_WAS",
@@ -14180,7 +14239,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_04_LAC_SEA",
@@ -14202,7 +14261,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_05_SF_SEA",
@@ -14224,7 +14283,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_06_SEA_DEN",
@@ -14246,7 +14305,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_07_KC_SEA",
@@ -14268,7 +14327,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_08_CHI_SEA",
@@ -14290,7 +14349,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_09_ARI_SEA",
@@ -14312,7 +14371,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_10_SEA_LV",
@@ -14334,7 +14393,7 @@
       "value": 61,
       "action": "Extended from 60 to 61 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038543:2023_01_LA_SEA:2026_12_SEA_SF",
@@ -14356,7 +14415,29 @@
       "value": 62,
       "action": "Extended from 61 to 62 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
+    },
+    {
+      "id": "00-0038543:2023_01_LA_SEA:2026_13_DAL_SEA",
+      "category": "receiving",
+      "kind": "streak",
+      "team": "SEA",
+      "title": "Jaxon Smith-Njigba: 63 straight appearances with a catch",
+      "detail": "Run began 2023-09-10. Length after this game: 63.",
+      "unit": "games",
+      "href": "/nfl/receiving-streaks.html",
+      "game": "2026_13_DAL_SEA",
+      "date": "2026-12-07",
+      "season": 2026,
+      "week": 13,
+      "gameType": "REG",
+      "status": "continued",
+      "before": 62,
+      "after": 63,
+      "value": 63,
+      "action": "Extended from 62 to 63 games.",
+      "newlyNoteworthy": false,
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_03_HOU_IND",
@@ -14378,7 +14459,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_04_IND_WAS",
@@ -14400,7 +14481,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_05_IND_PIT",
@@ -14422,7 +14503,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_06_TEN_IND",
@@ -14444,7 +14525,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_07_IND_MIN",
@@ -14466,7 +14547,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_08_IND_JAX",
@@ -14488,7 +14569,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_09_DAL_IND",
@@ -14510,7 +14591,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_10_KC_ATL",
@@ -14532,7 +14613,7 @@
       "value": 57,
       "action": "Extended from 56 to 57 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_11_ARI_KC",
@@ -14554,7 +14635,7 @@
       "value": 58,
       "action": "Extended from 57 to 58 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_12_KC_BUF",
@@ -14576,7 +14657,7 @@
       "value": 59,
       "action": "Extended from 58 to 59 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038997:2023_01_JAX_IND:2026_13_KC_LA",
@@ -14598,7 +14679,7 @@
       "value": 60,
       "action": "Extended from 59 to 60 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_01_BAL_IND",
@@ -14620,7 +14701,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_03_BAL_DAL",
@@ -14642,7 +14723,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_04_TEN_BAL",
@@ -14664,7 +14745,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_05_BAL_ATL",
@@ -14686,7 +14767,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_06_BAL_CLE",
@@ -14708,7 +14789,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_07_CIN_BAL",
@@ -14730,7 +14811,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039064:2023_01_HOU_BAL:2026_08_BAL_BUF",
@@ -14752,7 +14833,7 @@
       "value": 56,
       "action": "A zero-catch appearance ended the run at 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_06_CHI_ATL",
@@ -14774,7 +14855,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_07_SF_ATL",
@@ -14796,7 +14877,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_08_ATL_TB",
@@ -14818,7 +14899,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_09_CIN_ATL",
@@ -14840,7 +14921,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_10_KC_ATL",
@@ -14862,7 +14943,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_12_ATL_MIN",
@@ -14884,7 +14965,7 @@
       "value": 55,
       "action": "Extended from 54 to 55 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0037238:2023_02_GB_ATL:2026_13_DET_ATL",
@@ -14906,7 +14987,7 @@
       "value": 56,
       "action": "Extended from 55 to 56 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_09_DET_MIA",
@@ -14928,7 +15009,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_10_NE_DET",
@@ -14950,7 +15031,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_11_TB_DET",
@@ -14972,7 +15053,7 @@
       "value": 52,
       "action": "Extended from 51 to 52 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_12_CHI_DET",
@@ -14994,7 +15075,7 @@
       "value": 53,
       "action": "Extended from 52 to 53 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039065:2023_01_DET_KC:2026_13_DET_ATL",
@@ -15016,7 +15097,7 @@
       "value": 54,
       "action": "Extended from 53 to 54 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039075:2023_01_LA_SEA:2026_08_LAC_LA",
@@ -15038,7 +15119,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0039075:2023_01_LA_SEA:2026_09_LA_WAS",
@@ -15060,7 +15141,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038117:2023_09_NYG_LV:2026_08_TEN_CIN",
@@ -15082,7 +15163,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038117:2023_09_NYG_LV:2026_10_JAX_TEN",
@@ -15104,7 +15185,7 @@
       "value": 51,
       "action": "Extended from 50 to 51 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038542:2023_09_MIN_ATL:2026_07_SF_ATL",
@@ -15126,7 +15207,7 @@
       "value": 50,
       "action": "Extended from 49 to 50 games.",
       "newlyNoteworthy": true,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     },
     {
       "id": "00-0038542:2023_09_MIN_ATL:2026_08_ATL_TB",
@@ -15148,7 +15229,7 @@
       "value": 50,
       "action": "A zero-catch appearance ended the run at 50 games.",
       "newlyNoteworthy": false,
-      "sourceThrough": "2026-12-06"
+      "sourceThrough": "2026-12-07"
     }
   ]
 }
