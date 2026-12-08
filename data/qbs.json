@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-07T20:01:26.912Z",
+  "checkedAt": "2026-12-08T18:55:40.038Z",
   "season": 2026,
-  "through": "2026-12-06",
+  "through": "2026-12-07",
   "rosterWeek": 13,
   "rosterWeeks": {
     "ARI": 13,
@@ -121,6 +121,33 @@
       }
     },
     {
+      "id": "00-0033077",
+      "espn": "2577417",
+      "name": "Dak Prescott",
+      "team": "DAL",
+      "since": 2016,
+      "seasons": 11,
+      "status": "ACT",
+      "rosterWeek": 13,
+      "length": 30,
+      "start": {
+        "id": "2025_01_DAL_PHI",
+        "event": "401772510",
+        "date": "2025-09-04",
+        "season": 2025,
+        "week": 1,
+        "opponent": "PHI"
+      },
+      "last": {
+        "id": "2026_13_DAL_SEA",
+        "event": "401873108",
+        "date": "2026-12-07",
+        "season": 2026,
+        "week": 13,
+        "opponent": "SEA"
+      }
+    },
+    {
       "id": "00-0040676",
       "espn": "4688380",
       "name": "Cam Ward",
@@ -145,33 +172,6 @@
         "season": 2026,
         "week": 13,
         "opponent": "WAS"
-      }
-    },
-    {
-      "id": "00-0033077",
-      "espn": "2577417",
-      "name": "Dak Prescott",
-      "team": "DAL",
-      "since": 2016,
-      "seasons": 11,
-      "status": "ACT",
-      "rosterWeek": 13,
-      "length": 29,
-      "start": {
-        "id": "2025_01_DAL_PHI",
-        "event": "401772510",
-        "date": "2025-09-04",
-        "season": 2025,
-        "week": 1,
-        "opponent": "PHI"
-      },
-      "last": {
-        "id": "2026_12_PHI_DAL",
-        "event": "401873080",
-        "date": "2026-11-26",
-        "season": 2026,
-        "week": 12,
-        "opponent": "PHI"
       }
     },
     {
@@ -688,6 +688,33 @@
       }
     },
     {
+      "id": "00-0034869",
+      "espn": "3912547",
+      "name": "Sam Darnold",
+      "team": "SEA",
+      "since": 2025,
+      "seasons": 2,
+      "status": "ACT",
+      "rosterWeek": 13,
+      "length": 2,
+      "start": {
+        "id": "2026_12_SEA_SF",
+        "event": "401873091",
+        "date": "2026-11-29",
+        "season": 2026,
+        "week": 12,
+        "opponent": "SF"
+      },
+      "last": {
+        "id": "2026_13_DAL_SEA",
+        "event": "401873108",
+        "date": "2026-12-07",
+        "season": 2026,
+        "week": 13,
+        "opponent": "DAL"
+      }
+    },
+    {
       "id": "00-0038476",
       "espn": "4240391",
       "name": "Tommy DeVito",
@@ -820,33 +847,6 @@
         "season": 2026,
         "week": 13,
         "opponent": "PHI"
-      }
-    },
-    {
-      "id": "00-0034869",
-      "espn": "3912547",
-      "name": "Sam Darnold",
-      "team": "SEA",
-      "since": 2025,
-      "seasons": 2,
-      "status": "ACT",
-      "rosterWeek": 13,
-      "length": 1,
-      "start": {
-        "id": "2026_12_SEA_SF",
-        "event": "401873091",
-        "date": "2026-11-29",
-        "season": 2026,
-        "week": 12,
-        "opponent": "SF"
-      },
-      "last": {
-        "id": "2026_12_SEA_SF",
-        "event": "401873091",
-        "date": "2026-11-29",
-        "season": 2026,
-        "week": 12,
-        "opponent": "SF"
       }
     },
     {
@@ -1902,7 +1902,7 @@
       "team": "SEA",
       "since": 2026,
       "seasons": 1,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 13
     },
     {
@@ -2001,7 +2001,7 @@
     "firstSeason": 1950,
     "lastCompleteSeason": 2025,
     "recentComplete": true,
-    "through": "2026-12-06",
+    "through": "2026-12-07",
     "sources": [
       "https://raw.githubusercontent.com/greerreNFL/nfeloqb/b88af41f71bc95e25826869fd8ceca8a80939ac6/qb_elos.csv",
       "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -2186,6 +2186,7 @@
       {"id":"PIT:2006_02_PIT_JAX:00-0022924","playerId":"00-0022924","name":"Ben Roethlisberger","team":"PIT","length":30,"start":{"id":"2006_02_PIT_JAX","date":"2006-09-18","season":2006,"week":2,"opponent":"JAX"},"last":{"id":"2007_16_PIT_STL","date":"2007-12-20","season":2007,"week":16,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYJ:2011_01_DAL_NYJ:00-0026898","playerId":"00-0026898","name":"Mark Sanchez","team":"NYJ","length":30,"start":{"id":"2011_01_DAL_NYJ","date":"2011-09-11","season":2011,"week":1,"opponent":"DAL"},"last":{"id":"2012_15_NYJ_TEN","date":"2012-12-17","season":2012,"week":15,"opponent":"TEN"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"ARI:2023_10_ATL_ARI:00-0035228","playerId":"00-0035228","name":"Kyler Murray","team":"ARI","length":30,"start":{"id":"2023_10_ATL_ARI","date":"2023-11-12","season":2023,"week":10,"opponent":"ATL"},"last":{"id":"2025_05_TEN_ARI","date":"2025-10-05","season":2025,"week":5,"opponent":"TEN"},"startKnown":true,"endKnown":true,"active":false},
+      {"id":"DAL:2025_01_DAL_PHI:00-0033077","playerId":"00-0033077","name":"Dak Prescott","team":"DAL","length":30,"start":{"id":"2025_01_DAL_PHI","date":"2025-09-04","season":2025,"week":1,"opponent":"PHI"},"last":{"id":"2026_13_DAL_SEA","date":"2026-12-07","season":2026,"week":13,"opponent":"SEA"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"DAL:1980-09-08_DAL_WAS:historical:dannywhite","playerId":"historical:dannywhite","name":"Danny White","team":"DAL","length":29,"start":{"id":"1980-09-08_DAL_WAS","date":"1980-09-08","season":1980,"week":null,"opponent":"WAS"},"last":{"id":"1981-11-26_CHI_DAL","date":"1981-11-26","season":1981,"week":null,"opponent":"CHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CIN:1987-10-25_CIN_PIT:historical:boomeresiason","playerId":"historical:boomeresiason","name":"Boomer Esiason","team":"CIN","length":29,"start":{"id":"1987-10-25_CIN_PIT","date":"1987-10-25","season":1987,"week":null,"opponent":"PIT"},"last":{"id":"1989-09-25_CLE_CIN","date":"1989-09-25","season":1989,"week":null,"opponent":"CLE"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"SEA:1993-09-05_SEA_LAC:00-0011378","playerId":"00-0011378","name":"Rick Mirer","team":"SEA","length":29,"start":{"id":"1993-09-05_SEA_LAC","date":"1993-09-05","season":1993,"week":null,"opponent":"LAC"},"last":{"id":"1994-12-04_IND_SEA","date":"1994-12-04","season":1994,"week":null,"opponent":"IND"},"startKnown":true,"endKnown":true,"active":false},
@@ -2196,7 +2197,6 @@
       {"id":"PHI:2016_01_CLE_PHI:00-0032950","playerId":"00-0032950","name":"Carson Wentz","team":"PHI","length":29,"start":{"id":"2016_01_CLE_PHI","date":"2016-09-11","season":2016,"week":1,"opponent":"CLE"},"last":{"id":"2017_14_PHI_LA","date":"2017-12-10","season":2017,"week":14,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"SEA:2022_01_DEN_SEA:00-0030565","playerId":"00-0030565","name":"Geno Smith","team":"SEA","length":29,"start":{"id":"2022_01_DEN_SEA","date":"2022-09-12","season":2022,"week":1,"opponent":"DEN"},"last":{"id":"2023_13_SEA_DAL","date":"2023-11-30","season":2023,"week":13,"opponent":"DAL"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"GB:2024_04_MIN_GB:00-0036264","playerId":"00-0036264","name":"Jordan Love","team":"GB","length":29,"start":{"id":"2024_04_MIN_GB","date":"2024-09-29","season":2024,"week":4,"opponent":"MIN"},"last":{"id":"2025_16_GB_CHI","date":"2025-12-20","season":2025,"week":16,"opponent":"CHI"},"startKnown":true,"endKnown":true,"active":false},
-      {"id":"DAL:2025_01_DAL_PHI:00-0033077","playerId":"00-0033077","name":"Dak Prescott","team":"DAL","length":29,"start":{"id":"2025_01_DAL_PHI","date":"2025-09-04","season":2025,"week":1,"opponent":"PHI"},"last":{"id":"2026_12_PHI_DAL","date":"2026-11-26","season":2026,"week":12,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"TEN:2025_01_TEN_DEN:00-0040676","playerId":"00-0040676","name":"Cam Ward","team":"TEN","length":29,"start":{"id":"2025_01_TEN_DEN","date":"2025-09-07","season":2025,"week":1,"opponent":"DEN"},"last":{"id":"2026_13_WAS_TEN","date":"2026-12-06","season":2026,"week":13,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"LA:2025_01_HOU_LA:00-0026498","playerId":"00-0026498","name":"Matthew Stafford","team":"LA","length":29,"start":{"id":"2025_01_HOU_LA","date":"2025-09-07","season":2025,"week":1,"opponent":"HOU"},"last":{"id":"2026_13_KC_LA","date":"2026-12-03","season":2026,"week":13,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"JAX:2025_01_CAR_JAX:00-0036971","playerId":"00-0036971","name":"Trevor Lawrence","team":"JAX","length":29,"start":{"id":"2025_01_CAR_JAX","date":"2025-09-07","season":2025,"week":1,"opponent":"CAR"},"last":{"id":"2026_13_JAX_CHI","date":"2026-12-06","season":2026,"week":13,"opponent":"CHI"},"startKnown":true,"endKnown":true,"active":true},
@@ -4997,6 +4997,7 @@
       {"id":"CLE:2026_10_HOU_CLE:00-0033537","playerId":"00-0033537","name":"Deshaun Watson","team":"CLE","length":2,"start":{"id":"2026_10_HOU_CLE","date":"2026-11-15","season":2026,"week":10,"opponent":"HOU"},"last":{"id":"2026_12_LV_CLE","date":"2026-11-29","season":2026,"week":12,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"ARI:2026_11_ARI_KC:00-0026300","playerId":"00-0026300","name":"Josh Johnson","team":"ARI","length":2,"start":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"last":{"id":"2026_12_WAS_ARI","date":"2026-11-29","season":2026,"week":12,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PIT:2026_12_DEN_PIT:00-0034771","playerId":"00-0034771","name":"Mason Rudolph","team":"PIT","length":2,"start":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"DEN"},"last":{"id":"2026_13_HOU_PIT","date":"2026-12-06","season":2026,"week":13,"opponent":"HOU"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"SEA:2026_12_SEA_SF:00-0034869","playerId":"00-0034869","name":"Sam Darnold","team":"SEA","length":2,"start":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SF"},"last":{"id":"2026_13_DAL_SEA","date":"2026-12-07","season":2026,"week":13,"opponent":"DAL"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"NE:2026_12_NE_LAC:00-0038476","playerId":"00-0038476","name":"Tommy DeVito","team":"NE","length":2,"start":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"LAC"},"last":{"id":"2026_13_BUF_NE","date":"2026-12-06","season":2026,"week":13,"opponent":"BUF"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"PIT:1950-09-17_NYG_PIT:historical:joegasparella","playerId":"historical:joegasparella","name":"Joe Gasparella","team":"PIT","length":1,"start":{"id":"1950-09-17_NYG_PIT","date":"1950-09-17","season":1950,"week":null,"opponent":"NYG"},"last":{"id":"1950-09-17_NYG_PIT","date":"1950-09-17","season":1950,"week":null,"opponent":"NYG"},"startKnown":false,"endKnown":true,"active":false},
       {"id":"LA:1950-09-17_CHI_LAR:historical:normvanbrocklin","playerId":"historical:normvanbrocklin","name":"Norm Van Brocklin","team":"LA","length":1,"start":{"id":"1950-09-17_CHI_LAR","date":"1950-09-17","season":1950,"week":null,"opponent":"CHI"},"last":{"id":"1950-09-17_CHI_LAR","date":"1950-09-17","season":1950,"week":null,"opponent":"CHI"},"startKnown":false,"endKnown":true,"active":false},
@@ -6235,7 +6236,6 @@
       {"id":"IND:2026_12_NYG_IND:00-0039164","playerId":"00-0039164","name":"Anthony Richardson","team":"IND","length":1,"start":{"id":"2026_12_NYG_IND","date":"2026-11-29","season":2026,"week":12,"opponent":"NYG"},"last":{"id":"2026_12_NYG_IND","date":"2026-11-29","season":2026,"week":12,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"LAC:2026_12_NE_LAC:00-0040464","playerId":"00-0040464","name":"DJ Uiagalelei","team":"LAC","length":1,"start":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"NE"},"last":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"NE"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"SF:2026_12_SEA_SF:00-0036972","playerId":"00-0036972","name":"Mac Jones","team":"SF","length":1,"start":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SEA"},"last":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SEA"},"startKnown":true,"endKnown":true,"active":false},
-      {"id":"SEA:2026_12_SEA_SF:00-0034869","playerId":"00-0034869","name":"Sam Darnold","team":"SEA","length":1,"start":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SF"},"last":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SF"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"SF:2026_13_SF_NYG:00-0037834","playerId":"00-0037834","name":"Brock Purdy","team":"SF","length":1,"start":{"id":"2026_13_SF_NYG","date":"2026-12-06","season":2026,"week":13,"opponent":"NYG"},"last":{"id":"2026_13_SF_NYG","date":"2026-12-06","season":2026,"week":13,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"LAC:2026_13_LAC_TB:00-0036355","playerId":"00-0036355","name":"Justin Herbert","team":"LAC","length":1,"start":{"id":"2026_13_LAC_TB","date":"2026-12-06","season":2026,"week":13,"opponent":"TB"},"last":{"id":"2026_13_LAC_TB","date":"2026-12-06","season":2026,"week":13,"opponent":"TB"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"ARI:2026_13_PHI_ARI:00-0039577","playerId":"00-0039577","name":"Kedon Slovis","team":"ARI","length":1,"start":{"id":"2026_13_PHI_ARI","date":"2026-12-06","season":2026,"week":13,"opponent":"PHI"},"last":{"id":"2026_13_PHI_ARI","date":"2026-12-06","season":2026,"week":13,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
