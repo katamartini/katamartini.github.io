@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 13,
-  "sourceHash": "31cff30ff771bb7fb8591e4dde430bfe7be3d833ecf6020b8e791b198ef72cd1",
+  "sourceHash": "4bc2943504380ac9e4bd9867090fa9ac737d7988b4b78af21d5fe784c843acc9",
   "careerYards": [
     0,
     26,
@@ -975,6 +975,16 @@ window.JJ23K_DATA = {
     ],
     [
       87,
+      "CeeDee Lamb",
+      8757,
+      671,
+      13.1,
+      51,
+      1341,
+      32
+    ],
+    [
+      88,
       "Joe Horn",
       8744,
       603,
@@ -984,17 +994,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      88,
+      89,
       "DJ Moore",
       8729,
       645,
       13.5,
       45,
       516,
-      17
+      16
     ],
     [
-      89,
+      90,
       "John Stallworth",
       8723,
       537,
@@ -1004,7 +1014,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      90,
+      91,
       "Johnnie Morton",
       8719,
       624,
@@ -1014,17 +1024,27 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      91,
+      92,
       "George Kittle",
       8712,
       647,
       13.5,
       61,
       704,
-      17
+      16
     ],
     [
-      92,
+      93,
+      "Cooper Kupp",
+      8691,
+      709,
+      12.3,
+      63,
+      322,
+      8
+    ],
+    [
+      94,
       "Cliff Branch",
       8685,
       501,
@@ -1034,7 +1054,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      93,
+      95,
       "Greg Olsen",
       8683,
       742,
@@ -1042,26 +1062,6 @@ window.JJ23K_DATA = {
       60,
       null,
       null
-    ],
-    [
-      94,
-      "Cooper Kupp",
-      8679,
-      708,
-      12.3,
-      63,
-      310,
-      7
-    ],
-    [
-      95,
-      "CeeDee Lamb",
-      8658,
-      666,
-      13,
-      50,
-      1242,
-      24
     ],
     [
       96,
