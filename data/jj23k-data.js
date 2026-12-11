@@ -2,8 +2,8 @@
 window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
-  "throughWeek": 13,
-  "sourceHash": "7d927ad831d649269f9d015d900ee6e29198560225c638acce6d5ea06857eed1",
+  "throughWeek": 14,
+  "sourceHash": "3014a2aca082008a14b93e38e14296935696d2660c3630c2f87b73bc4d6c10a0",
   "careerYards": [
     0,
     26,
@@ -110,7 +110,8 @@ window.JJ23K_DATA = {
     8947,
     9033,
     9107,
-    9326
+    9326,
+    9409
   ],
   "leaders": [
     [
@@ -765,6 +766,16 @@ window.JJ23K_DATA = {
     ],
     [
       66,
+      "Justin Jefferson",
+      9409,
+      654,
+      14.4,
+      47,
+      929,
+      32
+    ],
+    [
+      67,
       "Rob Moore",
       9368,
       628,
@@ -772,16 +783,6 @@ window.JJ23K_DATA = {
       49,
       null,
       null
-    ],
-    [
-      67,
-      "Justin Jefferson",
-      9326,
-      647,
-      14.4,
-      47,
-      846,
-      31
     ],
     [
       68,
