@@ -100,6 +100,7 @@ const projectedItems=[
 rendered=renderer.simLeaderBox(2,'Duos',moveItems,null,{items:projectedItems,leaving:[leaving.key]});
 assert.deepEqual([...rendered.matchAll(/data-combo-key="([^"]+)"/g)].map(match=>match[1]),['A|C','A|D','A|B','C|D','B|C']);
 assert.match(rendered,/Would leave the list/);
+assert.match(rendered.split('Would leave the list')[1],/title="Current rank">#3<\/span>/);
 assert.match(rendered,/#1/);
 assert.match(rendered,/data-projected="true"/);
 assert.match(renderer.simLeaderMove(oldFirst,0,{rank:1,previousRank:null}),/simLeaderMove new[^>]*>New/);
