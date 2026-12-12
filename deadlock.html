@@ -1151,7 +1151,7 @@
             <div class="sliderbar-top"><div class="sliderbar-label">Table State After X Games</div><div class="sliderbar-value" id="gamesSliderLabel">-</div></div>
             <input id="gamesSlider" type="range" min="0" max="0" value="0" step="1" />
           </div>
-          <div id="heroStatus" class="status">Loading spreadsheet data...</div>
+          <div id="heroStatus" class="status">Loading matches...</div>
           <table id="dataTable" aria-label="Most played heroes"><thead></thead><tbody></tbody></table>
           <div id="heroEmptyState" class="empty">No rows match the current filter.</div>
         </div>
@@ -1326,9 +1326,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
   <script>
-    const SHEET_ID = "1mygk8trLTWuWgNcHNXYKb_3ZmHgRjDRT5dk0fZ9mMc4";
-    const MATCHES_GID = "632247101";
-    const MATCHES_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${MATCHES_GID}`;
+    const MATCHES_CSV_URL = './deadlock_matches.csv';
     const RANK_PROGRESS_CSV_URL = './rank_progression.csv';
 
     const DATE_INDEX = 0;
@@ -3177,8 +3175,8 @@
     async function loadAppData() {
       if (state.dataLoaded) return;
       try {
-        const matchesRes = await fetch(MATCHES_CSV_URL);
-        if (!matchesRes.ok) throw new Error(`Matches sheet HTTP ${matchesRes.status}`);
+        const matchesRes = await fetch(MATCHES_CSV_URL, { cache: 'no-store' });
+        if (!matchesRes.ok) throw new Error(`Match data HTTP ${matchesRes.status}`);
         const matchesCsvText = await matchesRes.text();
         const matchesRows = parseCSV(matchesCsvText);
         if (!matchesRows.length) throw new Error('No matches data found.');
@@ -3219,7 +3217,7 @@
         applyGamesFilters();
         state.dataLoaded = true;
       } catch (err) {
-        const msg = `Could not load the Google Sheet automatically. Error: <strong>${escapeHtml(err.message)}</strong>`;
+        const msg = `Could not load matches. <strong>${escapeHtml(err.message)}</strong>`;
         els.heroStatus.innerHTML = msg;
         els.gamesStatusEl.innerHTML = msg;
       }
