@@ -37,6 +37,15 @@
     Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10)===value;
   const scheduledOn = match => schedule[eventKey(match)] || '';
   const playedOn = match => match.played_on || scheduledOn(match);
+  function matchEntryDate(match,matches=[]) {
+    if (match.region!=='APAC') return playedOn(match);
+    if (match.played_on) return match.played_on;
+    if (match.dateCleared) return '';
+    const dates=new Set(matches.filter(peer=>eventKey(peer)===eventKey(match))
+      .map(peer=>peer.played_on).filter(validDate));
+    if (dates.size>1) return ''; // A split or rescheduled shift needs a per-game date, if known.
+    return dates.values().next().value || scheduledOn(match);
+  }
   const hasModernTimeline = ({region,week}) => region==='APAC' || Number(week)>=FIRST_APAC_WEEK;
   const dayOffset = d => (Date.parse(d)-EPOCH)/DAY;
   // APAC uses local shift numbers; #1 belongs to the same cycle as EU/NA #63.
@@ -85,7 +94,6 @@
     if (!Number.isInteger(match.week) || match.week < 1 || match.week > 9999) errors.push('Enter a week from 1 to 9999.');
     if (!regions.includes(match.region)) errors.push('Choose EU, NA, or APAC.');
     if (match.played_on && (!validDate(match.played_on) || (hasModernTimeline(match) && dayOffset(match.played_on)<0))) errors.push('Enter a valid match date (November 4, 2026 or later for the combined timeline).');
-    if (match.region==='APAC' && !playedOn(match)) errors.push('Enter the date this APAC match was played.');
     if (!['Challenger','Finals'].includes(match.round)) errors.push('Choose Challenger or Finals.');
     if (!Number.isInteger(match.game) || match.game < 1 || match.game > 99) errors.push('Enter a game number from 1 to 99.');
     if (!['left','right'].includes(match.first_pick)) errors.push('Choose the first-pick team.');
@@ -344,7 +352,7 @@
     }
     const datesApplied = event => ({...event,played_on:eventDates.get(eventKey(event)) || scheduledOn(event)});
     const events = [datesApplied(entry(week,'EU')),datesApplied(entry(week,'NA'))];
-    const apacEvents = [...new Set([...Object.keys(schedule),...eventDates.keys()])]
+    const apacEvents = [...new Set([...Object.keys(schedule),...matches.filter(match=>match.region==='APAC').map(eventKey)])]
       .map(parseId).filter(event=>event.region==='APAC')
       .map(({week:shift})=>datesApplied(entry(shift,'APAC')));
     const thisWeek = apacEvents.filter(event=>timelineWeek(event)===week);
@@ -396,5 +404,5 @@
     return {week:match.week,region:match.region,left:match.left_team,right:match.right_team,first:match.first_pick,step:events.length,events,slots};
   }
 
-  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,latestHeroPlayer,suggestDraftPlayers,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
+  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,matchEntryDate,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,latestHeroPlayer,suggestDraftPlayers,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
 });

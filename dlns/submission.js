@@ -6,6 +6,7 @@
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const blank = () => ({week:'',region:'EU',round:'Challenger',game:'1',played_on:'',winner:'',players:{},editing:null,revision:null,selected:''});
+  const entryDate = () => model.matchEntryDate(entry,db.matches);
   let entry = blank(), saving = false, autofilling = false, addingTeam = false, message = '', messageKind = '', loginBusy = false;
   try {
     const saved = JSON.parse(localStorage.getItem(STORE) || 'null');
@@ -107,7 +108,7 @@
     const sim = {...app.getSim(),region:entry.region};
     const week = draftWeek();
     const before = entry.editing && week ? {week,region:entry.region,round:entry.round,
-      game:Number(entry.game),played_on:entry.played_on} : null;
+      game:Number(entry.game),played_on:entryDate()} : null;
     const suggestions = model.suggestDraftPlayers(app.getRecords(),sim,entry.players,before);
     const filled = Object.keys(suggestions).length;
     Object.assign(entry.players,suggestions);
@@ -171,7 +172,7 @@
         <label><div class="label">Shift</div><input id="simMatchWeek" type="number" min="1" max="9999" step="1" value="${esc(entry.week)}" ${busy?'disabled':''}></label>
         <label><div class="label">Round</div><select id="simMatchRound" ${busy?'disabled':''}>${['Challenger','Finals'].map(value=>option(value,value,entry.round)).join('')}</select></label>
         <label><div class="label">Game</div><input id="simMatchGame" type="number" min="1" max="99" step="1" value="${esc(entry.game)}" ${busy?'disabled':''}></label>
-        <label><div class="label">Match date</div><input id="simMatchDate" type="date" title="Used to order matches across regions" value="${esc(model.playedOn(entry))}" ${busy?'disabled':''}></label>
+        <label><div class="label">Match date${entry.region==='APAC'?' (optional)':''}</div><input id="simMatchDate" type="date" title="Used to order matches across regions" value="${esc(entryDate())}" ${busy?'disabled':''}></label>
       </div>
       <div class="matchEntryActions"><span class="matchId" id="simMatchId">${esc(model.matchId(entry))}</span><span class="matchEntryStatus ${messageKind}" id="simMatchStatus" role="status">${esc(statusText())}</span><button id="simSubmitMatch" ${busy || !draftWeek() || formatMismatch(sim) || sim.events.length!==model.sequence(sim.first,sim.week,sim.region).length?'disabled':''}>${saving?'Saving...':entry.editing?'Save changes':'Submit match'}</button></div>`;
     const players = Object.fromEntries(['left','right'].map(side=>[side,playerList(sim[side])]));
@@ -196,7 +197,8 @@
     const fields = {simMatchWeek:'week',simMatchRound:'round',simMatchGame:'game',simMatchDate:'played_on'};
     Object.entries(fields).forEach(([id,key]) => {
       $(id).oninput = event => {
-        if (key==='week' && entry.week!==event.target.value) entry.played_on='';
+        if (key==='week' && entry.week!==event.target.value) { entry.played_on=''; entry.dateCleared=false; }
+        if (key==='played_on') entry.dateCleared=!event.target.value;
         entry[key] = event.target.value; persist(); $('simMatchId').textContent = model.matchId(entry);
         window.updateDraftSeriesScore?.();
       };
@@ -255,7 +257,7 @@
     if (saving || autofilling || loginBusy || addingTeam) return false;
     const match = db.matches.find(item=>item.match_id === id);
     if (!match) { setMessage('Select a saved match first.','errorText'); return false; }
-    entry = {...blank(),week:String(match.week),region:match.region,round:match.round,game:String(match.game),played_on:match.played_on || '',winner:match.winner || '',
+    entry = {...blank(),week:String(match.week),region:match.region,round:match.round,game:String(match.game),played_on:match.played_on || '',dateCleared:!match.played_on,winner:match.winner || '',
       players:Object.fromEntries(match.actions.filter(action=>action.type==='pick').map(action=>[action.hero,action.player || ''])),
       editing:match.match_id,revision:match.revision,workspaceVersion:db.version,selected:match.match_id};
     persist();
@@ -313,7 +315,7 @@
 
   async function submit() {
     if (saving || autofilling || loginBusy || !draftWeek() || formatMismatch()) return;
-    const match = model.simToMatch(app.getSim(),{...entry,played_on:model.playedOn(entry)},entry.players);
+    const match = model.simToMatch(app.getSim(),{...entry,played_on:entryDate()},entry.players);
     const errors = model.validateMatch(match);
     if (errors.length) { setMessage(errors.join(' '),'errorText'); return; }
     saving = true; setMessage(''); window.renderDraftSim();
@@ -371,6 +373,7 @@
       }
       entry.region = region;
       entry.played_on = '';
+      entry.dateCleared = false;
       if (!db.auth.admin && (region==='APAC' || sim.region==='APAC')) {
         const clear = region==='APAC' && model.banCount(sim.week,sim.region)!==3;
         const week = region==='APAC' ? 1 : model.THREE_BAN_START;

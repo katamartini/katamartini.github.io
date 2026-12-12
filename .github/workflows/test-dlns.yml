@@ -34,6 +34,7 @@ jobs:
       - run: node scripts/test-dlns-github.mjs
       - run: node scripts/test-dlns-local.mjs
       - run: node scripts/test-dlns-public-export.mjs
+      - run: node scripts/test-dlns-apac.mjs
       - run: node scripts/test-dlns-combinations.mjs
       - run: node scripts/test-dlns-draft-edge.mjs
       - run: node scripts/test-dlns-draft-prediction.mjs
