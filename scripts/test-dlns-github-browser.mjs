@@ -164,6 +164,7 @@ try{
  await pick(duo[0]);
  assert.equal(await duoRow.getAttribute('data-possible'),'false','banning a member rules the combo out');
  assert.equal(await highlighted(),false);
+ assert.equal(await page.locator('.simLeaderMove').count(),0,'bans alone do not move the rankings');
  await undo();
  for(const hero of spare.slice(0,4))await pick(hero);
  await pick(duo[0]);
@@ -177,10 +178,13 @@ try{
  await pick(duo[1]);
  assert.equal(await duoRow.getAttribute('data-combo-key'),duoKey,'the live combo keeps its rank');
  assert.equal(await highlighted(),true,'two picks on the same team highlight the full row');
+ await duoRow.locator('.simLeaderMove.seen').waitFor();
+ assert.equal(await duoRow.locator('.simLeaderMove.seen').innerText(),'Seen');
  assert.match(await duoRow.getAttribute('title'),/; Picked by /);
  assert.notEqual(await duoRow.evaluate(row=>getComputedStyle(row).backgroundColor),'rgba(0, 0, 0, 0)');
  await undo();
  assert.equal(await highlighted(),false,'undoing the final pick removes the highlight');
+ await duoRow.locator('.simLeaderMove.seen').waitFor({state:'detached'});
  await page.getByRole('button',{name:'Reset',exact:true}).click();
 
  assert.equal(await page.locator('a[href*="storage=local"]').count(),0);

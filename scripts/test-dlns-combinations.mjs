@@ -71,12 +71,12 @@ check('MN',state('ABCDEF','GHIJKL'),{possible:false,leftPossible:false,rightPoss
 check('ABCDEF',state('ABCDEF','GHIJKL'),{possible:true,leftPossible:true,rightPossible:false,selected:'ABCDEF'.split('')});
 
 const renderer = createContext({
-  DLNSCombinations:combinations,sim:state('A','B'),keyOf,
+  DLNSCombinations:combinations,num:String,sim:state('A','B'),keyOf,
   esc:value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;'),
   team:side=>side === 'left' ? 'Left Team' : 'Right Team',fmt:value=>value.toFixed(3),
   simComboHero:(hero,picked)=>`<img alt="${hero}" class="${picked?'selected':''}">`
 });
-new Script(html.slice(html.indexOf('function simLeaderBox('),html.indexOf('function renderSimLeaders('))).runInContext(renderer);
+new Script(html.slice(html.indexOf('function simLeaderMove('),html.indexOf('function renderSimLeaders('))).runInContext(renderer);
 const entry = [{key:'A|B',heroes:['A','B'],total:1}];
 let rendered = renderer.simLeaderBox(2,'Duos',entry,null);
 assert.ok(rendered.includes('simLeaderImpossible'));
@@ -89,4 +89,48 @@ assert.ok(rendered.includes('alt="A" class="selected"'));
 assert.ok(rendered.includes('Calculating 25%'));
 assert.ok(rendered.includes('Possible for Left Team'));
 assert.equal((renderer.simLeaderBox(6,'Drafts',expectedBySize.get(6),null).match(/<li /g) || []).length,20);
+const moveItems=[{key:'A|B',heroes:['A','B'],total:1},{key:'A|C',heroes:['A','C'],total:.9},{key:'B|C',heroes:['B','C'],total:.8},{key:'C|D',heroes:['C','D'],total:.7}];
+rendered=renderer.simLeaderBox(2,'Duos',moveItems,null,{'A|B':{rank:5},'A|C':{rank:1},'B|C':{seen:true},'C|D':{rank:4}});
+assert.match(rendered,/simLeaderMove down[^>]*>.*?8595;4/);
+assert.match(rendered,/simLeaderMove up[^>]*>.*?8593;1/);
+assert.match(rendered,/simLeaderMove seen[^>]*>Seen/);
+assert.equal((rendered.match(/simLeaderMove/g)||[]).length,3,'unchanged ranks have no badge');
+
+const projection = require('../dlns/rank-projection.js');
+const kinds=['heroes','duos','trios','quads','fives','sixes'];
+const baseline=['ABCDEF','ABCDGH','ABEGHI'].map(s=>s.split(''));
+function ranking(maps,size) {
+  const result=[];
+  engine.combos(heroes,size,combo=>{
+    const key=keyOf(combo);
+    if(maps[kinds[size-1]].has(key))return;
+    const w=size<4 ? {heroes:1,duos:2,trios:0,quads:0,fives:0} : weights;
+    result.push({key,total:engine.score(combo,maps,w).total});
+  });
+  return result.sort((a,b)=>b.total-a.total||(size>=4?a.key.localeCompare(b.key):0));
+}
+const base=engine.countMaps(baseline.map(heroes=>({heroes})));
+let up=0,down=0,seenMoves=0;
+for(const [remove,add] of [[[],['AGJ','BCK']],[['ABCDEF'],['ABJ','K']],[[],['IJ','AK']],[['ABCDGH'],['ABCDGH']]]) {
+  const removed=remove.map(s=>s.split('')),added=add.map(s=>s.split(''));
+  const unchanged=remove.join()===add.join();
+  const changes=projection.countChanges(removed,added);
+  if(unchanged)assert.ok(Object.values(changes).every(map=>!map.size),'opening an unchanged saved draft does not double-count');
+  const patched=engine.countMaps([...baseline.filter(team=>!remove.includes(team.join(''))),...added].map(heroes=>({heroes})));
+  const project=projection.prepare(heroes,base,changes,weights);
+  for(let size=2;size<=6;size++){
+    const targets=ranking(base,size).map(item=>item.key).slice(0,20);
+    const ranks=new Map(ranking(patched,size).map((item,i)=>[item.key,i+1]));
+    const actual=project(size,targets);
+    targets.forEach((key,i)=>{
+      const rank=ranks.get(key);
+      assert.deepEqual(actual[key],rank?{rank}:{seen:true},`${size}: ${key} full-universe projected rank`);
+      if(!rank)seenMoves++;
+      else if(rank<i+1)up++;
+      else if(rank>i+1)down++;
+    });
+  }
+}
+assert.ok(up&&down&&seenMoves,'fixtures include all badges');
+assert.deepEqual([...base.heroes],[...maps.heroes],'preview does not mutate history');
 console.log('DLNS combination leaders: exact top twenties, cached rarity reuse, ties, bans, split picks, team capacity, outlines and disabled rows passed.');
