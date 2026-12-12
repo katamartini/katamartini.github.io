@@ -620,7 +620,7 @@ grid-template-columns:1fr}
 </section>
 </main><script src="dlns/model.js?v=20261204-apac-forecast"></script>
 <script src="dlns/combinations.js?v=20261022-top20"></script>
-<script src="dlns/rank-projection.js?v=1"></script>
+<script src="dlns/rank-projection.js?v=2"></script>
 <script src="dlns/draft-edge.js?v=2"></script>
 <script src="dlns/draft-prediction.js?v=2"></script>
 <script src="dlns/local-store.js?v=20261111"></script>
@@ -2090,9 +2090,11 @@ font-size:11px;
 font-variant-numeric:tabular-nums;
 font-weight:700;
 white-space:nowrap}
-.simLeaderMove.up,.simLeaderMove.seen{color:#86efac}
+.simLeaderMove.up,.simLeaderMove.seen,.simLeaderMove.new{color:#86efac}
 .simLeaderMove.down{color:#fda4af}
 .simLeaderHint{margin:-7px 0 12px;color:var(--m);font-size:11px}
+.simLeaderLeaving{margin-top:9px;color:var(--m);font-size:11px}
+.simLeaderLeaving .simLeaderList{margin-top:4px}
 .simLeaderStatus{
 min-height:16px;
 font-size:11px;
@@ -2299,7 +2301,7 @@ projection.jobs=[];
 projection.timer=setTimeout(()=>{
 if(simProjection!==projection)return;
 try{
-const worker=projection.worker=new Worker('dlns/rank-projection.js?v=1');
+const worker=projection.worker=new Worker('dlns/rank-projection.js?v=2');
 worker.onmessage=({data})=>{
 if(simProjection!==projection)return;
 projection.pending.delete(data.size);
@@ -2316,26 +2318,33 @@ projection.failed=true;renderSimLeaders()}
 },160);
 return projection}
 function simLeaderMove(item,index,projected){
-const result=projected?.[item.key||keyOf(item.heroes)];
+const result=projected;
 if(!result)return '';
 if(result.seen)return '<span class="simLeaderMove seen" title="Would no longer be unseen if this draft counted">Seen</span>';
-const before=index+1,delta=before-result.rank;
+if(result.previousRank===null)return '<span class="simLeaderMove new" title="New to the unseen rankings">New</span>';
+const before=result.previousRank??index+1,delta=before-result.rank;
 if(!delta)return '';
 const label='Would move from #'+before+' to #'+num(result.rank);
 return '<span class="simLeaderMove '+(delta>0?'up':'down')+'" title="'+label+'" aria-label="'+label+'">'+(delta>0?'+':'&minus;')+num(Math.abs(delta))+'</span>'}
-function simLeaderBox(size,label,items,progress,projected){
-return '<section class="simLeaderGroup" data-size="'+size+'"><h4>'+label+'</h4>'+(progress===null?'':'<div class="simLeaderStatus" role="status">Calculating '+progress+'%...</div>')+'<ol class="simLeaderList">'+items.map((item,index)=>{
+function simLeaderRow(item,index,result,ranked=true){
 const status=DLNSCombinations.possibility(item.heroes,sim),picked=new Set(status.selected);
-// All heroes selected and still possible means they were picked by the same team.
 const complete=status.possible&&picked.size===item.heroes.length;
 const available=complete?'Picked by '+team(status.leftPossible?'left':'right'):status.possible?'Possible for '+[status.leftPossible?team('left'):'',status.rightPossible?team('right'):''].filter(Boolean).join(' or '):'Impossible for either team';
-return '<li class="simLeaderRow'+(complete?' simComboComplete':status.possible?'':' simLeaderImpossible')+'" data-combo-key="'+esc(item.key||keyOf(item.heroes))+'" data-possible="'+status.possible+'" title="'+esc(item.heroes.join(' + ')+'; '+available+'; likelihood score '+fmt(item.total,3))+'"><span class="simLeaderRank mono">#'+(index+1)+'</span><div class="simLeaderHeroes">'+item.heroes.map(hero=>simComboHero(hero,picked.has(hero))).join('')+'</div>'+simLeaderMove(item,index,projected)+'</li>'}).join('')+'</ol>'+(!items.length&&progress===null?'<div class="small">No unseen combinations.</div>':'')+'</section>'}
+return '<li class="simLeaderRow'+(complete?' simComboComplete':status.possible?'':' simLeaderImpossible')+'" data-combo-key="'+esc(item.key||keyOf(item.heroes))+'" data-possible="'+status.possible+'" title="'+esc(item.heroes.join(' + ')+'; '+available+'; likelihood score '+fmt(item.total,3))+'"><span class="simLeaderRank mono">'+(ranked?'#'+(index+1):'')+'</span><div class="simLeaderHeroes">'+item.heroes.map(hero=>simComboHero(hero,picked.has(hero))).join('')+'</div>'+simLeaderMove(item,index,result)+'</li>'}
+function simLeaderBox(size,label,items,progress,projected,pending=false){
+const rows=projected?.items??items,leaving=projected?.leaving??[];
+const dismissed=leaving.length?items.filter(item=>leaving.includes(item.key||keyOf(item.heroes))):[];
+const status=progress!==null?'Calculating '+progress+'%...':pending?'Updating preview...':'';
+return '<section class="simLeaderGroup" data-size="'+size+'" data-projected="'+!!projected+'"><h4>'+label+'</h4>'+(status?'<div class="simLeaderStatus" role="status">'+status+'</div>':'')+
+'<ol class="simLeaderList">'+rows.map((item,i)=>simLeaderRow(item,i,projected?{rank:i+1,previousRank:item.previousRank}:null)).join('')+'</ol>'+
+(!rows.length&&progress===null?'<div class="small">No unseen combinations.</div>':'')+
+(dismissed.length?'<div class="simLeaderLeaving">Would leave the list<ul class="simLeaderList">'+dismissed.map(item=>simLeaderRow(item,0,{seen:true},false)).join('')+'</ul></div>':'')+'</section>'}
 function renderSimLeaders(){
 const root=$('simLeaders');if(!root)return;
 const signature=currentCoverageMaps?raritySignature(currentHeroUniverse,currentCoverageMaps,currentLikelyWeights()):'',cache=simLeaderCache?.maps===currentCoverageMaps&&simLeaderCache.signature===signature?simLeaderCache:null;
 const index=currentRarityIndex?.signature===signature?currentRarityIndex:null,build=rarityBuildStatus?.signature===signature?rarityBuildStatus:null;
 const projection=simTabActive()?activeRankProjection():null;
-const hint=projection?.enabled?(projection.failed?'Rank preview unavailable.':'Plus and minus show rank movement if the picks so far counted. Seen combos would leave the list.'):'';
+const hint=projection?.enabled?(projection.failed?'Rank preview unavailable.':'Projected order if the picks so far counted. + and − show moves from the saved rankings.'):'';
 root.innerHTML='<h3>Likely unseen combinations</h3>'+(hint?'<p class="simLeaderHint">'+hint+'</p>':'')+'<div class="simLeaderGrid">'+[[2,'Duos'],[3,'Trios'],[4,'Quads'],[5,'Quints'],[6,'Drafts']].map(([size,label])=>{
 let items=[],progress=0;
 if(cache&&size<4){items=simRankCache[size===2?'duo':'trio'].slice(0,DLNSCombinations.leaderLimit);progress=null}
@@ -2345,7 +2354,7 @@ if(projection?.enabled&&!projection.failed&&items.length&&progress===null&&!proj
 const job={size,targets:items.map(item=>item.key||keyOf(item.heroes))};
 projection.pending.add(size);
 if(projection.worker)projection.worker.postMessage(job);else projection.jobs.push(job)}
-return simLeaderBox(size,label,items,progress,projection?.results[size])}).join('')+'</div>'}
+return simLeaderBox(size,label,items,progress,projection?.results[size],!!projection?.pending.has(size)&&!projection.failed)}).join('')+'</div>'}
 let simRarityCache=new Map();
 function simLikelyWeights(){
 return currentLikelyWeights()}

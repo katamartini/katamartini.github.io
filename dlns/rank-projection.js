@@ -59,7 +59,9 @@
       }
     });
 
-    return function rank(size,targets) {
+    const scorers=new Map();
+    function scoring(size) {
+      if(scorers.has(size))return scorers.get(size);
       const largest = size<4 ? 2 : Math.min(size,5);
       const coefficients = size<4 ? [1,2] : fields.map(field=>weights[field]);
       const selectors = [];
@@ -83,19 +85,28 @@
         }
         return total;
       }
-      const results = {}, live = [], membership = seen[size-1];
+      const membership=seen[size-1];
+      const tieOrder=(a,b)=>{
+        if(size>=4)return a.key.localeCompare(b.key);
+        for(let i=0;i<size;i++)if(a.combo[i]!==b.combo[i])return a.combo[i]-b.combo[i];
+        return 0;
+      };
+      const sort=(a,b)=>b.total-a.total||tieOrder(a,b);
+      const scorer={score,membership,tieOrder,sort};
+      scorers.set(size,scorer);
+      return scorer;
+    }
+
+    function rank(size,targets) {
+      const {score,membership,tieOrder,sort}=scoring(size);
+      const results = {}, live = [];
       for (const key of targets) {
         const combo=key.split('|').map(hero=>ids.get(hero)).sort((a,b)=>a-b);
         if (membership.has(index(combo))) results[key]={seen:true};
         else live.push({key,combo,total:score(combo)});
       }
       if (!live.length) return results;
-      const tieOrder = (a,b) => {
-        if (size>=4) return a.key.localeCompare(b.key);
-        for (let i=0;i<size;i++) if (a.combo[i]!==b.combo[i]) return a.combo[i]-b.combo[i];
-        return 0;
-      };
-      live.sort((a,b)=>b.total-a.total||tieOrder(a,b));
+      live.sort(sort);
       const starts = new Float64Array(live.length+1);
       subsets(heroes.length,size,combo=>{
         if(membership.has(index(combo)))return;
@@ -113,16 +124,47 @@
       let count=0;
       live.forEach((item,i)=>{count+=starts[i];results[item.key]={rank:count+1};});
       return results;
+    }
+    rank.top=(size,limit=20)=>{
+      const {score,membership,tieOrder,sort}=scoring(size), leaders=[];
+      subsets(heroes.length,size,combo=>{
+        if(membership.has(index(combo)))return;
+        const total=score(combo),last=leaders.at(-1);
+        if(leaders.length===limit&&total<last.total)return;
+        const picks=combo.map(i=>heroes[i]), key=keyOf(picks), candidate={combo,key,total};
+        if(leaders.length===limit&&total===last.total&&tieOrder(candidate,last)>=0)return;
+        leaders.push({combo:[...combo],heroes:picks,key,total});
+        leaders.sort(sort);
+        if(leaders.length>limit)leaders.pop();
+      });
+      return leaders.map(({heroes,key,total})=>({heroes,key,total}));
+    };
+    rank.seen=(size,key)=>seen[size-1].has(lookup(key));
+    return rank;
+  }
+
+  function project(rank,baseline,size,previous) {
+    const placed=new Map(previous.map((key,index)=>[key,index+1]));
+    const items=rank.top(size);
+    const entrants=items.filter(item=>!placed.has(item.key)).map(item=>item.key);
+    const oldRanks=entrants.length?baseline(size,entrants):{};
+    return {
+      items:items.map(item=>({...item,previousRank:placed.get(item.key)??oldRanks[item.key]?.rank??null})),
+      leaving:previous.filter(key=>rank.seen(size,key))
     };
   }
 
-  if (typeof module==='object' && module.exports) module.exports={countChanges,prepare};
+  if (typeof module==='object' && module.exports) module.exports={countChanges,prepare,project};
   else if (typeof document==='object') root.DLNSRankProjection={countChanges};
   else {
-    let rank;
+    let rank,baseline;
     root.onmessage=({data})=>{
-      if(data.heroes) rank=prepare(data.heroes,data.maps,data.changes,data.weights);
-      else root.postMessage({size:data.size,results:rank(data.size,data.targets)});
+      if(data.heroes) {
+        rank=prepare(data.heroes,data.maps,data.changes,data.weights);
+        baseline=prepare(data.heroes,data.maps,countChanges([],[]),data.weights);
+      } else {
+        root.postMessage({size:data.size,results:project(rank,baseline,data.size,data.targets)});
+      }
     };
   }
 })(typeof self==='object'?self:globalThis);

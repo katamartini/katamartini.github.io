@@ -90,11 +90,23 @@ assert.ok(rendered.includes('Calculating 25%'));
 assert.ok(rendered.includes('Possible for Left Team'));
 assert.equal((renderer.simLeaderBox(6,'Drafts',expectedBySize.get(6),null).match(/<li /g) || []).length,20);
 const moveItems=[{key:'A|B',heroes:['A','B'],total:1},{key:'A|C',heroes:['A','C'],total:.9},{key:'B|C',heroes:['B','C'],total:.8},{key:'C|D',heroes:['C','D'],total:.7}];
-rendered=renderer.simLeaderBox(2,'Duos',moveItems,null,{'A|B':{rank:5},'A|C':{rank:1},'B|C':{seen:true},'C|D':{rank:4}});
-assert.match(rendered,/simLeaderMove down[^>]*>&minus;4/);
+const [oldFirst,oldSecond,leaving,unchanged]=moveItems;
+const projectedItems=[
+  {...oldSecond,previousRank:2},
+  {key:'A|D',heroes:['A','D'],total:1,previousRank:21},
+  {...oldFirst,previousRank:1},
+  {...unchanged,previousRank:4}
+];
+rendered=renderer.simLeaderBox(2,'Duos',moveItems,null,{items:projectedItems,leaving:[leaving.key]});
+assert.deepEqual([...rendered.matchAll(/data-combo-key="([^"]+)"/g)].map(match=>match[1]),['A|C','A|D','A|B','C|D','B|C']);
+assert.match(rendered,/Would leave the list/);
+assert.match(rendered,/#1/);
+assert.match(rendered,/data-projected="true"/);
+assert.match(renderer.simLeaderMove(oldFirst,0,{rank:1,previousRank:null}),/simLeaderMove new[^>]*>New/);
+assert.match(rendered,/simLeaderMove down[^>]*>&minus;2/);
 assert.match(rendered,/simLeaderMove up[^>]*>\+1/);
 assert.match(rendered,/simLeaderMove seen[^>]*>Seen/);
-assert.equal((rendered.match(/simLeaderMove/g)||[]).length,3,'unchanged ranks have no badge');
+assert.equal((rendered.match(/simLeaderMove/g)||[]).length,4,'unchanged ranks have no badge');
 
 const projection = require('../dlns/rank-projection.js');
 const kinds=['heroes','duos','trios','quads','fives','sixes'];
@@ -110,7 +122,7 @@ function ranking(maps,size) {
   return result.sort((a,b)=>b.total-a.total||(size>=4?a.key.localeCompare(b.key):0));
 }
 const base=engine.countMaps(baseline.map(heroes=>({heroes})));
-let up=0,down=0,seenMoves=0;
+let up=0,down=0,seenMoves=0,outsideEntrants=0;
 for(const [remove,add] of [[[],['AGJ','BCK']],[['ABCDEF'],['ABJ','K']],[[],['IJ','AK']],[['ABCDGH'],['ABCDGH']]]) {
   const removed=remove.map(s=>s.split('')),added=add.map(s=>s.split(''));
   const unchanged=remove.join()===add.join();
@@ -118,10 +130,17 @@ for(const [remove,add] of [[[],['AGJ','BCK']],[['ABCDEF'],['ABJ','K']],[[],['IJ'
   if(unchanged)assert.ok(Object.values(changes).every(map=>!map.size),'opening an unchanged saved draft does not double-count');
   const patched=engine.countMaps([...baseline.filter(team=>!remove.includes(team.join(''))),...added].map(heroes=>({heroes})));
   const project=projection.prepare(heroes,base,changes,weights);
+  const original=projection.prepare(heroes,base,projection.countChanges([],[]),weights);
   for(let size=2;size<=6;size++){
     const targets=ranking(base,size).map(item=>item.key).slice(0,20);
     const ranks=new Map(ranking(patched,size).map((item,i)=>[item.key,i+1]));
     const actual=project(size,targets);
+    const beforeRanks=new Map(ranking(base,size).map((item,i)=>[item.key,i+1]));
+    const afterTop=ranking(patched,size).slice(0,20);
+    const reordered=projection.project(project,original,size,targets);
+    assert.deepEqual(reordered.items.map(row=>[row.key,row.previousRank]),afterTop.map(row=>[row.key,beforeRanks.get(row.key)??null]));
+    assert.deepEqual(reordered.leaving,targets.filter(key=>!ranks.has(key)));
+    outsideEntrants+=reordered.items.filter(row=>row.previousRank>20).length;
     targets.forEach((key,i)=>{
       const rank=ranks.get(key);
       assert.deepEqual(actual[key],rank?{rank}:{seen:true},`${size}: ${key} full-universe projected rank`);
@@ -131,6 +150,6 @@ for(const [remove,add] of [[[],['AGJ','BCK']],[['ABCDEF'],['ABJ','K']],[[],['IJ'
     });
   }
 }
-assert.ok(up&&down&&seenMoves,'fixtures include all badges');
+assert.ok(up&&down&&seenMoves&&outsideEntrants,'fixtures include all badges and new top-twenty entrants');
 assert.deepEqual([...base.heroes],[...maps.heroes],'preview does not mutate history');
 console.log('DLNS combination leaders: exact top twenties, cached rarity reuse, ties, bans, split picks, team capacity, outlines and disabled rows passed.');

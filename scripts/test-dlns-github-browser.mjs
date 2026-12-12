@@ -150,41 +150,45 @@ try{
  await page.getByRole('button',{name:'Reset',exact:true}).click();
  }
 
- // The Top 20 list keeps its ranking; only a same-team live combo turns green.
+ // Projected top 20 reorders, and a same-team seen combo is kept below it.
  const duoRow=page.locator('#simLeaders [data-size="2"] .simLeaderRow').first();
  await duoRow.waitFor();
+ const duoBoard=page.locator('#simLeaders [data-size="2"]');
  const duoKey=await duoRow.getAttribute('data-combo-key');
+ const keyedRow=duoBoard.locator('[data-combo-key='+JSON.stringify(duoKey)+']');
  const duo=duoKey.split('|');
- const highlighted=()=>duoRow.evaluate(row=>row.classList.contains('simComboComplete'));
+ const highlighted=()=>keyedRow.evaluate(row=>row.classList.contains('simComboComplete'));
  const pick=hero=>page.locator('.simHeroBtn[data-hero="'+hero+'"]').click();
  const undo=()=>page.getByRole('button',{name:'Undo',exact:true}).click();
  const spare=(await page.locator('.simHeroBtn:not([disabled])').evaluateAll(buttons=>buttons.map(button=>button.dataset.hero)))
    .filter(hero=>!duo.includes(hero)).slice(0,6);
  assert.equal(await highlighted(),false,'an unpicked row is not green');
  await pick(duo[0]);
- assert.equal(await duoRow.getAttribute('data-possible'),'false','banning a member rules the combo out');
+ assert.equal(await keyedRow.getAttribute('data-possible'),'false','banning a member rules the combo out');
  assert.equal(await highlighted(),false);
  assert.equal(await page.locator('.simLeaderMove').count(),0,'bans alone do not move the rankings');
  await undo();
  for(const hero of spare.slice(0,4))await pick(hero);
  await pick(duo[0]);
- assert.equal(await duoRow.locator('.simPicked').count(),1,'partial combos retain the individual pick outline');
+ assert.equal(await keyedRow.locator('.simPicked').count(),1,'partial combos retain the individual pick outline');
  assert.equal(await highlighted(),false);
  await pick(duo[1]);
- assert.equal(await duoRow.getAttribute('data-possible'),'false','split picks cannot complete a combo');
+ assert.equal(await keyedRow.getAttribute('data-possible'),'false','split picks cannot complete a combo');
  assert.equal(await highlighted(),false);
  await undo();
  for(const hero of spare.slice(4))await pick(hero);
  await pick(duo[1]);
- assert.equal(await duoRow.getAttribute('data-combo-key'),duoKey,'the live combo keeps its rank');
+ await duoBoard.locator('.simLeaderLeaving .simLeaderMove.seen').waitFor();
+ assert.notEqual(await duoRow.getAttribute('data-combo-key'),duoKey,'seen combo leaves the projected top twenty');
+ assert.equal(await duoBoard.locator('ol > .simLeaderRow').count(),20);
  assert.equal(await highlighted(),true,'two picks on the same team highlight the full row');
- await duoRow.locator('.simLeaderMove.seen').waitFor();
- assert.equal(await duoRow.locator('.simLeaderMove.seen').innerText(),'Seen');
- assert.match(await duoRow.getAttribute('title'),/; Picked by /);
- assert.notEqual(await duoRow.evaluate(row=>getComputedStyle(row).backgroundColor),'rgba(0, 0, 0, 0)');
+ await keyedRow.locator('.simLeaderMove.seen').waitFor();
+ assert.equal(await keyedRow.locator('.simLeaderMove.seen').innerText(),'Seen');
+ assert.match(await keyedRow.getAttribute('title'),/; Picked by /);
+ assert.notEqual(await keyedRow.evaluate(row=>getComputedStyle(row).backgroundColor),'rgba(0, 0, 0, 0)');
  await undo();
+ await keyedRow.locator('.simLeaderMove.seen').waitFor({state:'detached'});
  assert.equal(await highlighted(),false,'undoing the final pick removes the highlight');
- await duoRow.locator('.simLeaderMove.seen').waitFor({state:'detached'});
  await page.getByRole('button',{name:'Reset',exact:true}).click();
 
  assert.equal(await page.locator('a[href*="storage=local"]').count(),0);
