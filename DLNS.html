@@ -2322,7 +2322,7 @@ if(result.seen)return '<span class="simLeaderMove seen" title="Would no longer b
 const before=index+1,delta=before-result.rank;
 if(!delta)return '';
 const label='Would move from #'+before+' to #'+num(result.rank);
-return '<span class="simLeaderMove '+(delta>0?'up':'down')+'" title="'+label+'" aria-label="'+label+'">'+(delta>0?'&#8593;':'&#8595;')+num(Math.abs(delta))+'</span>'}
+return '<span class="simLeaderMove '+(delta>0?'up':'down')+'" title="'+label+'" aria-label="'+label+'">'+(delta>0?'+':'&minus;')+num(Math.abs(delta))+'</span>'}
 function simLeaderBox(size,label,items,progress,projected){
 return '<section class="simLeaderGroup" data-size="'+size+'"><h4>'+label+'</h4>'+(progress===null?'':'<div class="simLeaderStatus" role="status">Calculating '+progress+'%...</div>')+'<ol class="simLeaderList">'+items.map((item,index)=>{
 const status=DLNSCombinations.possibility(item.heroes,sim),picked=new Set(status.selected);
@@ -2335,7 +2335,7 @@ const root=$('simLeaders');if(!root)return;
 const signature=currentCoverageMaps?raritySignature(currentHeroUniverse,currentCoverageMaps,currentLikelyWeights()):'',cache=simLeaderCache?.maps===currentCoverageMaps&&simLeaderCache.signature===signature?simLeaderCache:null;
 const index=currentRarityIndex?.signature===signature?currentRarityIndex:null,build=rarityBuildStatus?.signature===signature?rarityBuildStatus:null;
 const projection=simTabActive()?activeRankProjection():null;
-const hint=projection?.enabled?(projection.failed?'Rank preview unavailable.':'Arrows show rank movement if the picks so far counted. Seen combos would leave the list.'):'';
+const hint=projection?.enabled?(projection.failed?'Rank preview unavailable.':'Plus and minus show rank movement if the picks so far counted. Seen combos would leave the list.'):'';
 root.innerHTML='<h3>Likely unseen combinations</h3>'+(hint?'<p class="simLeaderHint">'+hint+'</p>':'')+'<div class="simLeaderGrid">'+[[2,'Duos'],[3,'Trios'],[4,'Quads'],[5,'Quints'],[6,'Drafts']].map(([size,label])=>{
 let items=[],progress=0;
 if(cache&&size<4){items=simRankCache[size===2?'duo':'trio'].slice(0,DLNSCombinations.leaderLimit);progress=null}

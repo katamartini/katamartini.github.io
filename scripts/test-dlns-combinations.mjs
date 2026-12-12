@@ -91,8 +91,8 @@ assert.ok(rendered.includes('Possible for Left Team'));
 assert.equal((renderer.simLeaderBox(6,'Drafts',expectedBySize.get(6),null).match(/<li /g) || []).length,20);
 const moveItems=[{key:'A|B',heroes:['A','B'],total:1},{key:'A|C',heroes:['A','C'],total:.9},{key:'B|C',heroes:['B','C'],total:.8},{key:'C|D',heroes:['C','D'],total:.7}];
 rendered=renderer.simLeaderBox(2,'Duos',moveItems,null,{'A|B':{rank:5},'A|C':{rank:1},'B|C':{seen:true},'C|D':{rank:4}});
-assert.match(rendered,/simLeaderMove down[^>]*>.*?8595;4/);
-assert.match(rendered,/simLeaderMove up[^>]*>.*?8593;1/);
+assert.match(rendered,/simLeaderMove down[^>]*>&minus;4/);
+assert.match(rendered,/simLeaderMove up[^>]*>\+1/);
 assert.match(rendered,/simLeaderMove seen[^>]*>Seen/);
 assert.equal((rendered.match(/simLeaderMove/g)||[]).length,3,'unchanged ranks have no badge');
 
