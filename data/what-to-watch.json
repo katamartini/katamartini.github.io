@@ -34,20 +34,6 @@
         "kickoff": "20:20"
       },
       {
-        "id": "2026_14_DEN_NYJ",
-        "season": 2026,
-        "type": "REG",
-        "week": 14,
-        "date": "2026-12-13",
-        "away": "DEN",
-        "home": "NYJ",
-        "awayScore": null,
-        "homeScore": null,
-        "completed": false,
-        "location": "Home",
-        "kickoff": "13:00"
-      },
-      {
         "id": "2026_14_LA_SF",
         "season": 2026,
         "type": "REG",
@@ -88,20 +74,6 @@
         "completed": false,
         "location": "Home",
         "kickoff": "16:25"
-      },
-      {
-        "id": "2026_14_TB_BAL",
-        "season": 2026,
-        "type": "REG",
-        "week": 14,
-        "date": "2026-12-13",
-        "away": "TB",
-        "home": "BAL",
-        "awayScore": null,
-        "homeScore": null,
-        "completed": false,
-        "location": "Home",
-        "kickoff": "13:00"
       },
       {
         "id": "2026_14_PIT_JAX",
@@ -341,630 +313,6 @@
       "status": "watch"
     },
     {
-      "id": "matchup:BAL:TB:winless:2026_14_TB_BAL",
-      "category": "matchup",
-      "team": "TB",
-      "opponent": "BAL",
-      "href": "/nfl/what-to-watch.html#method",
-      "detail": "Last win against the Ravens: 2002-09-15.",
-      "sourceThrough": null,
-      "kind": "drought",
-      "value": 6,
-      "unit": "games",
-      "title": "Buccaneers: 6 games without a win against the Ravens",
-      "drought": {
-        "since": "2002-09-15",
-        "through": "2026-12-13",
-        "elapsed": "24 years, 2 months",
-        "days": 8855,
-        "count": 6,
-        "unit": "meetings",
-        "anchor": "since last win",
-        "lowerBound": false
-      },
-      "action": "A win ends the drought; a tie keeps it going.",
-      "game": "2026_14_TB_BAL",
-      "date": "2026-12-13",
-      "season": 2026,
-      "week": 14,
-      "gameType": "REG",
-      "status": "watch",
-      "leaderboard": {
-        "label": "Matchup droughts",
-        "franchise": {
-          "scope": "TB",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 3,
-          "tied": true,
-          "record": 7,
-          "recordHolders": [
-            {
-              "id": "matchup:NO:TB:winless:2011_09_TB_NO",
-              "name": "Buccaneers",
-              "teams": [
-                "TB"
-              ],
-              "opponent": "NO",
-              "length": 7,
-              "firstSeason": 2011,
-              "lastSeason": 2014,
-              "years": "2011–2014",
-              "active": false,
-              "lowerBound": false
-            },
-            {
-              "id": "matchup:NO:TB:winless:2018_14_NO_TB",
-              "name": "Buccaneers",
-              "teams": [
-                "TB"
-              ],
-              "opponent": "NO",
-              "length": 7,
-              "firstSeason": 2018,
-              "lastSeason": 2021,
-              "years": "2018–2021",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 7,
-            "rank": 1,
-            "holders": [
-              {
-                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2014,
-                "years": "2011–2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2021,
-                "years": "2018–2021",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 1,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "overall": {
-          "scope": "Current franchises",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 66,
-          "tied": true,
-          "record": 16,
-          "recordHolders": [
-            {
-              "id": "matchup:KC:DEN:winless:2015_10_KC_DEN",
-              "name": "Broncos",
-              "teams": [
-                "DEN"
-              ],
-              "opponent": "KC",
-              "length": 16,
-              "firstSeason": 2015,
-              "lastSeason": 2023,
-              "years": "2015–2023",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 7,
-            "rank": 32,
-            "holders": [
-              {
-                "id": "matchup:GB:SF:winless:1999_12_GB_SF",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": "GB",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2010,
-                "years": "1999–2010",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:GB:CHI:winless:2000_14_GB_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "GB",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2003,
-                "years": "2000–2003",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:WAS:CHI:winless:2004_06_WAS_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "WAS",
-                "length": 7,
-                "firstSeason": 2004,
-                "lastSeason": 2016,
-                "years": "2004–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:CHI:winless:2011_02_CHI_NO",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2023,
-                "years": "2011–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NE:BUF:winless:2016_08_NE_BUF",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2016,
-                "lastSeason": 2019,
-                "years": "2016–2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:CLE:winless:2000_07_CLE_DEN",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2015,
-                "years": "2000–2015",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:CIN:CLE:winless:2014_15_CIN_CLE",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": "CIN",
-                "length": 7,
-                "firstSeason": 2014,
-                "lastSeason": 2017,
-                "years": "2014–2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2014,
-                "years": "2011–2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2021,
-                "years": "2018–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:CAR:ARI:winless:2003_15_CAR_ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": "CAR",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2010,
-                "years": "2003–2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DET:ARI:winless:2017_01_ARI_DET",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": "DET",
-                "length": 7,
-                "firstSeason": 2017,
-                "lastSeason": 2026,
-                "years": "2017–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:KC:LAC:winless:2021_15_KC_LAC",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2021,
-                "lastSeason": 2024,
-                "years": "2021–2024",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:KC:winless:2012_12_DEN_KC",
-                "name": "Chiefs",
-                "teams": [
-                  "KC"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2012,
-                "lastSeason": 2015,
-                "years": "2012–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DAL:WAS:winless:1999_01_DAL_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "DAL",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2002,
-                "years": "1999–2002",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:KC:WAS:winless:2001_03_KC_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:PHI:WAS:winless:2001_14_PHI_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "PHI",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2004,
-                "years": "2001–2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:DAL:winless:2001_11_DEN_DAL",
-                "name": "Cowboys",
-                "teams": [
-                  "DAL"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:HOU:MIA:winless:2003_01_HOU_MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "HOU",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2012,
-                "years": "2003–2012",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:MIA:winless:2010_04_NE_MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2010,
-                "lastSeason": 2013,
-                "years": "2010–2013",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:BUF:MIA:winless:2018_17_MIA_BUF",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "BUF",
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2021,
-                "years": "2018–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:SEA:PHI:winless:2011_13_PHI_SEA",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": "SEA",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2023,
-                "years": "2011–2023",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:LA:ATL:winless:1999_03_ATL_STL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": "LA",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2003,
-                "years": "1999–2003",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:ATL:winless:2001_08_NE_ATL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:DAL:NYG:winless:2017_01_NYG_DAL",
-                "name": "Giants",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": "DAL",
-                "length": 7,
-                "firstSeason": 2017,
-                "lastSeason": 2020,
-                "years": "2017–2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:KC:JAX:winless:2010_07_JAX_KC",
-                "name": "Jaguars",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2010,
-                "lastSeason": 2023,
-                "years": "2010–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:BAL:NYJ:winless:2000_17_NYJ_BAL",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": "BAL",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2013,
-                "years": "2000–2013",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:NYJ:winless:2003_03_NYJ_NE",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2006,
-                "years": "2003–2006",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:PIT:DET:winless:2001_15_DET_PIT",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "PIT",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:SF:DET:winless:2001_08_DET_SF",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "SF",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2012,
-                "years": "2001–2012",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:ARI:DET:winless:2006_11_DET_ARI",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "ARI",
-                "length": 7,
-                "firstSeason": 2006,
-                "lastSeason": 2015,
-                "years": "2006–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:PIT:CAR:winless:1999_16_CAR_PIT",
-                "name": "Panthers",
-                "teams": [
-                  "CAR"
-                ],
-                "opponent": "PIT",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2022,
-                "years": "1999–2022",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NYG:LA:winless:2002_02_NYG_STL",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": "NYG",
-                "length": 7,
-                "firstSeason": 2002,
-                "lastSeason": 2016,
-                "years": "2002–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
-                "name": "Texans",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": "TEN",
-                "length": 7,
-                "firstSeason": 2005,
-                "lastSeason": 2008,
-                "years": "2005–2008",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:IND:TEN:winless:2003_02_TEN_IND",
-                "name": "Titans",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": "IND",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2006,
-                "years": "2003–2006",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 32,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "franchiseTeam": "TB"
-      }
-    },
-    {
       "id": "00-0034857:2026_14_BUF_GB",
       "category": "qb",
       "kind": "streak",
@@ -975,7 +323,7 @@
       "detail": "Run began 2018-11-25. Last verified 2026-12-06.",
       "action": "Starting this game makes it 135. A different starting QB ends the run.",
       "href": "/nfl/QBs.html#starts",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "BUF",
@@ -1069,185 +417,6 @@
       "status": "watch"
     },
     {
-      "id": "00-0039732:2026_14_DEN_NYJ",
-      "category": "qb",
-      "kind": "streak",
-      "team": "DEN",
-      "value": 46,
-      "unit": "starts",
-      "title": "Bo Nix: 46 consecutive starts for his team",
-      "detail": "Run began 2024-09-08. Last verified 2026-12-06.",
-      "action": "Starting this game makes it 47. A different starting QB ends the run.",
-      "href": "/nfl/QBs.html#starts",
-      "sourceThrough": "2026-12-10",
-      "leaderboard": {
-        "label": "Consecutive QB starts",
-        "franchiseTeam": "DEN",
-        "franchise": {
-          "scope": "DEN",
-          "coverage": "1950+",
-          "partial": false,
-          "length": 46,
-          "rank": 3,
-          "tied": false,
-          "record": 57,
-          "recordHolders": [
-            {
-              "id": "DEN:2012_01_PIT_DEN:00-0010346",
-              "name": "Peyton Manning",
-              "teams": [
-                "DEN"
-              ],
-              "opponent": null,
-              "length": 57,
-              "firstSeason": 2012,
-              "lastSeason": 2015,
-              "years": "2012–2015",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 47,
-            "rank": 2,
-            "holders": [
-              {
-                "id": "DEN:1989-11-26_SEA_DEN:historical:johnelway",
-                "name": "John Elway",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 1989,
-                "lastSeason": 1992,
-                "years": "1989–1992",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 2,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "overall": {
-          "scope": "NFL",
-          "coverage": "1950+",
-          "partial": false,
-          "length": 46,
-          "rank": 81,
-          "tied": true,
-          "record": 253,
-          "recordHolders": [
-            {
-              "id": "GB:1992-09-27_PIT_GB:00-0005106",
-              "name": "Brett Favre",
-              "teams": [
-                "GB"
-              ],
-              "opponent": null,
-              "length": 253,
-              "firstSeason": 1992,
-              "lastSeason": 2007,
-              "years": "1992–2007",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 47,
-            "rank": 76,
-            "holders": [
-              {
-                "id": "SF:2012_11_CHI_SF:00-0027974",
-                "name": "Colin Kaepernick",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 2012,
-                "lastSeason": 2015,
-                "years": "2012–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "LV:2014_01_OAK_NYJ:00-0031280",
-                "name": "Derek Carr",
-                "teams": [
-                  "LV"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 2014,
-                "lastSeason": 2016,
-                "years": "2014–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "LA:2018_01_LA_OAK:00-0033106",
-                "name": "Jared Goff",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 2018,
-                "lastSeason": 2020,
-                "years": "2018–2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "DEN:1989-11-26_SEA_DEN:historical:johnelway",
-                "name": "John Elway",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 1989,
-                "lastSeason": 1992,
-                "years": "1989–1992",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "DAL:2011_01_DAL_NYJ:00-0021678",
-                "name": "Tony Romo",
-                "teams": [
-                  "DAL"
-                ],
-                "opponent": null,
-                "length": 47,
-                "firstSeason": 2011,
-                "lastSeason": 2013,
-                "years": "2011–2013",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 76,
-            "tied": true
-          },
-          "lowerBound": false
-        }
-      },
-      "game": "2026_14_DEN_NYJ",
-      "date": "2026-12-13",
-      "season": 2026,
-      "week": 14,
-      "gameType": "REG",
-      "status": "watch"
-    },
-    {
       "id": "00-0026498:2026_14_LA_SF",
       "category": "qb",
       "kind": "streak",
@@ -1258,7 +427,7 @@
       "detail": "Run began 2025-09-07. Last verified 2026-12-03.",
       "action": "Starting this game makes it 30. A different starting QB ends the run.",
       "href": "/nfl/QBs.html#starts",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "LA",
@@ -1317,7 +486,7 @@
           "coverage": "1950+",
           "partial": false,
           "length": 29,
-          "rank": 180,
+          "rank": 181,
           "tied": true,
           "record": 253,
           "recordHolders": [
@@ -1352,6 +521,20 @@
                 "lastSeason": 2007,
                 "years": "2006–2007",
                 "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "TEN:2025_01_TEN_DEN:00-0040676",
+                "name": "Cam Ward",
+                "teams": [
+                  "TEN"
+                ],
+                "opponent": null,
+                "length": 30,
+                "firstSeason": 2025,
+                "lastSeason": 2026,
+                "years": "2025–2026",
+                "active": true,
                 "lowerBound": false
               },
               {
@@ -2603,1148 +1786,6 @@
       "week": 14,
       "gameType": "REG",
       "status": "watch"
-    },
-    {
-      "id": "overall:BAL:losses:2026_14_TB_BAL",
-      "category": "team",
-      "team": "BAL",
-      "opponent": "TB",
-      "href": "/nfl/droughts.html#loss-streaks",
-      "detail": "Run began 2026-10-18.",
-      "sourceThrough": null,
-      "kind": "drought",
-      "value": 7,
-      "unit": "games",
-      "title": "Ravens: 7 straight losses",
-      "drought": {
-        "since": "2026-10-11",
-        "through": "2026-12-13",
-        "elapsed": "2 months",
-        "days": 63,
-        "count": 7,
-        "unit": "losses",
-        "anchor": "since last win",
-        "lowerBound": false
-      },
-      "action": "A win or tie ends the losing streak.",
-      "game": "2026_14_TB_BAL",
-      "date": "2026-12-13",
-      "season": 2026,
-      "week": 14,
-      "gameType": "REG",
-      "status": "watch",
-      "leaderboard": {
-        "label": "Overall runs",
-        "franchise": {
-          "scope": "BAL",
-          "coverage": "1920+ · today’s 32 franchises",
-          "partial": false,
-          "length": 7,
-          "rank": 2,
-          "tied": false,
-          "record": 9,
-          "recordHolders": [
-            {
-              "id": "overall:BAL:losses:2007_07_BAL_BUF",
-              "name": "Ravens",
-              "teams": [
-                "BAL"
-              ],
-              "opponent": null,
-              "length": 9,
-              "firstSeason": 2007,
-              "lastSeason": 2007,
-              "years": "2007",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 9,
-            "rank": 1,
-            "holders": [
-              {
-                "id": "overall:BAL:losses:2007_07_BAL_BUF",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 9,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 2,
-            "tied": false
-          },
-          "lowerBound": false
-        },
-        "overall": {
-          "scope": "Current franchises",
-          "coverage": "1920+ · today’s 32 franchises",
-          "partial": false,
-          "length": 7,
-          "rank": 203,
-          "tied": true,
-          "record": 29,
-          "recordHolders": [
-            {
-              "id": "overall:ARI:losses:archive:1942-10-25:ARI:LA",
-              "name": "Cardinals",
-              "teams": [
-                "ARI"
-              ],
-              "opponent": null,
-              "length": 29,
-              "firstSeason": 1942,
-              "lastSeason": 1945,
-              "years": "1942–1945",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 8,
-            "rank": 130,
-            "holders": [
-              {
-                "id": "overall:SF:losses:archive:1978-12-17:SF:DET",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1978,
-                "lastSeason": 1979,
-                "years": "1978–1979",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:SF:losses:archive:1980-09-28:ATL:SF",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1980,
-                "lastSeason": 1980,
-                "years": "1980",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:SF:losses:1999_05_SF_STL",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1999,
-                "lastSeason": 1999,
-                "years": "1999",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:SF:losses:2007_03_SF_PIT",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CHI:losses:archive:1968-12-15:GB:CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1968,
-                "lastSeason": 1969,
-                "years": "1968–1969",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CHI:losses:archive:1978-09-25:MIN:CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1978,
-                "lastSeason": 1978,
-                "years": "1978",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CHI:losses:archive:1996-12-22:CHI:TB",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1996,
-                "lastSeason": 1997,
-                "years": "1996–1997",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CHI:losses:2002_03_NO_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CHI:losses:2014_13_CHI_DET",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2014,
-                "lastSeason": 2015,
-                "years": "2014–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CIN:losses:archive:1991-09-01:CIN:DEN",
-                "name": "Bengals",
-                "teams": [
-                  "CIN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1991,
-                "lastSeason": 1991,
-                "years": "1991",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CIN:losses:1999_16_CIN_BAL",
-                "name": "Bengals",
-                "teams": [
-                  "CIN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1999,
-                "lastSeason": 2000,
-                "years": "1999–2000",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CIN:losses:2008_01_CIN_BAL",
-                "name": "Bengals",
-                "teams": [
-                  "CIN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2008,
-                "lastSeason": 2008,
-                "years": "2008",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:BUF:losses:archive:1984-12-08:BUF:NYJ",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1984,
-                "lastSeason": 1985,
-                "years": "1984–1985",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:BUF:losses:archive:1985-11-17:BUF:CLE",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1985,
-                "lastSeason": 1986,
-                "years": "1985–1986",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:BUF:losses:2010_01_MIA_BUF",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2010,
-                "lastSeason": 2010,
-                "years": "2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DEN:losses:2017_06_NYG_DEN",
-                "name": "Broncos",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2017,
-                "lastSeason": 2017,
-                "years": "2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DEN:losses:2018_14_DEN_SF",
-                "name": "Broncos",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2018,
-                "lastSeason": 2019,
-                "years": "2018–2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CLE:losses:archive:1990-10-14:CLE:NO",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1990,
-                "lastSeason": 1990,
-                "years": "1990",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CLE:losses:archive:1995-12-24:CLE:JAX",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1995,
-                "lastSeason": 1999,
-                "years": "1995–1999",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CLE:losses:2013_11_CLE_CIN",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2013,
-                "lastSeason": 2014,
-                "years": "2013–2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CLE:losses:2024_13_CLE_DEN",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2024,
-                "lastSeason": 2025,
-                "years": "2024–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:TB:losses:2013_01_TB_NYJ",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2013,
-                "lastSeason": 2013,
-                "years": "2013",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ARI:losses:archive:1935-12-08:CHI:ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1935,
-                "lastSeason": 1936,
-                "years": "1935–1936",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ARI:losses:archive:1938-09-25:ARI:GB",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1938,
-                "lastSeason": 1938,
-                "years": "1938",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ARI:losses:archive:1939-10-01:DET:ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1939,
-                "lastSeason": 1939,
-                "years": "1939",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ARI:losses:2006_02_ARI_SEA",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2006,
-                "lastSeason": 2006,
-                "years": "2006",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LAC:losses:archive:1986-09-14:LAC:NYG",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1986,
-                "lastSeason": 1986,
-                "years": "1986",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LAC:losses:archive:1987-11-22:LAC:SEA",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1987,
-                "lastSeason": 1988,
-                "years": "1987–1988",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LAC:losses:archive:1990-12-16:LAC:DEN",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1990,
-                "lastSeason": 1991,
-                "years": "1990–1991",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LAC:losses:archive:1997-11-02:LAC:CIN",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1997,
-                "lastSeason": 1997,
-                "years": "1997",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:KC:losses:archive:1975-11-30:KC:IND",
-                "name": "Chiefs",
-                "teams": [
-                  "KC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1975,
-                "lastSeason": 1976,
-                "years": "1975–1976",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:KC:losses:2012_04_SD_KC",
-                "name": "Chiefs",
-                "teams": [
-                  "KC"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:IND:losses:archive:1953-10-31:GB:IND",
-                "name": "Colts",
-                "teams": [
-                  "IND"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1953,
-                "lastSeason": 1954,
-                "years": "1953–1954",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:IND:losses:2022_11_PHI_IND",
-                "name": "Colts",
-                "teams": [
-                  "IND"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2022,
-                "lastSeason": 2023,
-                "years": "2022–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:WAS:losses:archive:1935-10-06:NYG:WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1935,
-                "lastSeason": 1935,
-                "years": "1935",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:WAS:losses:archive:1950-09-24:WAS:GB",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1950,
-                "lastSeason": 1950,
-                "years": "1950",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:WAS:losses:2025_06_CHI_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2025,
-                "lastSeason": 2025,
-                "years": "2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:MIA:losses:archive:1967-09-24:KC:MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1967,
-                "lastSeason": 1967,
-                "years": "1967",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:PHI:losses:archive:1942-09-20:PHI:LA",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1942,
-                "lastSeason": 1942,
-                "years": "1942",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:PHI:losses:archive:1994-11-13:CLE:PHI",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1994,
-                "lastSeason": 1995,
-                "years": "1994–1995",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:PHI:losses:archive:1997-12-07:NYG:PHI",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1997,
-                "lastSeason": 1998,
-                "years": "1997–1998",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:PHI:losses:2012_05_PHI_PIT",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ATL:losses:archive:1974-10-20:NO:ATL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1974,
-                "lastSeason": 1974,
-                "years": "1974",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:ATL:losses:archive:1996-09-01:ATL:CAR",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1996,
-                "lastSeason": 1996,
-                "years": "1996",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NYG:losses:archive:1966-10-23:PHI:NYG",
-                "name": "Giants",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1966,
-                "lastSeason": 1966,
-                "years": "1966",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NYG:losses:archive:1980-09-14:WAS:NYG",
-                "name": "Giants",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1980,
-                "lastSeason": 1980,
-                "years": "1980",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NYG:losses:2004_09_CHI_NYG",
-                "name": "Giants",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2004,
-                "lastSeason": 2004,
-                "years": "2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:JAX:losses:2021_10_JAX_IND",
-                "name": "Jaguars",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NYJ:losses:archive:1975-10-12:NYJ:MIN",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1975,
-                "lastSeason": 1975,
-                "years": "1975",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NYJ:losses:2014_02_NYJ_GB",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2014,
-                "lastSeason": 2014,
-                "years": "2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DET:losses:archive:1947-11-23:DET:LA",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1947,
-                "lastSeason": 1948,
-                "years": "1947–1948",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DET:losses:archive:1979-09-30:MIN:DET",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1979,
-                "lastSeason": 1979,
-                "years": "1979",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DET:losses:2002_10_DET_GB",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:DET:losses:2012_10_DET_MIN",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2012,
-                "lastSeason": 2012,
-                "years": "2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:GB:losses:archive:1951-11-04:DET:GB",
-                "name": "Packers",
-                "teams": [
-                  "GB"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1951,
-                "lastSeason": 1952,
-                "years": "1951–1952",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:GB:losses:archive:1953-11-15:DET:GB",
-                "name": "Packers",
-                "teams": [
-                  "GB"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1953,
-                "lastSeason": 1954,
-                "years": "1953–1954",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:CAR:losses:2002_04_CAR_GB",
-                "name": "Panthers",
-                "teams": [
-                  "CAR"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2002,
-                "lastSeason": 2002,
-                "years": "2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LV:losses:archive:1995-11-19:DAL:LV",
-                "name": "Raiders",
-                "teams": [
-                  "LV"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1995,
-                "lastSeason": 1996,
-                "years": "1995–1996",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:archive:1962-12-02:LA:GB",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1962,
-                "lastSeason": 1963,
-                "years": "1962–1963",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:archive:1965-10-03:MIN:LA",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1965,
-                "lastSeason": 1965,
-                "years": "1965",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:archive:1997-09-28:LA:LV",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1997,
-                "lastSeason": 1997,
-                "years": "1997",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:2007_01_CAR_STL",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:2007_14_STL_CIN",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2007,
-                "lastSeason": 2008,
-                "years": "2007–2008",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:LA:losses:2011_11_SEA_STL",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2011,
-                "lastSeason": 2012,
-                "years": "2011–2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NO:losses:archive:1971-12-05:NO:LA",
-                "name": "Saints",
-                "teams": [
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1971,
-                "lastSeason": 1972,
-                "years": "1971–1972",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:NO:losses:2024_15_WAS_NO",
-                "name": "Saints",
-                "teams": [
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2024,
-                "lastSeason": 2025,
-                "years": "2024–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:SEA:losses:archive:1992-09-27:MIA:SEA",
-                "name": "Seahawks",
-                "teams": [
-                  "SEA"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1992,
-                "lastSeason": 1992,
-                "years": "1992",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:PIT:losses:archive:1940-11-28:PIT:PHI",
-                "name": "Steelers",
-                "teams": [
-                  "PIT"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1940,
-                "lastSeason": 1941,
-                "years": "1940–1941",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:HOU:losses:2021_02_HOU_CLE",
-                "name": "Texans",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2021,
-                "lastSeason": 2021,
-                "years": "2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:TEN:losses:archive:1986-09-14:CLE:TEN",
-                "name": "Titans",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 1986,
-                "lastSeason": 1986,
-                "years": "1986",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:TEN:losses:2005_15_SEA_TEN",
-                "name": "Titans",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2005,
-                "lastSeason": 2006,
-                "years": "2005–2006",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:TEN:losses:2022_12_CIN_TEN",
-                "name": "Titans",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2022,
-                "lastSeason": 2023,
-                "years": "2022–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "overall:MIN:losses:2001_14_MIN_DET",
-                "name": "Vikings",
-                "teams": [
-                  "MIN"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2001,
-                "lastSeason": 2002,
-                "years": "2001–2002",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 130,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "franchiseTeam": "BAL"
-      }
     },
     {
       "id": "home:SF:wins:2026_14_LA_SF",
@@ -6886,7 +4927,7 @@
       "detail": "Run began 2025-09-07. Last verified 2026-12-06.",
       "action": "Starting this game makes it 30. A different starting QB ends the run.",
       "href": "/nfl/QBs.html#starts",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "JAX",
@@ -6945,7 +4986,7 @@
           "coverage": "1950+",
           "partial": false,
           "length": 29,
-          "rank": 180,
+          "rank": 181,
           "tied": true,
           "record": 253,
           "recordHolders": [
@@ -6980,6 +5021,20 @@
                 "lastSeason": 2007,
                 "years": "2006–2007",
                 "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "TEN:2025_01_TEN_DEN:00-0040676",
+                "name": "Cam Ward",
+                "teams": [
+                  "TEN"
+                ],
+                "opponent": null,
+                "length": 30,
+                "firstSeason": 2025,
+                "lastSeason": 2026,
+                "years": "2025–2026",
+                "active": true,
                 "lowerBound": false
               },
               {
@@ -8186,6 +6241,631 @@
       }
     },
     {
+      "id": "matchup:BAL:TB:winless:2026_14_TB_BAL",
+      "category": "matchup",
+      "team": "TB",
+      "opponent": "BAL",
+      "href": "/nfl/what-to-watch.html#method",
+      "detail": "Last win against the Ravens: 2002-09-15.",
+      "sourceThrough": "2026-12-13",
+      "kind": "drought",
+      "value": 6,
+      "unit": "games",
+      "title": "Buccaneers: 6 games without a win against the Ravens",
+      "drought": {
+        "since": "2002-09-15",
+        "through": "2026-12-13",
+        "elapsed": "24 years, 2 months",
+        "days": 8855,
+        "count": 6,
+        "unit": "meetings",
+        "anchor": "since last win",
+        "lowerBound": false
+      },
+      "action": "The Buccaneers won, ending the run.",
+      "game": "2026_14_TB_BAL",
+      "date": "2026-12-13",
+      "season": 2026,
+      "week": 14,
+      "gameType": "REG",
+      "status": "ended",
+      "result": "Buccaneers 33, Ravens 32",
+      "leaderboard": {
+        "label": "Matchup droughts",
+        "franchise": {
+          "scope": "TB",
+          "coverage": "1999+ · today’s 32 franchises",
+          "partial": false,
+          "length": 6,
+          "rank": 3,
+          "tied": true,
+          "record": 7,
+          "recordHolders": [
+            {
+              "id": "matchup:NO:TB:winless:2011_09_TB_NO",
+              "name": "Buccaneers",
+              "teams": [
+                "TB"
+              ],
+              "opponent": "NO",
+              "length": 7,
+              "firstSeason": 2011,
+              "lastSeason": 2014,
+              "years": "2011–2014",
+              "active": false,
+              "lowerBound": false
+            },
+            {
+              "id": "matchup:NO:TB:winless:2018_14_NO_TB",
+              "name": "Buccaneers",
+              "teams": [
+                "TB"
+              ],
+              "opponent": "NO",
+              "length": 7,
+              "firstSeason": 2018,
+              "lastSeason": 2021,
+              "years": "2018–2021",
+              "active": false,
+              "lowerBound": false
+            }
+          ],
+          "nextHigher": {
+            "length": 7,
+            "rank": 1,
+            "holders": [
+              {
+                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2014,
+                "years": "2011–2014",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2018,
+                "lastSeason": 2021,
+                "years": "2018–2021",
+                "active": false,
+                "lowerBound": false
+              }
+            ]
+          },
+          "next": {
+            "rank": 1,
+            "tied": true
+          },
+          "lowerBound": false
+        },
+        "overall": {
+          "scope": "Current franchises",
+          "coverage": "1999+ · today’s 32 franchises",
+          "partial": false,
+          "length": 6,
+          "rank": 66,
+          "tied": true,
+          "record": 16,
+          "recordHolders": [
+            {
+              "id": "matchup:KC:DEN:winless:2015_10_KC_DEN",
+              "name": "Broncos",
+              "teams": [
+                "DEN"
+              ],
+              "opponent": "KC",
+              "length": 16,
+              "firstSeason": 2015,
+              "lastSeason": 2023,
+              "years": "2015–2023",
+              "active": false,
+              "lowerBound": false
+            }
+          ],
+          "nextHigher": {
+            "length": 7,
+            "rank": 32,
+            "holders": [
+              {
+                "id": "matchup:GB:SF:winless:1999_12_GB_SF",
+                "name": "49ers",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": "GB",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2010,
+                "years": "1999–2010",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:GB:CHI:winless:2000_14_GB_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "GB",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2003,
+                "years": "2000–2003",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:WAS:CHI:winless:2004_06_WAS_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "WAS",
+                "length": 7,
+                "firstSeason": 2004,
+                "lastSeason": 2016,
+                "years": "2004–2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:CHI:winless:2011_02_CHI_NO",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2023,
+                "years": "2011–2023",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NE:BUF:winless:2016_08_NE_BUF",
+                "name": "Bills",
+                "teams": [
+                  "BUF"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2016,
+                "lastSeason": 2019,
+                "years": "2016–2019",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:CLE:winless:2000_07_CLE_DEN",
+                "name": "Browns",
+                "teams": [
+                  "CLE"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2015,
+                "years": "2000–2015",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:CIN:CLE:winless:2014_15_CIN_CLE",
+                "name": "Browns",
+                "teams": [
+                  "CLE"
+                ],
+                "opponent": "CIN",
+                "length": 7,
+                "firstSeason": 2014,
+                "lastSeason": 2017,
+                "years": "2014–2017",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2014,
+                "years": "2011–2014",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2018,
+                "lastSeason": 2021,
+                "years": "2018–2021",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:CAR:ARI:winless:2003_15_CAR_ARI",
+                "name": "Cardinals",
+                "teams": [
+                  "ARI"
+                ],
+                "opponent": "CAR",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2010,
+                "years": "2003–2010",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DET:ARI:winless:2017_01_ARI_DET",
+                "name": "Cardinals",
+                "teams": [
+                  "ARI"
+                ],
+                "opponent": "DET",
+                "length": 7,
+                "firstSeason": 2017,
+                "lastSeason": 2026,
+                "years": "2017–2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:KC:LAC:winless:2021_15_KC_LAC",
+                "name": "Chargers",
+                "teams": [
+                  "LAC"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2021,
+                "lastSeason": 2024,
+                "years": "2021–2024",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:KC:winless:2012_12_DEN_KC",
+                "name": "Chiefs",
+                "teams": [
+                  "KC"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2012,
+                "lastSeason": 2015,
+                "years": "2012–2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DAL:WAS:winless:1999_01_DAL_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "DAL",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2002,
+                "years": "1999–2002",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:KC:WAS:winless:2001_03_KC_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:PHI:WAS:winless:2001_14_PHI_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "PHI",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2004,
+                "years": "2001–2004",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:DAL:winless:2001_11_DEN_DAL",
+                "name": "Cowboys",
+                "teams": [
+                  "DAL"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:HOU:MIA:winless:2003_01_HOU_MIA",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "HOU",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2012,
+                "years": "2003–2012",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:MIA:winless:2010_04_NE_MIA",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2010,
+                "lastSeason": 2013,
+                "years": "2010–2013",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:BUF:MIA:winless:2018_17_MIA_BUF",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "BUF",
+                "length": 7,
+                "firstSeason": 2018,
+                "lastSeason": 2021,
+                "years": "2018–2021",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:SEA:PHI:winless:2011_13_PHI_SEA",
+                "name": "Eagles",
+                "teams": [
+                  "PHI"
+                ],
+                "opponent": "SEA",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2023,
+                "years": "2011–2023",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:LA:ATL:winless:1999_03_ATL_STL",
+                "name": "Falcons",
+                "teams": [
+                  "ATL"
+                ],
+                "opponent": "LA",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2003,
+                "years": "1999–2003",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:ATL:winless:2001_08_NE_ATL",
+                "name": "Falcons",
+                "teams": [
+                  "ATL"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:DAL:NYG:winless:2017_01_NYG_DAL",
+                "name": "Giants",
+                "teams": [
+                  "NYG"
+                ],
+                "opponent": "DAL",
+                "length": 7,
+                "firstSeason": 2017,
+                "lastSeason": 2020,
+                "years": "2017–2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:KC:JAX:winless:2010_07_JAX_KC",
+                "name": "Jaguars",
+                "teams": [
+                  "JAX"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2010,
+                "lastSeason": 2023,
+                "years": "2010–2023",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:BAL:NYJ:winless:2000_17_NYJ_BAL",
+                "name": "Jets",
+                "teams": [
+                  "NYJ"
+                ],
+                "opponent": "BAL",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2013,
+                "years": "2000–2013",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:NYJ:winless:2003_03_NYJ_NE",
+                "name": "Jets",
+                "teams": [
+                  "NYJ"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2006,
+                "years": "2003–2006",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:PIT:DET:winless:2001_15_DET_PIT",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "PIT",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:SF:DET:winless:2001_08_DET_SF",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "SF",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2012,
+                "years": "2001–2012",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:ARI:DET:winless:2006_11_DET_ARI",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "ARI",
+                "length": 7,
+                "firstSeason": 2006,
+                "lastSeason": 2015,
+                "years": "2006–2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:PIT:CAR:winless:1999_16_CAR_PIT",
+                "name": "Panthers",
+                "teams": [
+                  "CAR"
+                ],
+                "opponent": "PIT",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2022,
+                "years": "1999–2022",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NYG:LA:winless:2002_02_NYG_STL",
+                "name": "Rams",
+                "teams": [
+                  "LA"
+                ],
+                "opponent": "NYG",
+                "length": 7,
+                "firstSeason": 2002,
+                "lastSeason": 2016,
+                "years": "2002–2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
+                "name": "Texans",
+                "teams": [
+                  "HOU"
+                ],
+                "opponent": "TEN",
+                "length": 7,
+                "firstSeason": 2005,
+                "lastSeason": 2008,
+                "years": "2005–2008",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:IND:TEN:winless:2003_02_TEN_IND",
+                "name": "Titans",
+                "teams": [
+                  "TEN"
+                ],
+                "opponent": "IND",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2006,
+                "years": "2003–2006",
+                "active": false,
+                "lowerBound": false
+              }
+            ]
+          },
+          "next": {
+            "rank": 32,
+            "tied": true
+          },
+          "lowerBound": false
+        },
+        "franchiseTeam": "TB"
+      }
+    },
+    {
       "id": "NO:2025_09_NO_LA:00-0040743:2026_13_GB_NO",
       "category": "qb",
       "kind": "streak",
@@ -8196,7 +6876,7 @@
       "detail": "Run began 2025-11-02. Last verified 2026-11-29.",
       "action": "Spencer Rattler started the next team game, ending Tyler Shough’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "NO",
@@ -8290,7 +6970,7 @@
           ],
           "nextHigher": {
             "length": 21,
-            "rank": 324,
+            "rank": 325,
             "holders": [
               {
                 "id": "MIA:1967-11-05_MIA_BUF:historical:bobgriese",
@@ -8318,20 +6998,6 @@
                 "lastSeason": 2023,
                 "years": "2022–2023",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "CAR:2025_09_CAR_GB:00-0039150",
-                "name": "Bryce Young",
-                "teams": [
-                  "CAR"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -8645,7 +7311,7 @@
             ]
           },
           "next": {
-            "rank": 324,
+            "rank": 325,
             "tied": true
           },
           "lowerBound": false
@@ -16291,7 +14957,7 @@
       "detail": "Run began 2024-10-13. Last verified 2026-11-15.",
       "action": "Tommy DeVito started the next team game, ending Drake Maye’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "NE",
@@ -16763,7 +15429,7 @@
       "detail": "Run began 2025-11-16. Last verified 2026-11-22.",
       "action": "Mac Jones started the next team game, ending Brock Purdy’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "SF",
@@ -16843,7 +15509,7 @@
           ],
           "nextHigher": {
             "length": 18,
-            "rank": 394,
+            "rank": 396,
             "holders": [
               {
                 "id": "PIT:2018_01_PIT_CLE:00-0022924",
@@ -16899,20 +15565,6 @@
                 "lastSeason": 1992,
                 "years": "1991–1992",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "HOU:2025_13_HOU_IND:00-0039163",
-                "name": "C.J. Stroud",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": null,
-                "length": 18,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -17039,20 +15691,6 @@
                 "lastSeason": 2020,
                 "years": "2019–2020",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "CIN:2025_13_CIN_BAL:00-0036442",
-                "name": "Joe Burrow",
-                "teams": [
-                  "CIN"
-                ],
-                "opponent": null,
-                "length": 18,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -17282,7 +15920,7 @@
             ]
           },
           "next": {
-            "rank": 394,
+            "rank": 396,
             "tied": true
           },
           "lowerBound": false
@@ -18295,7 +16933,7 @@
       "detail": "Run began 2025-11-30. Last verified 2026-11-22.",
       "action": "Mason Rudolph started the next team game, ending Aaron Rodgers’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "PIT",
@@ -25206,7 +23844,7 @@
           "coverage": "1920+ · today’s 32 franchises",
           "partial": false,
           "length": 7,
-          "rank": 203,
+          "rank": 204,
           "tied": true,
           "record": 29,
           "recordHolders": [
@@ -26126,6 +24764,20 @@
                 "lowerBound": false
               },
               {
+                "id": "overall:BAL:losses:2026_06_BAL_CLE",
+                "name": "Ravens",
+                "teams": [
+                  "BAL"
+                ],
+                "opponent": null,
+                "length": 8,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
                 "id": "overall:NO:losses:archive:1971-12-05:NO:LA",
                 "name": "Saints",
                 "teams": [
@@ -26593,7 +25245,7 @@
                 "firstSeason": 2006,
                 "lastSeason": 2024,
                 "years": "2006–2024",
-                "active": true,
+                "active": false,
                 "lowerBound": false
               },
               {
@@ -31039,7 +29691,7 @@
                 "firstSeason": 2006,
                 "lastSeason": 2024,
                 "years": "2006–2024",
-                "active": true,
+                "active": false,
                 "lowerBound": false
               },
               {
@@ -35453,7 +34105,7 @@
       "detail": "Run began 2025-10-12. Last verified 2026-11-01.",
       "action": "Gardner Minshew started the next team game, ending Jacoby Brissett’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "ARI",
@@ -35547,7 +34199,7 @@
           ],
           "nextHigher": {
             "length": 21,
-            "rank": 324,
+            "rank": 325,
             "holders": [
               {
                 "id": "MIA:1967-11-05_MIA_BUF:historical:bobgriese",
@@ -35575,20 +34227,6 @@
                 "lastSeason": 2023,
                 "years": "2022–2023",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "CAR:2025_09_CAR_GB:00-0039150",
-                "name": "Bryce Young",
-                "teams": [
-                  "CAR"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -35902,7 +34540,7 @@
             ]
           },
           "next": {
-            "rank": 324,
+            "rank": 325,
             "tied": true
           },
           "lowerBound": false
@@ -37803,7 +36441,7 @@
           ],
           "nextHigher": {
             "length": 7,
-            "rank": 203,
+            "rank": 204,
             "holders": [
               {
                 "id": "overall:SF:losses:archive:1962-12-09:GB:SF",
@@ -39108,20 +37746,6 @@
                 "lowerBound": false
               },
               {
-                "id": "overall:BAL:losses:2026_06_BAL_CLE",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
                 "id": "overall:NO:losses:archive:1967-09-17:LA:NO",
                 "name": "Saints",
                 "teams": [
@@ -39320,7 +37944,7 @@
             ]
           },
           "next": {
-            "rank": 203,
+            "rank": 204,
             "tied": true
           },
           "lowerBound": false
@@ -44495,7 +43119,7 @@
           "coverage": "1920+ · today’s 32 franchises",
           "partial": false,
           "length": 7,
-          "rank": 203,
+          "rank": 204,
           "tied": true,
           "record": 29,
           "recordHolders": [
@@ -45412,6 +44036,20 @@
                 "lastSeason": 2012,
                 "years": "2011–2012",
                 "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "overall:BAL:losses:2026_06_BAL_CLE",
+                "name": "Ravens",
+                "teams": [
+                  "BAL"
+                ],
+                "opponent": null,
+                "length": 8,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
                 "lowerBound": false
               },
               {
@@ -47524,7 +46162,7 @@
                 "firstSeason": 2006,
                 "lastSeason": 2024,
                 "years": "2006–2024",
-                "active": true,
+                "active": false,
                 "lowerBound": false
               },
               {
@@ -48958,7 +47596,7 @@
       "detail": "Run began 2023-09-10. Last verified 2026-09-27.",
       "action": "Jalon Daniels started the next team game, ending Baker Mayfield’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "TB",
@@ -49096,7 +47734,7 @@
       "detail": "Run began 2024-09-08. Last verified 2026-09-20.",
       "action": "Case Keenum started the next team game, ending Caleb Williams’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "CHI",
@@ -51777,7 +50415,7 @@
                 "firstSeason": 2006,
                 "lastSeason": 2024,
                 "years": "2006–2024",
-                "active": true,
+                "active": false,
                 "lowerBound": false
               },
               {
@@ -52808,7 +51446,7 @@
                 "firstSeason": 2006,
                 "lastSeason": 2024,
                 "years": "2006–2024",
-                "active": true,
+                "active": false,
                 "lowerBound": false
               },
               {
@@ -53898,7 +52536,7 @@
       "detail": "Run began 2025-09-07. Last verified 2026-09-09.",
       "action": "Drew Lock started the next team game, ending Sam Darnold’s starting streak.",
       "href": "/nfl/QBs.html#all-time",
-      "sourceThrough": "2026-12-10",
+      "sourceThrough": "2026-12-13",
       "leaderboard": {
         "label": "Consecutive QB starts",
         "franchiseTeam": "SEA",
@@ -53971,7 +52609,7 @@
           "coverage": "1950+",
           "partial": false,
           "length": 18,
-          "rank": 394,
+          "rank": 396,
           "tied": true,
           "record": 253,
           "recordHolders": [
@@ -54034,6 +52672,20 @@
                 "lastSeason": 1997,
                 "years": "1996–1997",
                 "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "HOU:2025_13_HOU_IND:00-0039163",
+                "name": "C.J. Stroud",
+                "teams": [
+                  "HOU"
+                ],
+                "opponent": null,
+                "length": 19,
+                "firstSeason": 2025,
+                "lastSeason": 2026,
+                "years": "2025–2026",
+                "active": true,
                 "lowerBound": false
               },
               {
@@ -54146,6 +52798,20 @@
                 "lastSeason": 2025,
                 "years": "2024–2025",
                 "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "CIN:2025_13_CIN_BAL:00-0036442",
+                "name": "Joe Burrow",
+                "teams": [
+                  "CIN"
+                ],
+                "opponent": null,
+                "length": 19,
+                "firstSeason": 2025,
+                "lastSeason": 2026,
+                "years": "2025–2026",
+                "active": true,
                 "lowerBound": false
               },
               {
@@ -57911,7 +56577,7 @@
           ],
           "nextHigher": {
             "length": 7,
-            "rank": 203,
+            "rank": 204,
             "holders": [
               {
                 "id": "overall:SF:losses:archive:1962-12-09:GB:SF",
@@ -59216,20 +57882,6 @@
                 "lowerBound": false
               },
               {
-                "id": "overall:BAL:losses:2026_06_BAL_CLE",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
                 "id": "overall:NO:losses:archive:1967-09-17:LA:NO",
                 "name": "Saints",
                 "teams": [
@@ -59428,7 +58080,7 @@
             ]
           },
           "next": {
-            "rank": 203,
+            "rank": 204,
             "tied": true
           },
           "lowerBound": false
@@ -69125,9 +67777,9 @@
       "date": "2026-12-13",
       "away": "TB",
       "home": "BAL",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false,
+      "awayScore": 33,
+      "homeScore": 32,
+      "completed": true,
       "location": "Home",
       "kickoff": "13:00"
     },
@@ -69209,9 +67861,9 @@
       "date": "2026-12-13",
       "away": "DEN",
       "home": "NYJ",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false,
+      "awayScore": 24,
+      "homeScore": 22,
+      "completed": true,
       "location": "Home",
       "kickoff": "13:00"
     },
@@ -69315,7 +67967,7 @@
     }
   ],
   "coverage": {
-    "qbs": "2026-12-10",
+    "qbs": "2026-12-13",
     "receiving": "2026-12-10",
     "kicking": "2026-12-10"
   },
@@ -69469,7 +68121,7 @@
           "value": 30,
           "action": "Drake Maye started for the Patriots, extending the run from 29 to 30 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:SEA:wins:2026_01_NE_SEA",
@@ -69514,7 +68166,7 @@
           "value": 18,
           "action": "Sam Darnold started for the Seahawks, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031381:2015_08_GB_DEN:2026_01_SF_LA",
@@ -69580,7 +68232,7 @@
           "value": 18,
           "action": "Matthew Stafford started for the Rams, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037744:2022_10_ARI_LA:2026_01_ARI_LAC",
@@ -69911,7 +68563,7 @@
           "value": 123,
           "action": "Josh Allen started for the Bills, extending the run from 122 to 123 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:HOU:wins:2026_01_BUF_HOU",
@@ -70012,7 +68664,7 @@
           "value": 35,
           "action": "Caleb Williams started for the Bears, extending the run from 34 to 35 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:CHI:CAR:winless:2026_01_CHI_CAR",
@@ -70146,7 +68798,7 @@
           "value": 18,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:JAX:wins:2026_01_CLE_JAX",
@@ -70191,7 +68843,7 @@
           "value": 18,
           "action": "Dak Prescott started for the Cowboys, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0035229:2021_11_DET_CLE:2026_01_GB_MIN",
@@ -70369,7 +69021,7 @@
           "value": 70,
           "action": "Jared Goff started for the Lions, extending the run from 69 to 70 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "away:NYJ:losses:2026_01_NYJ_TEN",
@@ -70479,7 +69131,7 @@
           "value": 18,
           "action": "Cam Ward started for the Titans, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0036900:2021_01_MIN_CIN:2026_01_TB_CIN",
@@ -70546,7 +69198,7 @@
           "value": 52,
           "action": "Baker Mayfield started for the Buccaneers, extending the run from 51 to 52 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_01_WAS_PHI",
@@ -70657,7 +69309,7 @@
           "value": 35,
           "action": "Bo Nix started for the Broncos, extending the run from 34 to 35 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:KC:losses:2026_01_DEN_KC",
@@ -70735,7 +69387,7 @@
           "value": 124,
           "action": "Josh Allen started for the Bills, extending the run from 123 to 124 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DET:2021_18_GB_DET:00-0033106:2026_02_DET_BUF",
@@ -70757,7 +69409,7 @@
           "value": 71,
           "action": "Jared Goff started for the Lions, extending the run from 70 to 71 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:BUF:DET:winless:2026_02_DET_BUF",
@@ -70856,7 +69508,7 @@
           "value": 53,
           "action": "Baker Mayfield started for the Buccaneers, extending the run from 52 to 53 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:GB:losses:2026_02_GB_NYJ",
@@ -71065,7 +69717,7 @@
           "value": 36,
           "action": "Bo Nix started for the Broncos, extending the run from 35 to 36 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0039409:2025_09_JAX_LV:2100:2026_02_JAX_DEN",
@@ -71109,7 +69761,7 @@
           "value": 19,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:JAX:wins:2026_02_JAX_DEN",
@@ -71308,7 +69960,7 @@
           "value": 36,
           "action": "Caleb Williams started for the Bears, extending the run from 35 to 36 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0039404:2025_09_MIN_DET:1528:2026_02_MIN_CHI",
@@ -71474,7 +70126,7 @@
           "value": 19,
           "action": "Cam Ward started for the Titans, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0035640:2019_17_SF_SEA:2026_02_PIT_NE",
@@ -71518,7 +70170,7 @@
           "value": 31,
           "action": "Drake Maye started for the Patriots, extending the run from 30 to 31 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037744:2022_10_ARI_LA:2026_02_SEA_ARI",
@@ -71729,7 +70381,7 @@
           "value": 18,
           "action": "Drew Lock started the next team game, ending Sam Darnold’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_02_WAS_DAL",
@@ -71773,7 +70425,7 @@
           "value": 19,
           "action": "Dak Prescott started for the Cowboys, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031381:2015_08_GB_DEN:2026_02_NYG_LA",
@@ -71840,7 +70492,7 @@
           "value": 19,
           "action": "Matthew Stafford started for the Rams, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:LA:NYG:winless:2026_02_NYG_LA",
@@ -71974,7 +70626,7 @@
           "value": 20,
           "action": "Dak Prescott started for the Cowboys, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0038428:2025_10_CLE_NYJ:2309:2026_03_CAR_CLE",
@@ -72338,7 +70990,7 @@
           "value": 37,
           "action": "Bo Nix started for the Broncos, extending the run from 36 to 37 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "LA:2025_01_HOU_LA:00-0026498:2026_03_LA_DEN",
@@ -72360,7 +71012,7 @@
           "value": 20,
           "action": "Matthew Stafford started for the Rams, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:LA:DEN:winless:2026_03_LA_DEN",
@@ -72415,7 +71067,7 @@
           "value": 125,
           "action": "Josh Allen started for the Bills, extending the run from 124 to 125 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:LAC:losses:2026_03_LAC_BUF",
@@ -72615,7 +71267,7 @@
           "value": 54,
           "action": "Baker Mayfield started for the Buccaneers, extending the run from 53 to 54 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034960:2021_15_NE_IND:2026_03_NE_JAX",
@@ -72682,7 +71334,7 @@
           "value": 20,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NE:2024_06_HOU_NE:00-0039851:2026_03_NE_JAX",
@@ -72704,7 +71356,7 @@
           "value": 32,
           "action": "Drake Maye started for the Patriots, extending the run from 31 to 32 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DET:2021_18_GB_DET:00-0033106:2026_03_NYJ_DET",
@@ -72726,7 +71378,7 @@
           "value": 72,
           "action": "Jared Goff started for the Lions, extending the run from 71 to 72 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_03_SEA_WAS",
@@ -72894,7 +71546,7 @@
           "value": 20,
           "action": "Cam Ward started for the Titans, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0036912:2022_02_MIN_PHI:2026_03_PHI_CHI",
@@ -72938,7 +71590,7 @@
           "value": 36,
           "action": "Case Keenum started the next team game, ending Caleb Williams’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         }
       ],
       "counts": {
@@ -73116,7 +71768,7 @@
           "value": 16,
           "action": "Jacoby Brissett started for the Cardinals, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034383:2022_07_DET_DAL:2026_04_DAL_HOU",
@@ -73182,7 +71834,7 @@
           "value": 21,
           "action": "Dak Prescott started for the Cowboys, extending the run from 20 to 21 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033280:2022_01_CLE_CAR:2026_04_DEN_SF",
@@ -73226,7 +71878,7 @@
           "value": 38,
           "action": "Bo Nix started for the Broncos, extending the run from 37 to 38 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DET:2021_18_GB_DET:00-0033106:2026_04_DET_CAR",
@@ -73248,7 +71900,7 @@
           "value": 73,
           "action": "Jared Goff started for the Lions, extending the run from 72 to 73 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-away:CAR:DET:winless:2026_04_DET_CAR",
@@ -73303,7 +71955,7 @@
           "value": 54,
           "action": "Jalon Daniels started the next team game, ending Baker Mayfield’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_04_IND_WAS",
@@ -73457,7 +72109,7 @@
           "value": 21,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 20 to 21 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030506:2014_01_TEN_KC:2026_04_KC_LV",
@@ -73556,7 +72208,7 @@
           "value": 21,
           "action": "Matthew Stafford started for the Rams, extending the run from 20 to 21 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0038543:2023_01_LA_SEA:2026_04_LAC_SEA",
@@ -73814,7 +72466,7 @@
           "value": 126,
           "action": "Josh Allen started for the Bills, extending the run from 125 to 126 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NE:2024_06_HOU_NE:00-0039851:2026_04_NE_BUF",
@@ -73836,7 +72488,7 @@
           "value": 33,
           "action": "Drake Maye started for the Patriots, extending the run from 32 to 33 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0039064:2023_01_HOU_BAL:2026_04_TEN_BAL",
@@ -73913,7 +72565,7 @@
           "value": 21,
           "action": "Cam Ward started for the Titans, extending the run from 20 to 21 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033906:2021_05_NO_WAS:2026_04_ATL_NO",
@@ -74035,7 +72687,7 @@
           "value": 22,
           "action": "Dak Prescott started for the Cowboys, extending the run from 21 to 22 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0039064:2023_01_HOU_BAL:2026_05_BAL_ATL",
@@ -74200,7 +72852,7 @@
           "value": 39,
           "action": "Bo Nix started for the Broncos, extending the run from 38 to 39 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:LAC:losses:2026_05_DEN_LAC",
@@ -74277,7 +72929,7 @@
           "value": 17,
           "action": "Jacoby Brissett started for the Cardinals, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DET:2021_18_GB_DET:00-0033106:2026_05_DET_ARI",
@@ -74299,7 +72951,7 @@
           "value": 74,
           "action": "Jared Goff started for the Lions, extending the run from 73 to 74 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:ARI:losses:2026_05_DET_ARI",
@@ -74520,7 +73172,7 @@
           "value": 22,
           "action": "Cam Ward started for the Titans, extending the run from 21 to 22 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030279:2018_16_BAL_LAC:2026_05_IND_PIT",
@@ -74697,7 +73349,7 @@
           "value": 34,
           "action": "Drake Maye started for the Patriots, extending the run from 33 to 34 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033906:2021_05_NO_WAS:2026_05_MIN_NO",
@@ -74964,7 +73616,7 @@
           "value": 22,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 21 to 22 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:PHI:JAX:winless:2026_05_PHI_JAX",
@@ -75200,7 +73852,7 @@
           "value": 127,
           "action": "Josh Allen started for the Bills, extending the run from 126 to 127 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:LA:wins:2026_05_BUF_LA",
@@ -75245,7 +73897,7 @@
           "value": 22,
           "action": "Matthew Stafford started for the Rams, extending the run from 21 to 22 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         }
       ],
       "counts": {
@@ -75312,7 +73964,7 @@
           "value": 40,
           "action": "Bo Nix started for the Broncos, extending the run from 39 to 40 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031381:2015_08_GB_DEN:2026_06_ARI_LA",
@@ -75378,7 +74030,7 @@
           "value": 18,
           "action": "Jacoby Brissett started for the Cardinals, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "LA:2025_01_HOU_LA:00-0026498:2026_06_ARI_LA",
@@ -75400,7 +74052,7 @@
           "value": 23,
           "action": "Matthew Stafford started for the Rams, extending the run from 22 to 23 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0039064:2023_01_HOU_BAL:2026_06_BAL_CLE",
@@ -75489,7 +74141,7 @@
           "value": 128,
           "action": "Josh Allen started for the Bills, extending the run from 127 to 128 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0036912:2022_02_MIN_PHI:2026_06_CAR_PHI",
@@ -75555,7 +74207,7 @@
           "value": 23,
           "action": "Dak Prescott started for the Cowboys, extending the run from 22 to 23 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:GB:DAL:winless:2026_06_DAL_GB",
@@ -75666,7 +74318,7 @@
           "value": 23,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 22 to 23 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030506:2014_01_TEN_KC:2026_06_LAC_KC",
@@ -75832,7 +74484,7 @@
           "value": 35,
           "action": "Drake Maye started for the Patriots, extending the run from 34 to 35 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0035640:2019_17_SF_SEA:2026_06_PIT_TB",
@@ -76031,7 +74683,7 @@
           "value": 23,
           "action": "Cam Ward started for the Titans, extending the run from 22 to 23 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_06_WAS_SF",
@@ -76187,7 +74839,7 @@
           "value": 36,
           "action": "Drake Maye started for the Patriots, extending the run from 35 to 36 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0036900:2021_01_MIN_CIN:2026_07_CIN_BAL",
@@ -76276,7 +74928,7 @@
           "value": 24,
           "action": "Cam Ward started for the Titans, extending the run from 23 to 24 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037744:2022_10_ARI_LA:2026_07_DEN_ARI",
@@ -76320,7 +74972,7 @@
           "value": 19,
           "action": "Jacoby Brissett started for the Cardinals, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DEN:2024_01_DEN_SEA:00-0039732:2026_07_DEN_ARI",
@@ -76342,7 +74994,7 @@
           "value": 41,
           "action": "Bo Nix started for the Broncos, extending the run from 40 to 41 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:ARI:losses:2026_07_DEN_ARI",
@@ -76397,7 +75049,7 @@
           "value": 75,
           "action": "Jared Goff started for the Lions, extending the run from 74 to 75 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030279:2018_16_BAL_LAC:2026_07_IND_MIN",
@@ -76719,7 +75371,7 @@
           "value": 24,
           "action": "Matthew Stafford started for the Rams, extending the run from 23 to 24 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:LA:LV:winless:2026_07_LA_LV",
@@ -76973,7 +75625,7 @@
           "value": 16,
           "action": "Tyler Shough started for the Saints, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033280:2022_01_CLE_CAR:2026_07_SF_ATL",
@@ -77130,7 +75782,7 @@
           "value": 24,
           "action": "Dak Prescott started for the Cowboys, extending the run from 23 to 24 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:PHI:losses:2026_07_DAL_PHI",
@@ -77198,7 +75850,7 @@
           "value": 16,
           "action": "Bryce Young started for the Panthers, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037744:2022_10_ARI_LA:2026_08_ARI_DAL",
@@ -77242,7 +75894,7 @@
           "value": 20,
           "action": "Jacoby Brissett started for the Cardinals, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DAL:2025_01_DAL_PHI:00-0033077:2026_08_ARI_DAL",
@@ -77264,7 +75916,7 @@
           "value": 25,
           "action": "Dak Prescott started for the Cowboys, extending the run from 24 to 25 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-home:ARI:DAL:winless:2026_08_ARI_DAL",
@@ -77398,7 +76050,7 @@
           "value": 129,
           "action": "Josh Allen started for the Bills, extending the run from 128 to 129 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0036162:2024_15_BUF_DET:3452:2026_08_BAL_BUF",
@@ -77642,7 +76294,7 @@
           "value": 24,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 23 to 24 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-away:JAX:IND:winless:2026_08_IND_JAX",
@@ -77719,7 +76371,7 @@
           "value": 42,
           "action": "Bo Nix started for the Broncos, extending the run from 41 to 42 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:DEN:wins:2026_08_KC_DEN",
@@ -77809,7 +76461,7 @@
           "value": 25,
           "action": "Matthew Stafford started for the Rams, extending the run from 24 to 25 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-away:LA:LAC:winless:2026_08_LAC_LA",
@@ -77954,7 +76606,7 @@
           "value": 76,
           "action": "Jared Goff started for the Lions, extending the run from 75 to 76 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:MIN:wins:2026_08_MIN_DET",
@@ -77999,7 +76651,7 @@
           "value": 37,
           "action": "Drake Maye started for the Patriots, extending the run from 36 to 37 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_08_PHI_WAS",
@@ -78142,7 +76794,7 @@
           "value": 25,
           "action": "Cam Ward started for the Titans, extending the run from 24 to 25 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0038543:2023_01_LA_SEA:2026_08_CHI_SEA",
@@ -78231,7 +76883,7 @@
           "value": 25,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 24 to 25 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037744:2022_10_ARI_LA:2026_09_ARI_SEA",
@@ -78297,7 +76949,7 @@
           "value": 20,
           "action": "Gardner Minshew started the next team game, ending Jacoby Brissett’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-away:SEA:ARI:winless:2026_09_ARI_SEA",
@@ -78507,7 +77159,7 @@
           "value": 17,
           "action": "Tyler Shough started for the Saints, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030279:2018_16_BAL_LAC:2026_09_DAL_IND",
@@ -78573,7 +77225,7 @@
           "value": 26,
           "action": "Dak Prescott started for the Cowboys, extending the run from 25 to 26 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:IND:losses:2026_09_DAL_IND",
@@ -78618,7 +77270,7 @@
           "value": 17,
           "action": "Bryce Young started for the Panthers, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DEN:2024_01_DEN_SEA:00-0039732:2026_09_DEN_CAR",
@@ -78640,7 +77292,7 @@
           "value": 43,
           "action": "Bo Nix started for the Broncos, extending the run from 42 to 43 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:DEN:wins:2026_09_DEN_CAR",
@@ -78707,7 +77359,7 @@
           "value": 77,
           "action": "Jared Goff started for the Lions, extending the run from 76 to 77 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NE:2024_06_HOU_NE:00-0039851:2026_09_GB_NE",
@@ -78729,7 +77381,7 @@
           "value": 38,
           "action": "Drake Maye started for the Patriots, extending the run from 37 to 38 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034383:2022_07_DET_DAL:2026_09_HOU_LAC",
@@ -78917,7 +77569,7 @@
           "value": 26,
           "action": "Matthew Stafford started for the Rams, extending the run from 25 to 26 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033280:2022_01_CLE_CAR:2026_09_LV_SF",
@@ -79206,7 +77858,7 @@
           "value": 130,
           "action": "Josh Allen started for the Bills, extending the run from 129 to 130 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0036162:2024_15_BUF_DET:3452:2026_09_BUF_MIN",
@@ -79374,7 +78026,7 @@
           "value": 131,
           "action": "Josh Allen started for the Bills, extending the run from 130 to 131 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0036162:2024_15_BUF_DET:3452:2026_10_BUF_NYJ",
@@ -79541,7 +78193,7 @@
           "value": 18,
           "action": "Bryce Young started for the Panthers, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NO:2025_09_NO_LA:00-0040743:2026_10_CAR_NO",
@@ -79563,7 +78215,7 @@
           "value": 18,
           "action": "Tyler Shough started for the Saints, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034383:2022_07_DET_DAL:2026_10_HOU_CLE",
@@ -79752,7 +78404,7 @@
           "value": 26,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 25 to 26 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:JAX:TEN:winless:2026_10_JAX_TEN",
@@ -79797,7 +78449,7 @@
           "value": 26,
           "action": "Cam Ward started for the Titans, extending the run from 25 to 26 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030506:2014_01_TEN_KC:2026_10_KC_ATL",
@@ -79962,7 +78614,7 @@
           "value": 27,
           "action": "Matthew Stafford started for the Rams, extending the run from 26 to 27 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:IND:losses:2026_10_MIA_IND",
@@ -80083,7 +78735,7 @@
           "value": 78,
           "action": "Jared Goff started for the Lions, extending the run from 77 to 78 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NE:2024_06_HOU_NE:00-0039851:2026_10_NE_DET",
@@ -80105,7 +78757,7 @@
           "value": 39,
           "action": "Drake Maye started for the Patriots, extending the run from 38 to 39 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:DET:wins:2026_10_NE_DET",
@@ -80360,7 +79012,7 @@
           "value": 27,
           "action": "Dak Prescott started for the Cowboys, extending the run from 26 to 27 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "SF:2025_11_SF_ARI:00-0037834:2026_10_SF_DAL",
@@ -80382,7 +79034,7 @@
           "value": 16,
           "action": "Brock Purdy started for the 49ers, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "away:LAC:losses:2026_10_LAC_BAL",
@@ -80648,7 +79300,7 @@
           "value": 16,
           "action": "C.J. Stroud started for the Texans, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030506:2014_01_TEN_KC:2026_11_ARI_KC",
@@ -80759,7 +79411,7 @@
           "value": 19,
           "action": "Bryce Young started for the Panthers, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:BAL:losses:2026_11_BAL_CAR",
@@ -80836,7 +79488,7 @@
           "value": 27,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 26 to 27 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "DEN:2024_01_DEN_SEA:00-0039732:2026_11_LV_DEN",
@@ -80858,7 +79510,7 @@
           "value": 44,
           "action": "Bo Nix started for the Broncos, extending the run from 43 to 44 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:DEN:wins:2026_11_LV_DEN",
@@ -80949,7 +79601,7 @@
           "value": 132,
           "action": "Josh Allen started for the Bills, extending the run from 131 to 132 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0036162:2024_15_BUF_DET:3452:2026_11_MIA_BUF",
@@ -81137,7 +79789,7 @@
           "value": 17,
           "action": "Brock Purdy started for the 49ers, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033906:2021_05_NO_WAS:2026_11_NO_CHI",
@@ -81226,7 +79878,7 @@
           "value": 19,
           "action": "Tyler Shough started for the Saints, extending the run from 18 to 19 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:CHI:wins:2026_11_NO_CHI",
@@ -81470,7 +80122,7 @@
           "value": 16,
           "action": "Aaron Rodgers started for the Steelers, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0039065:2023_01_DET_KC:2026_11_TB_DET",
@@ -81536,7 +80188,7 @@
           "value": 79,
           "action": "Jared Goff started for the Lions, extending the run from 78 to 79 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:DET:wins:2026_11_TB_DET",
@@ -81604,7 +80256,7 @@
           "value": 28,
           "action": "Dak Prescott started for the Cowboys, extending the run from 27 to 28 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "TEN:2025_01_TEN_DEN:00-0040676:2026_11_TEN_DAL",
@@ -81626,7 +80278,7 @@
           "value": 27,
           "action": "Cam Ward started for the Titans, extending the run from 26 to 27 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_11_CIN_WAS",
@@ -81692,7 +80344,7 @@
           "value": 16,
           "action": "Joe Burrow started for the Bengals, extending the run from 15 to 16 starts.",
           "newlyNoteworthy": true,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:CIN:wins:2026_11_CIN_WAS",
@@ -81804,7 +80456,7 @@
           "value": 28,
           "action": "Matthew Stafford started for the Rams, extending the run from 27 to 28 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:LA:wins:2026_12_GB_LA",
@@ -81871,7 +80523,7 @@
           "value": 80,
           "action": "Jared Goff started for the Lions, extending the run from 79 to 80 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:DET:wins:2026_12_CHI_DET",
@@ -82006,7 +80658,7 @@
           "value": 133,
           "action": "Josh Allen started for the Bills, extending the run from 132 to 133 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup:BUF:KC:winless:2026_12_KC_BUF",
@@ -82106,7 +80758,7 @@
           "value": 29,
           "action": "Dak Prescott started for the Cowboys, extending the run from 28 to 29 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0035640:2019_17_SF_SEA:2026_12_DEN_PIT",
@@ -82172,7 +80824,7 @@
           "value": 45,
           "action": "Bo Nix started for the Broncos, extending the run from 44 to 45 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:PIT:wins:2026_12_DEN_PIT",
@@ -82240,7 +80892,7 @@
           "value": 16,
           "action": "Mason Rudolph started the next team game, ending Aaron Rodgers’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0035229:2021_11_DET_CLE:2026_12_ATL_MIN",
@@ -82416,7 +81068,7 @@
           "value": 17,
           "action": "C.J. Stroud started for the Texans, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:BAL:losses:2026_12_BAL_HOU",
@@ -82550,7 +81202,7 @@
           "value": 39,
           "action": "Tommy DeVito started the next team game, ending Drake Maye’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0033906:2021_05_NO_WAS:2026_12_NO_CIN",
@@ -82638,7 +81290,7 @@
           "value": 17,
           "action": "Joe Burrow started for the Bengals, extending the run from 16 to 17 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "NO:2025_09_NO_LA:00-0040743:2026_12_NO_CIN",
@@ -82660,7 +81312,7 @@
           "value": 20,
           "action": "Tyler Shough started for the Saints, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:MIA:losses:2026_12_NYJ_MIA",
@@ -82850,7 +81502,7 @@
           "value": 17,
           "action": "Mac Jones started the next team game, ending Brock Purdy’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034960:2021_15_NE_IND:2026_12_TEN_JAX",
@@ -82939,7 +81591,7 @@
           "value": 28,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 27 to 28 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "matchup-away:JAX:TEN:winless:2026_12_TEN_JAX",
@@ -83040,7 +81692,7 @@
           "value": 28,
           "action": "Cam Ward started for the Titans, extending the run from 27 to 28 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0031588:2015_04_MIN_DEN:2026_12_WAS_ARI",
@@ -83161,7 +81813,7 @@
           "value": 20,
           "action": "Bryce Young started for the Panthers, extending the run from 19 to 20 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0035358:2026_01_TB_CIN:340:2026_12_CAR_TB",
@@ -83349,7 +82001,7 @@
           "value": 29,
           "action": "Matthew Stafford started for the Rams, extending the run from 28 to 29 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:LA:wins:2026_13_KC_LA",
@@ -83417,7 +82069,7 @@
           "value": 134,
           "action": "Josh Allen started for the Bills, extending the run from 133 to 134 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:BUF:wins:2026_13_BUF_NE",
@@ -83506,7 +82158,7 @@
           "value": 21,
           "action": "Bryce Young started for the Panthers, extending the run from 20 to 21 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0036900:2021_01_MIN_CIN:2026_13_CIN_CLE",
@@ -83550,7 +82202,7 @@
           "value": 18,
           "action": "Joe Burrow started for the Bengals, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0037238:2023_02_GB_ATL:2026_13_DET_ATL",
@@ -83616,7 +82268,7 @@
           "value": 81,
           "action": "Jared Goff started for the Lions, extending the run from 80 to 81 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:ATL:losses:2026_13_DET_ATL",
@@ -83705,7 +82357,7 @@
           "value": 20,
           "action": "Spencer Rattler started the next team game, ending Tyler Shough’s starting streak.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034383:2022_07_DET_DAL:2026_13_HOU_PIT",
@@ -83838,7 +82490,7 @@
           "value": 18,
           "action": "C.J. Stroud started for the Texans, extending the run from 17 to 18 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034960:2021_15_NE_IND:2026_13_JAX_CHI",
@@ -83927,7 +82579,7 @@
           "value": 29,
           "action": "Trevor Lawrence started for the Jaguars, extending the run from 28 to 29 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:CHI:wins:2026_13_JAX_CHI",
@@ -84017,7 +82669,7 @@
           "value": 46,
           "action": "Bo Nix started for the Broncos, extending the run from 45 to 46 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:DEN:wins:2026_13_MIA_DEN",
@@ -84327,7 +82979,7 @@
           "value": 29,
           "action": "Cam Ward started for the Titans, extending the run from 28 to 29 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0038543:2023_01_LA_SEA:2026_13_DAL_SEA",
@@ -84371,7 +83023,7 @@
           "value": 30,
           "action": "Dak Prescott started for the Cowboys, extending the run from 29 to 30 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         }
       ],
       "counts": {
@@ -84388,42 +83040,36 @@
       "start": "2026-12-10",
       "end": "2026-12-14",
       "totalGames": 15,
-      "completedGames": 8,
+      "completedGames": 10,
       "pendingGames": [
         "2026_14_BUF_GB",
-        "2026_14_DEN_NYJ",
         "2026_14_LA_SF",
         "2026_14_LAC_LV",
         "2026_14_NYG_SEA",
-        "2026_14_TB_BAL",
         "2026_14_PIT_JAX"
       ],
       "awaitingFeeds": {
-        "qbs": [
-          "2026_14_ATL_CLE",
-          "2026_14_CHI_MIA",
-          "2026_14_HOU_WAS",
-          "2026_14_IND_PHI",
-          "2026_14_KC_CIN",
-          "2026_14_NO_CAR",
-          "2026_14_TEN_DET"
-        ],
+        "qbs": [],
         "receiving": [
           "2026_14_ATL_CLE",
           "2026_14_CHI_MIA",
+          "2026_14_DEN_NYJ",
           "2026_14_HOU_WAS",
           "2026_14_IND_PHI",
           "2026_14_KC_CIN",
           "2026_14_NO_CAR",
+          "2026_14_TB_BAL",
           "2026_14_TEN_DET"
         ],
         "kicking": [
           "2026_14_ATL_CLE",
           "2026_14_CHI_MIA",
+          "2026_14_DEN_NYJ",
           "2026_14_HOU_WAS",
           "2026_14_IND_PHI",
           "2026_14_KC_CIN",
           "2026_14_NO_CAR",
+          "2026_14_TB_BAL",
           "2026_14_TEN_DET"
         ]
       },
@@ -84525,7 +83171,7 @@
           "value": 134,
           "action": "Starting this game makes it 135. A different starting QB ends the run.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "home:MIA:losses:2026_14_CHI_MIA",
@@ -84617,26 +83263,48 @@
           "sourceThrough": "2026-12-13"
         },
         {
-          "id": "00-0039732:2026_14_DEN_NYJ",
+          "id": "DEN:2024_01_DEN_SEA:00-0039732:2026_14_DEN_NYJ",
           "category": "qb",
           "kind": "streak",
           "team": "DEN",
-          "title": "Bo Nix: 46 consecutive starts for his team",
-          "detail": "Run began 2024-09-08. Last verified 2026-12-06.",
+          "title": "Bo Nix: 47 consecutive starts for his team",
+          "detail": "Run began 2024-09-08.",
           "unit": "starts",
-          "href": "/nfl/QBs.html#starts",
+          "href": "/nfl/QBs.html#all-time",
           "game": "2026_14_DEN_NYJ",
           "date": "2026-12-13",
           "season": 2026,
           "week": 14,
           "gameType": "REG",
-          "status": "pending",
+          "status": "continued",
           "before": 46,
-          "after": null,
-          "value": 46,
-          "action": "Starting this game makes it 47. A different starting QB ends the run.",
+          "after": 47,
+          "value": 47,
+          "action": "Bo Nix started for the Broncos, extending the run from 46 to 47 starts.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
+        },
+        {
+          "id": "HOU:2025_13_HOU_IND:00-0039163:2026_14_HOU_WAS",
+          "category": "qb",
+          "kind": "streak",
+          "team": "HOU",
+          "title": "C.J. Stroud: 19 consecutive starts for his team",
+          "detail": "Run began 2025-11-30.",
+          "unit": "starts",
+          "href": "/nfl/QBs.html#all-time",
+          "game": "2026_14_HOU_WAS",
+          "date": "2026-12-13",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "status": "continued",
+          "before": 18,
+          "after": 19,
+          "value": 19,
+          "action": "C.J. Stroud started for the Texans, extending the run from 18 to 19 starts.",
+          "newlyNoteworthy": false,
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "away:IND:losses:2026_14_IND_PHI",
@@ -84669,6 +83337,28 @@
             "anchor": "since last win",
             "lowerBound": false
           },
+          "sourceThrough": "2026-12-13"
+        },
+        {
+          "id": "CIN:2025_13_CIN_BAL:00-0036442:2026_14_KC_CIN",
+          "category": "qb",
+          "kind": "streak",
+          "team": "CIN",
+          "title": "Joe Burrow: 19 consecutive starts for his team",
+          "detail": "Run began 2025-11-27.",
+          "unit": "starts",
+          "href": "/nfl/QBs.html#all-time",
+          "game": "2026_14_KC_CIN",
+          "date": "2026-12-13",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "status": "continued",
+          "before": 18,
+          "after": 19,
+          "value": 19,
+          "action": "Joe Burrow started for the Bengals, extending the run from 18 to 19 starts.",
+          "newlyNoteworthy": false,
           "sourceThrough": "2026-12-13"
         },
         {
@@ -84724,7 +83414,7 @@
           "value": 29,
           "action": "Starting this game makes it 30. A different starting QB ends the run.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0030279:2018_16_BAL_LAC:2026_14_LA_SF",
@@ -84881,6 +83571,28 @@
           "sourceThrough": "2026-12-10"
         },
         {
+          "id": "CAR:2025_09_CAR_GB:00-0039150:2026_14_NO_CAR",
+          "category": "qb",
+          "kind": "streak",
+          "team": "CAR",
+          "title": "Bryce Young: 22 consecutive starts for his team",
+          "detail": "Run began 2025-11-02.",
+          "unit": "starts",
+          "href": "/nfl/QBs.html#all-time",
+          "game": "2026_14_NO_CAR",
+          "date": "2026-12-13",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "status": "continued",
+          "before": 21,
+          "after": 22,
+          "value": 22,
+          "action": "Bryce Young started for the Panthers, extending the run from 21 to 22 starts.",
+          "newlyNoteworthy": false,
+          "sourceThrough": "2026-12-13"
+        },
+        {
           "id": "overall:NO:losses:2026_14_NO_CAR",
           "category": "team",
           "kind": "drought",
@@ -84940,11 +83652,11 @@
           "season": 2026,
           "week": 14,
           "gameType": "REG",
-          "status": "pending",
+          "status": "ended",
           "before": 6,
-          "after": null,
+          "after": 6,
           "value": 6,
-          "action": "A win ends the drought; a tie keeps it going.",
+          "action": "The Buccaneers won, ending the run.",
           "newlyNoteworthy": false,
           "drought": {
             "since": "2002-09-15",
@@ -84955,7 +83667,8 @@
             "unit": "meetings",
             "anchor": "since last win",
             "lowerBound": false
-          }
+          },
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "overall:BAL:losses:2026_14_TB_BAL",
@@ -84963,7 +83676,7 @@
           "kind": "drought",
           "team": "BAL",
           "opponent": "TB",
-          "title": "Ravens: 7 straight losses",
+          "title": "Ravens: 8 straight losses",
           "detail": "Run began 2026-10-18.",
           "unit": "games",
           "href": "/nfl/droughts.html#loss-streaks",
@@ -84972,22 +83685,67 @@
           "season": 2026,
           "week": 14,
           "gameType": "REG",
-          "status": "pending",
+          "status": "continued",
           "before": 7,
-          "after": null,
-          "value": 7,
-          "action": "A win or tie ends the losing streak.",
+          "after": 8,
+          "value": 8,
+          "action": "A loss kept the drought going: 7 → 8 games.",
           "newlyNoteworthy": false,
           "drought": {
             "since": "2026-10-11",
             "through": "2026-12-13",
             "elapsed": "2 months",
             "days": 63,
-            "count": 7,
+            "count": 8,
             "unit": "losses",
             "anchor": "since last win",
             "lowerBound": false
-          }
+          },
+          "sourceThrough": "2026-12-13"
+        },
+        {
+          "id": "DET:2021_18_GB_DET:00-0033106:2026_14_TEN_DET",
+          "category": "qb",
+          "kind": "streak",
+          "team": "DET",
+          "title": "Jared Goff: 82 consecutive starts for his team",
+          "detail": "Run began 2022-01-09.",
+          "unit": "starts",
+          "href": "/nfl/QBs.html#all-time",
+          "game": "2026_14_TEN_DET",
+          "date": "2026-12-13",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "status": "continued",
+          "before": 81,
+          "after": 82,
+          "value": 82,
+          "action": "Jared Goff started for the Lions, extending the run from 81 to 82 starts.",
+          "newlyNoteworthy": false,
+          "sourceThrough": "2026-12-13"
+        },
+        {
+          "id": "TEN:2025_01_TEN_DEN:00-0040676:2026_14_TEN_DET",
+          "category": "qb",
+          "kind": "streak",
+          "team": "TEN",
+          "title": "Cam Ward: 30 consecutive starts for his team",
+          "detail": "Run began 2025-09-07.",
+          "unit": "starts",
+          "href": "/nfl/QBs.html#all-time",
+          "game": "2026_14_TEN_DET",
+          "date": "2026-12-13",
+          "season": 2026,
+          "week": 14,
+          "gameType": "REG",
+          "status": "continued",
+          "before": 29,
+          "after": 30,
+          "value": 30,
+          "action": "Cam Ward started for the Titans, extending the run from 29 to 30 starts.",
+          "newlyNoteworthy": false,
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "00-0034960:2021_15_NE_IND:2026_14_PIT_JAX",
@@ -85075,7 +83833,7 @@
           "value": 29,
           "action": "Starting this game makes it 30. A different starting QB ends the run.",
           "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-10"
+          "sourceThrough": "2026-12-13"
         },
         {
           "id": "fg:00-0039409:2026_04_JAX_CIN:718:2026_14_PIT_JAX",
@@ -85123,9 +83881,9 @@
         }
       ],
       "counts": {
-        "continued": 8,
-        "ended": 1,
-        "pending": 19
+        "continued": 15,
+        "ended": 2,
+        "pending": 16
       }
     }
   ],
@@ -85137,6 +83895,6 @@
     "receiving": "/data/receiving-streaks.json",
     "kicking": "/data/kicking.json"
   },
-  "sourceHash": "b368bdab402739f9a1f9a7db36c0627016264c9ac2fe9c6a200448bb30f3fb97",
-  "checkedAt": "2026-12-13T21:23:28.026Z"
+  "sourceHash": "d117d9e237ace85b24e23174d6a961b4d661859a10b6a25333b947f64eb4ccf9",
+  "checkedAt": "2026-12-13T22:03:55.950Z"
 }
