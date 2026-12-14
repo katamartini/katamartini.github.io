@@ -49,7 +49,7 @@ tbody tr:nth-child(even) { background:#f8faf7; }
 details { margin:12px 0; }
 summary { cursor:pointer; color:var(--green); font-weight:700; }
 li + li { margin-top:5px; }
-@media(max-width:850px) {
+@media(max-width:930px) {
   main { width:calc(100% - 30px); padding-top:24px; }
   header { margin-top:27px; }
   .desktop { display:none; }
@@ -74,7 +74,7 @@ li + li { margin-top:5px; }
 .mobile-division { display:none; }
 tbody .year-cell { background:#eaf1eb; text-align:right; font-weight:700; }
 tbody tr:nth-child(even) .year-cell { background:#e1ebe3; }
-@media(max-width:850px) {
+@media(max-width:930px) {
   tbody .division-cell { display:none; }
   tbody th { border-left:4px solid var(--team-color); }
   .mobile-division { display:inline; }
@@ -88,3 +88,14 @@ tbody tr:nth-child(even) .year-cell { background:#e1ebe3; }
 .column-labels .year-label { background:#d7e5da; text-align:right; }
 .column-labels .sort-hit { cursor:pointer; }
 .column-labels .sort-hit:hover { background:#c8dece; }
+
+.average-col { width:108px; }
+.average-head { vertical-align:middle; border-left:2px solid #c3cfc5; }
+.average-head small { display:block; font-size:.72rem; font-weight:400; opacity:.85; }
+tbody .average-cell { border-left:2px solid #c3cfc5; text-align:right; font-weight:700; background:#e5eee4; font-variant-numeric:tabular-nums; }
+tbody tr:nth-child(even) .average-cell { background:#dce9db; }
+.mobile-units { display:none; }
+@media(max-width:930px) {
+  tbody .average-cell { grid-column:1/-1; border:0; border-top:1px solid #d6dcd4; text-align:left; padding:7px 11px; }
+  .mobile-units { display:inline; font-weight:400; }
+}

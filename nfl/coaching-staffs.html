@@ -8,8 +8,8 @@
   <link rel="canonical" href="https://kmartini.com/nfl/coaching-staffs.html">
   <link rel="icon" type="image/svg+xml" href="/nfl/football.svg">
   <title>NFL Coaching Staffs - kmartini.com</title>
-  <link rel="stylesheet" href="/nfl/coaching-staffs.css?v=6">
-  <script src="/nfl/coaching-staffs.js?v=6" defer></script>
+  <link rel="stylesheet" href="/nfl/coaching-staffs.css?v=7">
+  <script src="/nfl/coaching-staffs.js?v=7" defer></script>
 </head>
 <body>
   <main>
@@ -22,13 +22,13 @@
     <form id="controls" aria-label="Filter and sort coaching staffs" hidden>
       <label>Find a team or coach<input id="search" type="search" placeholder="e.g. Vikings or Brian Flores" autocomplete="off"></label>
       <label>Division<select id="division"><option value="">All divisions</option><option>AFC East</option><option>AFC North</option><option>AFC South</option><option>AFC West</option><option>NFC East</option><option>NFC North</option><option>NFC South</option><option>NFC West</option></select></label>
-      <label>Sort by<select id="sort"><option value="division:asc">Division: A–Z</option><option value="division:desc">Division: Z–A</option><option value="team:asc">Team: A–Z</option><option value="team:desc">Team: Z–A</option><option value="year0:asc">Head coach: earliest start</option><option value="year0:desc">Head coach: latest start</option><option value="year1:asc">Offense: earliest start</option><option value="year1:desc">Offense: latest start</option><option value="year2:asc">Defense: earliest start</option><option value="year2:desc">Defense: latest start</option><option value="year3:asc">Special teams: earliest start</option><option value="year3:desc">Special teams: latest start</option></select></label>
+      <label>Sort by<select id="sort"><option value="division:asc">Division: A–Z</option><option value="division:desc">Division: Z–A</option><option value="average:desc">Average tenure: longest</option><option value="average:asc">Average tenure: shortest</option><option value="team:asc">Team: A–Z</option><option value="team:desc">Team: Z–A</option><option value="year0:asc">Head coach: earliest start</option><option value="year0:desc">Head coach: latest start</option><option value="year1:asc">Offense: earliest start</option><option value="year1:desc">Offense: latest start</option><option value="year2:asc">Defense: earliest start</option><option value="year2:desc">Defense: latest start</option><option value="year3:asc">Special teams: earliest start</option><option value="year3:desc">Special teams: latest start</option></select></label>
     </form>
     <p id="count" class="count" role="status">32 teams</p>
     <div class="table-wrap">
       <table aria-label="2026 NFL head coaches and coordinators" aria-describedby="year-note">
-        <colgroup span="2"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup>
-        <thead><tr class="role-head"><th scope="col" rowspan="2" class="division-head"><button type="button" data-sort="division" disabled>Division<span aria-hidden="true" class="arrow"></span></button></th><th scope="col" rowspan="2" class="team-head"><button type="button" data-sort="team" disabled>Team<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year0" aria-label="Head coach, sort by start year" disabled>Head coach<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year1" aria-label="Offensive coordinator, sort by start year" disabled>Offensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year2" aria-label="Defensive coordinator, sort by start year" disabled>Defensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year3" aria-label="Special teams coordinator, sort by start year" disabled>Special teams coordinator<span aria-hidden="true" class="arrow"></span></button></th></tr>
+        <colgroup span="2"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col class="average-col"></colgroup>
+        <thead><tr class="role-head"><th scope="col" rowspan="2" class="division-head"><button type="button" data-sort="division" disabled>Division<span aria-hidden="true" class="arrow"></span></button></th><th scope="col" rowspan="2" class="team-head"><button type="button" data-sort="team" disabled>Team<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year0" aria-label="Head coach, sort by start year" disabled>Head coach<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year1" aria-label="Offensive coordinator, sort by start year" disabled>Offensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year2" aria-label="Defensive coordinator, sort by start year" disabled>Defensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year3" aria-label="Special teams coordinator, sort by start year" disabled>Special teams coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="col" rowspan="2" class="average-head"><button type="button" data-sort="average" aria-label="Average tenure, sort by seasons" disabled><span>Average tenure<small>Seasons</small></span><span aria-hidden="true" class="arrow"></span></button></th></tr>
           <tr class="column-labels"><th scope="col" class="role-start" data-sort-hit="year0">Coach</th><th scope="col" class="year-label" data-sort-hit="year0">HC year</th><th scope="col" class="role-start" data-sort-hit="year1">Coach</th><th scope="col" class="year-label" data-sort-hit="year1">OC year</th><th scope="col" class="role-start" data-sort-hit="year2">Coach</th><th scope="col" class="year-label" data-sort-hit="year2">DC year</th><th scope="col" class="role-start" data-sort-hit="year3">Coach</th><th scope="col" class="year-label" data-sort-hit="year3">ST year</th></tr></thead>
         <tbody id="teams">
           <tr data-division="AFC East" data-team="Buffalo Bills" style="--team-color:#00338d">
@@ -38,6 +38,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Pete Carmichael</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jim Leonhard</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Jeff Rodgers</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC East" data-team="Miami Dolphins" style="--team-color:#008e97">
             <td class="division-cell">AFC East</td>
@@ -46,6 +47,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Bobby Slowik</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Sean Duggan</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Tabor</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC East" data-team="New England Patriots" style="--team-color:#002244">
             <td class="division-cell">AFC East</td>
@@ -54,6 +56,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Josh McDaniels</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Zak Kuhr</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Jeremy Springer</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
+            <td class="average-cell" data-average="2" data-label="Average tenure">2.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC East" data-team="New York Jets" style="--team-color:#125740">
             <td class="division-cell">AFC East</td>
@@ -62,6 +65,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Frank Reich</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brian Duker</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Banjo</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="1.5" data-label="Average tenure">1.5<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC North" data-team="Baltimore Ravens" style="--team-color:#241773">
             <td class="division-cell">AFC North</td>
@@ -70,6 +74,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Declan Doyle</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Anthony Weaver</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Anthony Levine Sr.</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC North" data-team="Cincinnati Bengals" style="--team-color:#e65116">
             <td class="division-cell">AFC North</td>
@@ -78,6 +83,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Dan Pitcher</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Al Golden</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Darrin Simmons</span></td><td class="year-cell" data-year="2013" data-label="Year">2013</td>
+            <td class="average-cell" data-average="6.75" data-label="Average tenure">6.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC North" data-team="Cleveland Browns" style="--team-color:#c34a00">
             <td class="division-cell">AFC North</td>
@@ -86,6 +92,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Travis Switzer</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Mike Rutenberg</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Byron Storer</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC North" data-team="Pittsburgh Steelers" style="--team-color:#956d00">
             <td class="division-cell">AFC North</td>
@@ -94,6 +101,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Angelichio</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Patrick Graham</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Danny Crossman</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC South" data-team="Houston Texans" style="--team-color:#a71930">
             <td class="division-cell">AFC South</td>
@@ -102,6 +110,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Nick Caley</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Matt Burke</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Frank Ross</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
+            <td class="average-cell" data-average="4" data-label="Average tenure">4.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC South" data-team="Indianapolis Colts" style="--team-color:#002c5f">
             <td class="division-cell">AFC South</td>
@@ -110,6 +119,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Jim Bob Cooter</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Lou Anarumo</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Brian Mason</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
+            <td class="average-cell" data-average="3.5" data-label="Average tenure">3.5<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC South" data-team="Jacksonville Jaguars" style="--team-color:#006778">
             <td class="division-cell">AFC South</td>
@@ -118,6 +128,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Grant Udinski</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Anthony Campanile</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Heath Farwell</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
+            <td class="average-cell" data-average="2.75" data-label="Average tenure">2.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC South" data-team="Tennessee Titans" style="--team-color:#326ea0">
             <td class="division-cell">AFC South</td>
@@ -126,6 +137,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Daboll</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Gus Bradley</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">John Fassel</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="1.25" data-label="Average tenure">1.3<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC West" data-team="Denver Broncos" style="--team-color:#c9470a">
             <td class="division-cell">AFC West</td>
@@ -134,6 +146,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Davis Webb</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Vance Joseph</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Darren Rizzi</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="2.75" data-label="Average tenure">2.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC West" data-team="Kansas City Chiefs" style="--team-color:#e31837">
             <td class="division-cell">AFC West</td>
@@ -142,6 +155,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Eric Bieniemy</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Steve Spagnuolo</span></td><td class="year-cell" data-year="2019" data-label="Year">2019</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Dave Toub</span></td><td class="year-cell" data-year="2013" data-label="Year">2013</td>
+            <td class="average-cell" data-average="9.25" data-label="Average tenure">9.3<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC West" data-team="Las Vegas Raiders" style="--team-color:#40454a">
             <td class="division-cell">AFC West</td>
@@ -150,6 +164,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Andrew Janocko</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Rob Leonard</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Joe DeCamillis</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="AFC West" data-team="Los Angeles Chargers" style="--team-color:#007fbd">
             <td class="division-cell">AFC West</td>
@@ -158,6 +173,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Shane Day</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Chris O'Leary</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Ryan Ficken</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
+            <td class="average-cell" data-average="2.5" data-label="Average tenure">2.5<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC East" data-team="Dallas Cowboys" style="--team-color:#003594">
             <td class="division-cell">NFC East</td>
@@ -166,6 +182,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Klayton Adams</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Christian Parker</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Nick Sorensen</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="1.75" data-label="Average tenure">1.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC East" data-team="New York Giants" style="--team-color:#0b2265">
             <td class="division-cell">NFC East</td>
@@ -174,6 +191,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Matt Nagy</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Dennard Wilson</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Horton</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC East" data-team="Philadelphia Eagles" style="--team-color:#004c54">
             <td class="division-cell">NFC East</td>
@@ -182,6 +200,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Sean Mannion</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Vic Fangio</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Michael Clay</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
+            <td class="average-cell" data-average="4" data-label="Average tenure">4.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC East" data-team="Washington Commanders" style="--team-color:#773141">
             <td class="division-cell">NFC East</td>
@@ -190,6 +209,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">David Blough</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Daronte Jones</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Larry Izzo</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
+            <td class="average-cell" data-average="2" data-label="Average tenure">2.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC North" data-team="Chicago Bears" style="--team-color:#c83803">
             <td class="division-cell">NFC North</td>
@@ -198,6 +218,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Press Taylor</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Dennis Allen</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Richard Hightower</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
+            <td class="average-cell" data-average="2.5" data-label="Average tenure">2.5<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC North" data-team="Detroit Lions" style="--team-color:#0076b6">
             <td class="division-cell">NFC North</td>
@@ -206,6 +227,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Drew Petzing</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Kelvin Sheppard</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Dave Fipp</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
+            <td class="average-cell" data-average="3.75" data-label="Average tenure">3.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC North" data-team="Green Bay Packers" style="--team-color:#274e13">
             <td class="division-cell">NFC North</td>
@@ -214,6 +236,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Adam Stenavich</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jonathan Gannon</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Cam Achord</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="3.75" data-label="Average tenure">3.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC North" data-team="Minnesota Vikings" style="--team-color:#4f2683">
             <td class="division-cell">NFC North</td>
@@ -222,6 +245,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Wes Phillips</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brian Flores</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Matt Daniels</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
+            <td class="average-cell" data-average="4.75" data-label="Average tenure">4.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC South" data-team="Atlanta Falcons" style="--team-color:#a71930">
             <td class="division-cell">NFC South</td>
@@ -230,6 +254,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Tommy Rees</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jeff Ulbrich</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Craig Aukerman</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1.25" data-label="Average tenure">1.3<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC South" data-team="Carolina Panthers" style="--team-color:#0085ca">
             <td class="division-cell">NFC South</td>
@@ -238,6 +263,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Brad Idzik</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Todd Wash</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Tracy Smith</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
+            <td class="average-cell" data-average="2.5" data-label="Average tenure">2.5<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC South" data-team="New Orleans Saints" style="--team-color:#847044">
             <td class="division-cell">NFC South</td>
@@ -246,6 +272,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Doug Nussmeier</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brandon Staley</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Phil Galiano</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="2" data-label="Average tenure">2.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC South" data-team="Tampa Bay Buccaneers" style="--team-color:#d12a21">
             <td class="division-cell">NFC South</td>
@@ -254,6 +281,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Zac Robinson</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Todd Bowles</span> <span class="role-note">No separate DC</span></td><td class="year-cell" data-year="" data-label="Year"><span aria-label="Not applicable">—</span></td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Danny Smith</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="2.3333333333333335" data-label="Average tenure">2.3<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC West" data-team="Arizona Cardinals" style="--team-color:#97233f">
             <td class="division-cell">NFC West</td>
@@ -262,6 +290,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Nathaniel Hackett</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Teryl Austin</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Michael Ghobrial</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="1" data-label="Average tenure">1.0<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC West" data-team="Los Angeles Rams" style="--team-color:#003594">
             <td class="division-cell">NFC West</td>
@@ -270,6 +299,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Nate Scheelhaase</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Chris Shula</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Bubba Ventrone</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
+            <td class="average-cell" data-average="3.75" data-label="Average tenure">3.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC West" data-team="San Francisco 49ers" style="--team-color:#aa0000">
             <td class="division-cell">NFC West</td>
@@ -278,6 +308,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Klay Kubiak</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Raheem Morris</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Brant Boyer</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
+            <td class="average-cell" data-average="3.75" data-label="Average tenure">3.8<span class="mobile-units"> seasons</span></td>
           </tr>
           <tr data-division="NFC West" data-team="Seattle Seahawks" style="--team-color:#0b5575">
             <td class="division-cell">NFC West</td>
@@ -286,6 +317,7 @@
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Fleury</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Aden Durde</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Jay Harbaugh</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
+            <td class="average-cell" data-average="2.5" data-label="Average tenure">2.5<span class="mobile-units"> seasons</span></td>
           </tr>
         </tbody>
       </table>
@@ -293,7 +325,7 @@
     </div>
     <section class="notes" aria-labelledby="notes-title">
       <h2 id="notes-title">How to read the years</h2>
-      <p id="year-note">Each year is the first season of the coach’s current stint in that title with that team, not when they joined the club. Interim appointments are marked. A coordinator title does not necessarily mean the coach calls plays.</p>
+      <p id="year-note">Each year is the first season of the coach’s current stint in that title with that team, not when they joined the club. Interim appointments are marked. A coordinator title does not necessarily mean the coach calls plays. Average tenure counts seasons inclusively (2026 starts count as one season) and excludes roles without a separate appointment.</p>
       <details>
         <summary>Corrections and role notes</summary>
         <ul>

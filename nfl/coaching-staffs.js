@@ -10,7 +10,7 @@
   const clean = text => text.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const compare = (a, b) => a.localeCompare(b, 'en-US', {sensitivity:'base'});
   const rows = Array.from(teams.rows, row => {
-    const keys = {team: row.dataset.team};
+    const keys = {team: row.dataset.team, average: Number(row.cells[10].dataset.average)};
     for (let i = 0; i < 4; i++) {
       keys['year' + i] = Number(row.cells[3 + 2 * i].dataset.year) || null;
     }
@@ -58,7 +58,7 @@
       label.addEventListener('click', () => control.click());
     }
   }
-  const narrow = window.matchMedia('(max-width:850px)');
+  const narrow = window.matchMedia('(max-width:930px)');
   const syncFocus = () => headers.forEach(button => { button.tabIndex = narrow.matches ? -1 : 0; });
   narrow.addEventListener('change', syncFocus);
   syncFocus();
