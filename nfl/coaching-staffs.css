@@ -20,9 +20,19 @@ input, select { min-height:42px; max-width:100%; font:inherit; font-size:1rem; f
 table { border-collapse:collapse; width:100%; font-size:.91rem; }
 thead { background:#234336; color:#fff; }
 th, td { padding:12px 13px; text-align:left; vertical-align:top; }
-thead th { padding-top:10px; padding-bottom:10px; font-size:.8rem; }
+thead th { padding:0; font-size:.8rem; }
+thead button { display:flex; justify-content:space-between; align-items:center; gap:5px; width:100%; height:100%; text-align:left; min-height:42px; border:0; padding:8px 9px; color:inherit; background:none; font:inherit; font-weight:700; cursor:pointer; }
+thead button:disabled { opacity:1; cursor:default; }
+thead button:enabled:hover, thead th[aria-sort] button { background:#315749; }
+thead button:focus-visible { outline:2px solid #fff; outline-offset:-4px; }
+thead .arrow::after { content:'↕'; opacity:.68; }
+thead th[aria-sort="ascending"] .arrow::after { content:'↑'; opacity:1; }
+thead th[aria-sort="descending"] .arrow::after { content:'↓'; opacity:1; }
 tbody th { border-left:4px solid var(--team-color); min-width:170px; }
-tbody td { width:19%; }
+tbody .coach-cell { width:15.5%; }
+.year-head, .year-cell { width:1%; white-space:nowrap; }
+.year-cell { color:var(--muted); font-variant-numeric:tabular-nums; }
+.role-note { display:block; color:var(--muted); font-size:.76rem; }
 tbody tr:not(:last-child) { border-bottom:1px solid var(--line); }
 tbody tr:nth-child(even) { background:#f8faf7; }
 .club, .coach, .division, .year { display:block; }
@@ -37,7 +47,7 @@ tbody tr:nth-child(even) { background:#f8faf7; }
 details { margin:12px 0; }
 summary { cursor:pointer; color:var(--green); font-weight:700; }
 li + li { margin-top:5px; }
-@media(max-width:700px) {
+@media(max-width:850px) {
   main { width:calc(100% - 30px); padding-top:24px; }
   header { margin-top:27px; }
   .desktop { display:none; }
@@ -45,8 +55,8 @@ li + li { margin-top:5px; }
   form label:first-child { grid-column:1 / -1; }
   table, tbody { display:block; }
   thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-  tbody tr { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:0 0 7px; }
+  tbody tr { display:grid; grid-template-columns:minmax(0,1fr) 68px; padding:0 0 7px; }
   tbody th { grid-column:1 / -1; padding:9px 11px; border-bottom:1px solid var(--line); }
-  tbody td { width:auto; padding:7px 11px 2px; font-size:.9rem; }
+  tbody .coach-cell, tbody .year-cell { width:auto; padding:7px 11px 2px; font-size:.9rem; }
   tbody td::before { content:attr(data-label); display:block; text-transform:uppercase; font-size:.66rem; font-weight:700; letter-spacing:.05em; color:var(--muted); }
 }
