@@ -92,3 +92,14 @@ While slots are open, the score gives 40% weight to the additional contribution 
 When history is available, the active pick or ban slot previews one eligible hero. The estimate uses recent historical action frequencies, emphasizing the matching slot and draft format, then adjusts for the selected region, drafting team and past meetings with the opponent. Sparse samples fall back toward wider history. The preview excludes any hero already picked or banned and, when revisiting a saved match, uses only earlier maps. It never fills a slot, alters Draft Edge, or saves match data.
 
 The forecast also favors candidates that often complete a duo or trio with already picked heroes: the acting team's picks for a pick forecast, or its opponent's picks for a ban forecast. The combo signal measures co-picking relative to baseline hero popularity, not win rate. It favors recent, regional and relevant team lineups and shrinks sparse results; duos need two historical appearances and trios need three.
+
+## Player identity
+
+Player stats, roster changes, validation, and Draft Simulator suggestions use a shared case-insensitive identity key. Published observations keep their recorded spellings. Only verified alternative handles are grouped; do not treat nearby spellings as aliases.
+
+- AVG / average: [Cloud9 roster](https://cloud9.gg/teams/deadlock/) and [EDL player history](https://edl.gg/players/average/teams).
+- aidanthedestroyer / Aidanthedestroye: 15-character draft label and [EDL former BWC roster reporting](https://edl.gg/news/bird-with-clock-lose-aidan-and-coolcheese-add-fl0z-and-stryde), plus [EDL Pulsar roster history](https://edl.gg/teams/pulsar-us/rosters).
+- soyer / soÿer: [EDL Requiem-to-NTMR announcement](https://edl.gg/news/ntmr-sign-requiem) and [match replays under NTMR So%C3%BFer](https://deadlockvods.gg/?player=NTMR+So%C3%BFer).
+- zxcbobi / zxcbobi2011: [Kastalia roster](https://liquipedia.net/deadlock/Kastalia) and [historical player profile](https://liquipedia.net/deadlock/Zxcbobi2011) identify the same player.
+- recon / Adofan11: [LOK competitive roster and Steam display name](https://lok.gg/en/pros) and [EDL NA Shift 46](https://edl.gg/events/deadlock-night-shift-46-na).
+- Stryde and Stryder [appear in the same match as separate accounts](https://deadlocktracker.gg/matches/36452458). The Bird With Clock Viscous in [48-NA-C-1](https://edl.gg/events/deadlock-night-shift-48-na/series/challenger-1-deadlock-night-shift-48-na-template-challenger) is Stryde; the No Earnings records for Stryder are unchanged.

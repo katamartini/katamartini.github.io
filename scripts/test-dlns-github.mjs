@@ -48,17 +48,36 @@ const archive=new Map(archiveSnapshot().matches.map(match=>[match.match_id,match
 const corrections=new Map([
   ['44-NA-F-1',[{order:3,side:'right',field:'player',before:'Lomein',after:'AVG'}]],
   ['45-NA-F-3',[{order:10,side:'right',field:'player',before:'Saiah',after:'Fishcake'}]],
+  ['48-NA-C-1',[{order:3,side:'right',field:'player',before:'Stryder',after:'Stryde'}]],
   ['53-EU-F-1',[
     {order:11,side:'right',field:'hero',before:'Paradox',after:'Mirage'},
     {order:12,side:'left',field:'hero',before:'Mirage',after:'Paradox'}
   ]]
 ]);
+// These three broadcast-verified side corrections predate the identity cleanup.
+const sideCorrections=new Set(['48-NA-C-1','49-NA-C-1','50-EU-F-1']);
+const other=side=>side==='left'?'right':'left';
+function restoreArchiveSides(match){
+  if(!sideCorrections.has(match.match_id))return;
+  match.first_pick=other(match.first_pick);
+  for(const action of match.actions)action.side=other(action.side);
+  if(match.match_id!=='49-NA-C-1')return;
+  [match.left_team,match.right_team]=[match.right_team,match.left_team];
+  match.winner=other(match.winner);
+  // Shift 49 also rebuilt the order of each pick/ban pair.
+  for(let i=0;i<match.actions.length;i+=2){
+    const left=match.actions[i],right=match.actions[i+1];
+    [left.hero,right.hero]=[right.hero,left.hero];
+    [left.player,right.player]=[right.player,left.player];
+  }
+}
 const verifiedCorrections=new Set();
 for(const match of published.matches){
   if(match.source!=='google-sheet')continue;
   const baseline=archive.get(match.match_id);
   assert.ok(baseline,match.match_id);
   const restored=structuredClone(match);
+  restoreArchiveSides(restored);
   let filled=0;
   for(const [i,action] of restored.actions.entries()){
     const prior=baseline.actions[i];
@@ -78,8 +97,9 @@ for(const match of published.matches){
     }
     verifiedCorrections.add(match.match_id);
   }
-  if(filled||fixes){
-    assert.ok(match.revision>baseline.revision && Number.isFinite(Date.parse(match.updated_at)),match.match_id);
+  if(filled||fixes||sideCorrections.has(match.match_id)){
+    const preRevisionBackfill=sideCorrections.has(match.match_id)&&!fixes&&match.revision===baseline.revision;
+    if(!preRevisionBackfill)assert.ok(match.revision>baseline.revision && Number.isFinite(Date.parse(match.updated_at)),match.match_id);
     restored.revision=baseline.revision;
     if(Object.hasOwn(baseline,'updated_at'))restored.updated_at=baseline.updated_at;
     else delete restored.updated_at;

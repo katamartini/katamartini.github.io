@@ -618,7 +618,7 @@ grid-template-columns:1fr}
 </nav>
 <section id="panels">
 </section>
-</main><script src="dlns/model.js?v=20261212-optional-apac-date"></script>
+</main><script src="dlns/model.js?v=20261214-player-aliases"></script>
 <script src="dlns/combinations.js?v=20261022-top20"></script>
 <script src="dlns/rank-projection.js?v=2"></script>
 <script src="dlns/draft-edge.js?v=2"></script>
@@ -628,7 +628,7 @@ grid-template-columns:1fr}
 <script src="dlns/database.js?v=20261126-apac"></script>
 <script>
 const LF=String.fromCharCode(10),CR=String.fromCharCode(13),TABS=['search','unseen','duos','trios','quints','herostats','draftsim','rostermoves','rosternarrative','validation','players'];
-let records=[],lastRegions=[],currentHeroUniverse=[],currentAllDrafts=[],currentCoverageMaps=null,currentRarityIndex=null,sorts={
+let records=[],playerDirectory=new Map(),lastRegions=[],currentHeroUniverse=[],currentAllDrafts=[],currentCoverageMaps=null,currentRarityIndex=null,sorts={
 hero:{
 key:'picks',dir:'desc'},player:{
 key:'picks',dir:'desc'},duo:{
@@ -803,8 +803,9 @@ function markSort(type){
 const s=sorts[type];
 document.querySelectorAll('.'+type+'Sort').forEach(b=>{
 const active=b.dataset.sort===s.key,base=b.dataset.label||b.textContent.replace(/ [^ ]$/,'');b.dataset.label=base;b.textContent=base;b.classList.toggle('sorted',active);b.classList.toggle('asc',active&&s.dir==='asc');b.classList.toggle('desc',active&&s.dir==='desc')})}
-function playerOf(r){
+function rawPlayerOf(r){
 return r.player||r.playername||r.pickplayer||r.pickedby||r.username||r.name||''}
+function playerOf(r){return DLNSModel.playerLabel(rawPlayerOf(r),playerDirectory)}
 function groupDrafts(filter=true){
 const g=new Map(),heroes=new Set(),regions=new Set(DLNSModel.regions),rf=$('region')?.value||'All',resf=$('resultFilter')?.value||'All';
 for(const r of records){
@@ -1131,7 +1132,7 @@ type:'Player count',match:id,detail:players.length+' unique player(s), expected 
 const notes=[],byWR=new Map(),verified=new Map([
 ['38-NA-C-1',{team:'Melee Creeps',out:'Ranger',in:'Saiah'}],
 ['48-NA-C-1',{team:'Melee Creeps',out:'Braeden',in:'snakes'}]
-]),norm=x=>String(x||'').trim().toLowerCase(),names=d=>new Set((d.players||[]).map(norm).filter(Boolean)),equal=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
+]),norm=x=>String(x||'').trim().toLowerCase(),names=d=>new Set((d.players||[]).map(DLNSModel.playerKey).filter(Boolean)),equal=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
 for(const d of drafts){
 const k=d.week+'||'+d.region;if(!byWR.has(k))byWR.set(k,[]);byWR.get(k).push(d)}
 for(const ds of byWR.values()){
@@ -1142,7 +1143,7 @@ if(roster.size!==6||!finals.length)continue;
 const sameTeam=finals.filter(f=>norm(f.team)===norm(c.team));
 const complete=sameTeam.map(names).filter(r=>r.size===6);
 if(sameTeam.length&&!complete.length)continue;
-const sub=verified.get(c.matchID),out=norm(sub?.out),incoming=norm(sub?.in);
+const sub=verified.get(c.matchID),out=DLNSModel.playerKey(sub?.out),incoming=DLNSModel.playerKey(sub?.in);
 if(sub&&norm(c.team)===norm(sub.team)&&roster.has(out)&&!roster.has(incoming)&&complete.length){
 const expected=new Set(roster);expected.delete(out);expected.add(incoming);
 if(complete.some(r=>equal(expected,r))&&complete.every(r=>equal(expected,r)||equal(roster,r))){
@@ -1247,6 +1248,10 @@ return items.map(([h,c])=>'<span class="chip"><span class="badge">'+c+'</span>'+
 function renderPlayerTeamHistory(x){
 const items=playerRowsExpanded?x.teamHistory:x.teamHistory.slice(Math.max(0,x.teamHistory.length-2));
 return items.map(t=>'<span class="chip '+(t.current?'current':'')+'"><span class="badge">'+t.weekCount+'</span>'+esc(t.team)+'</span>').join('')}
+function playerAliasesHTML(player){
+const aliases=playerDirectory.get(DLNSModel.playerKey(player))?.aliases||[];
+const otherHandles=aliases.filter(name=>name.toLowerCase()!==player.toLowerCase());
+return otherHandles.length?'<div class="small muted">Also: '+esc(otherHandles.join(', '))+'</div>':''}
 function renderPlayerStats(drafts){
 const latest=new Map(),lastFinal=new Map(),champ=new Map(),map=new Map();
 drafts.forEach(d=>{
@@ -1271,7 +1276,7 @@ team:s.team,weekCount:s.weeks.size,current:s.teamKey===x.lastTeamKey&&latest.get
 sortRows(rows,sorts.player,'player');
 markSort('player');
 if($('playerExpandAllBtn'))$('playerExpandAllBtn').textContent=playerRowsExpanded?'Collapse':'Expand';
-$('playerStatsResults').innerHTML=rows.map(x=>'<div class="r playerStat"><div><b>'+esc(x.player)+'</b></div><div>'+x.championships+'</div><div>'+x.shifts+'</div><div>'+x.picks+'</div><div>'+x.wins+'</div><div>'+x.losses+'</div><div>'+(x.winRate==null?'-':fmt(x.winRate,1)+'%')+'</div><div>'+x.heroPoolSize+'</div><div class="pool">'+renderPlayerHeroPool(x)+'</div><div class="history">'+renderPlayerTeamHistory(x)+'</div><div>'+esc(x.lastSeen||'-')+'</div></div>').join('')}
+$('playerStatsResults').innerHTML=rows.map(x=>'<div class="r playerStat"><div><b>'+esc(x.player)+'</b>'+playerAliasesHTML(x.player)+'</div><div>'+x.championships+'</div><div>'+x.shifts+'</div><div>'+x.picks+'</div><div>'+x.wins+'</div><div>'+x.losses+'</div><div>'+(x.winRate==null?'-':fmt(x.winRate,1)+'%')+'</div><div>'+x.heroPoolSize+'</div><div class="pool">'+renderPlayerHeroPool(x)+'</div><div class="history">'+renderPlayerTeamHistory(x)+'</div><div>'+esc(x.lastSeen||'-')+'</div></div>').join('')}
 function renderSubset(t,it){
 return it.length?'<div>'+t+': '+it.map(x=>'<span class="heroes">'+x.key.split('|').map(h=>ih(h,'sIcon')).join('')+'</span><span class="badge">'+x.count+'</span>').join(' ')+'</div>':''}
 function renderResults(items){
@@ -1314,6 +1319,7 @@ if(JSON.stringify(records)===JSON.stringify(rows)){
 window.dispatchEvent(new Event('dlns:data'));
 return}
 records=rows;
+playerDirectory=DLNSModel.playerDirectory(rows.map(rawPlayerOf));
 matchDates.clear();for(const row of rows)if(row.played_on)matchDates.set(row.matchid,row.played_on);
 currentRarityIndex=null;
 rarityBuildToken++;
@@ -2531,7 +2537,7 @@ window.renderDraftSimLeaders=renderSimLeaders;
 window.setDraftSimState=next=>{sim=cleanSim(next);saveSim();renderSim()};window.chooseHero=chooseHero;window.undoSim=undoSim;window.resetDraft=resetDraft;window.setFirstPick=setFirstPick;window.exportDraft=exportDraft;window.renderDraftSim=renderSim;window.clearDraftSimRarityCache=()=>simRarityCache.clear();addSimUI();const oldSimRecompute=recompute;recompute=function(){
 oldSimRecompute();renderSim()};renderSim();if(location.hash==='#'+ID)setTab(ID)})();
 </script>
-<script src="dlns/submission.js?v=20261212-optional-apac-date"></script>
+<script src="dlns/submission.js?v=20261214-player-aliases"></script>
 </body>
 </html>
 

@@ -85,18 +85,18 @@
     return true;
   }
 
-  function playerList(team) {
-    const records = app.getRecords(), roster = new Set(), teamKey = team.trim().toLowerCase();
+  function playerList(team, records, directory) {
+    const roster = new Set(), teamKey = team.trim().toLowerCase();
     let latest = -Infinity;
     for (const row of records) {
       if (row.region !== entry.region || (row.team || '').trim().toLowerCase() !== teamKey
           || (row.type || '').toLowerCase() !== 'pick' || !row.player || !row.matchid) continue;
       const order = model.chronology(row.matchid,row.played_on);
       if (order > latest) { latest = order; roster.clear(); }
-      if (order === latest) roster.add(row.player);
+      if (order === latest) roster.add(model.playerKey(row.player));
     }
-    return [...new Set([...records.map(row=>row.player),...Object.values(entry.players)].filter(Boolean))]
-      .sort((a,b)=>Number(roster.has(b))-Number(roster.has(a)) || a.localeCompare(b));
+    return [...directory.values()].map(identity=>identity.name)
+      .sort((a,b)=>Number(roster.has(model.playerKey(b)))-Number(roster.has(model.playerKey(a))) || a.localeCompare(b));
   }
 
   function teamNames(region = entry.region) {
@@ -175,12 +175,14 @@
         <label><div class="label">Match date${entry.region==='APAC'?' (optional)':''}</div><input id="simMatchDate" type="date" title="Used to order matches across regions" value="${esc(entryDate())}" ${busy?'disabled':''}></label>
       </div>
       <div class="matchEntryActions"><span class="matchId" id="simMatchId">${esc(model.matchId(entry))}</span><span class="matchEntryStatus ${messageKind}" id="simMatchStatus" role="status">${esc(statusText())}</span><button id="simSubmitMatch" ${busy || !draftWeek() || formatMismatch(sim) || sim.events.length!==model.sequence(sim.first,sim.week,sim.region).length?'disabled':''}>${saving?'Saving...':entry.editing?'Save changes':'Submit match'}</button></div>`;
-    const players = Object.fromEntries(['left','right'].map(side=>[side,playerList(sim[side])]));
+    const records = app.getRecords();
+    const directory = model.playerDirectory([...records.map(row=>row.player),...Object.values(entry.players)]);
+    const players = Object.fromEntries(['left','right'].map(side=>[side,playerList(sim[side],records,directory)]));
     playerSlots.forEach(slot=>{
       const hero = slot.dataset.playerHero, side = slot.dataset.playerSide, selected = entry.players[hero] || '';
-      const recent = model.latestHeroPlayer(app.getRecords(),sim[side],hero,entry.region);
+      const recent = model.playerLabel(model.latestHeroPlayer(records,sim[side],hero,entry.region),directory);
       const choices = recent ? [recent,...players[side].filter(player=>player !== recent)] : players[side];
-      slot.innerHTML = `<select data-match-player="${esc(hero)}" aria-label="Player for ${esc(hero)} (${esc(sim[side])})" title="${esc(selected || 'Player (optional)')}" ${busy?'disabled':''}>${option('','Player',selected)}${choices.map(player=>option(player,player,selected)).join('')}<option value="__new_player__" data-new-player>+ New player...</option></select>`;
+      slot.innerHTML = `<select data-match-player="${esc(hero)}" aria-label="Player for ${esc(hero)} (${esc(sim[side])})" title="${esc(selected || 'Player (optional)')}" ${busy?'disabled':''}>${option('','Player',selected)}${choices.map(player=>option(model.playerKey(player)===model.playerKey(selected)?selected:player,player,selected)).join('')}<option value="__new_player__" data-new-player>+ New player...</option></select>`;
       const select = slot.querySelector('select');
       select.onchange = () => {
         if (select.selectedOptions[0]?.hasAttribute('data-new-player')) {
@@ -231,7 +233,8 @@
       if (saving || autofilling || loginBusy || !db.auth.admin) return;
       const input = $('simNewPlayerName'), name = input.value.trim();
       if (!name) { input.setCustomValidity('Enter a player name.'); input.reportValidity(); return; }
-      entry.players[hero] = name;
+      const directory = model.playerDirectory(app.getRecords().map(row=>row.player));
+      entry.players[hero] = model.playerLabel(name,directory);
       persist(); render(); dialog.close();
     };
     $('simNewPlayerName').oninput = event => event.target.setCustomValidity('');

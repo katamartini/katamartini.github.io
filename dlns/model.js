@@ -15,6 +15,40 @@
   })[hero] || '1-EU-C-1'])));
   const other = side => side === 'left' ? 'right' : 'left';
   const text = value => typeof value === 'string' ? value.trim() : '';
+  // Reviewed aliases only. Never infer identity from edit distance or strip accents.
+  const cleanPlayer = name => text(name).normalize('NFC');
+  const playerSpellingKey = name => cleanPlayer(name).toLowerCase();
+  const aliases = new Map([
+    ['average','AVG'], // Cloud9's AVG profile and EDL's average roster
+    ['aidanthedestroye','aidanthedestroyer'], // 15-character draft label; full name in the EDL BWC/Pulsar rosters
+    ['soÿer','soyer'], // Requiem/NTMR
+    ['zxcbobi2011','zxcbobi'], // Older and newer tags, same Kastalia player
+    ['adofan11','recon'] // Recon's Steam display name on LOK and DLNS 46 NA roster
+  ]);
+  const preferredPlayers = new Map([
+    ...aliases.values(),'lystic','Braeden','Zirbzy','Rocaine','Sanya_sniper','Whitearmor'
+  ].map(name => [playerSpellingKey(name),name]));
+  const playerKey = name => {
+    const key = playerSpellingKey(name);
+    return aliases.has(key) ? playerSpellingKey(aliases.get(key)) : key;
+  };
+  function playerDirectory(names) {
+    const counts = new Map();
+    for (const raw of names) {
+      const name = cleanPlayer(raw), key = playerKey(name);
+      if (!key) continue;
+      if (!counts.has(key)) counts.set(key,new Map());
+      const variants = counts.get(key);
+      variants.set(name,(variants.get(name)||0)+1);
+    }
+    return new Map([...counts].map(([key,counts]) => {
+      const ordered = [...counts].sort(([a,n],[b,m])=>m-n || (a<b?-1:a>b?1:0)).map(([name])=>name);
+      const name = preferredPlayers.get(key) || ordered[0];
+      return [key,{name,aliases:ordered.filter(value=>value!==name)}];
+    }));
+  }
+  const playerLabel = (name, directory) => directory?.get(playerKey(name))?.name
+    || preferredPlayers.get(playerKey(name)) || cleanPlayer(name);
   const matchId = match => `${match.week}-${match.region}-${String(match.round || '')[0]}-${match.game}`;
   const regions = Object.freeze(['EU','NA','APAC']);
   const THREE_BAN_START = 62;
@@ -122,8 +156,8 @@
       const player = text(action.player);
       if (player.length > 100) errors.push('Player names must be 100 characters or fewer.');
       if (action.type === 'ban' && player) errors.push('Bans cannot have player assignments.');
-      if (player && seenPlayers.has(player.toLowerCase()) && !(options.allowHistoricalPlayers && match.source === 'google-sheet')) errors.push('A player cannot be assigned to two heroes.');
-      if (player) seenPlayers.add(player.toLowerCase());
+      if (player && seenPlayers.has(playerKey(player)) && !(options.allowHistoricalPlayers && match.source === 'google-sheet')) errors.push('A player cannot be assigned to two heroes.');
+      if (player) seenPlayers.add(playerKey(player));
     });
     return [...new Set(errors)];
   }
@@ -164,9 +198,9 @@
   // slot, even if historical records list that name on both teams.
   function suggestDraftPlayers(records, sim, assigned = {}, beforeMatch = null) {
     const sides = ['left','right'];
-    const playerKey = name => text(name).toLowerCase();
+    const simpleKey = name => text(name).toLowerCase();
     const selected = sides.flatMap(side => sim.slots[side].picks.filter(Boolean)
-      .map(hero => ({hero,team:playerKey(sim[side])})));
+      .map(hero => ({hero,team:simpleKey(sim[side])})));
     const reserved = new Set(selected.map(({hero}) => playerKey(assigned[hero])).filter(Boolean));
     const open = selected.filter(({hero}) => !playerKey(assigned[hero]));
     if (!open.length) return {};
@@ -175,8 +209,8 @@
     const cutoff = beforeMatch ? chronology(beforeMatch) : Infinity;
     const excluded = beforeMatch ? matchId(beforeMatch) : null;
     for (const row of records) {
-      const maps = teams.get(playerKey(row.team));
-      if (!maps || row.region !== sim.region || playerKey(row.type) !== 'pick'
+      const maps = teams.get(simpleKey(row.team));
+      if (!maps || row.region !== sim.region || simpleKey(row.type) !== 'pick'
           || !row.matchid || row.matchid === excluded) continue;
       const order = chronology(row.matchid,row.played_on);
       if (order >= cutoff) continue;
@@ -184,6 +218,7 @@
       maps.get(row.matchid).rows.push(row);
     }
 
+    const directory = playerDirectory(records.map(row=>row.player));
     const candidates = new Map();
     for (const [team,maps] of teams) {
       const past = [...maps.values()].sort((a,b) => b.order-a.order);
@@ -192,7 +227,7 @@
         const weight = Math.pow(0.5,age/10);
         const counted = new Map();
         for (const row of rows) {
-          const i = slotOf.get(row.hero), name = text(row.player), key = playerKey(name);
+          const i = slotOf.get(row.hero), name = playerLabel(row.player,directory), key = playerKey(name);
           if (i === undefined || !key || reserved.has(key)) continue;
           if (!counted.has(i)) counted.set(i,new Set());
           if (counted.get(i).has(key)) continue;
@@ -404,5 +439,5 @@
     return {week:match.week,region:match.region,left:match.left_team,right:match.right_team,first:match.first_pick,step:events.length,events,slots};
   }
 
-  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,matchEntryDate,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,latestHeroPlayer,suggestDraftPlayers,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
+  return Object.freeze({heroes,availability,regions,playedOn,scheduledOn,matchEntryDate,timelineWeek,eventKey,THREE_BAN_START,banCount,slotIndex,sequence,matchId,chronology,validateMatch,matchToRecords,simToMatch,matchToSim,teamsForRegion,playerKey,playerDirectory,playerLabel,latestHeroPlayer,suggestDraftPlayers,heroPickRanks,heroPickBadge,validateTeam,withFirstPick,seriesWins,nextMatch,nextOpenMatch,gameOneTeams});
 });

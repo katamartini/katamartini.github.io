@@ -52,6 +52,7 @@ const root = {innerHTML:'',querySelectorAll:selector=>{
   return links;
 }};
 const validation = createContext({
+  DLNSModel:model,
   records:[1,2].map(()=>({matchid:ids[0],type:'Pick',hero:'Abrams',player:'Same player'})),
   playerOf:row=>row.player,num:String,keyOf:heroes=>heroes.slice().sort().join('|'),
   esc:value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),
