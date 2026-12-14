@@ -8,8 +8,8 @@
   <link rel="canonical" href="https://kmartini.com/nfl/coaching-staffs.html">
   <link rel="icon" type="image/svg+xml" href="/nfl/football.svg">
   <title>NFL Coaching Staffs - kmartini.com</title>
-  <link rel="stylesheet" href="/nfl/coaching-staffs.css?v=4">
-  <script src="/nfl/coaching-staffs.js?v=3" defer></script>
+  <link rel="stylesheet" href="/nfl/coaching-staffs.css?v=5">
+  <script src="/nfl/coaching-staffs.js?v=5" defer></script>
 </head>
 <body>
   <main>
@@ -22,234 +22,265 @@
     <form id="controls" aria-label="Filter and sort coaching staffs" hidden>
       <label>Find a team or coach<input id="search" type="search" placeholder="e.g. Vikings or Brian Flores" autocomplete="off"></label>
       <label>Division<select id="division"><option value="">All divisions</option><option>AFC East</option><option>AFC North</option><option>AFC South</option><option>AFC West</option><option>NFC East</option><option>NFC North</option><option>NFC South</option><option>NFC West</option></select></label>
-      <label>Sort by<select id="sort"><option value="division">Division, then team</option><option value="team:asc">Team: A–Z</option><option value="team:desc">Team: Z–A</option><option value="year0:asc">Head coach: earliest start</option><option value="year0:desc">Head coach: latest start</option><option value="year1:asc">Offense: earliest start</option><option value="year1:desc">Offense: latest start</option><option value="year2:asc">Defense: earliest start</option><option value="year2:desc">Defense: latest start</option><option value="year3:asc">Special teams: earliest start</option><option value="year3:desc">Special teams: latest start</option></select></label>
+      <label>Sort by<select id="sort"><option value="division:asc">Division: A–Z</option><option value="division:desc">Division: Z–A</option><option value="team:asc">Team: A–Z</option><option value="team:desc">Team: Z–A</option><option value="year0:asc">Head coach: earliest start</option><option value="year0:desc">Head coach: latest start</option><option value="year1:asc">Offense: earliest start</option><option value="year1:desc">Offense: latest start</option><option value="year2:asc">Defense: earliest start</option><option value="year2:desc">Defense: latest start</option><option value="year3:asc">Special teams: earliest start</option><option value="year3:desc">Special teams: latest start</option></select></label>
     </form>
     <p id="count" class="count" role="status">32 teams</p>
     <div class="table-wrap">
       <table aria-label="2026 NFL head coaches and coordinators" aria-describedby="year-note">
-        <colgroup span="1"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
-        <thead><tr class="role-head"><th scope="col" rowspan="2" class="team-head"><button type="button" data-sort="team" disabled>Team<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year0" aria-label="Head coach, sort by start year" disabled>Head coach<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year1" aria-label="Offensive coordinator, sort by start year" disabled>Offensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year2" aria-label="Defensive coordinator, sort by start year" disabled>Defensive coordinator<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year3" aria-label="Special teams coordinator, sort by start year" disabled>Special teams coordinator<span aria-hidden="true" class="arrow"></span></button></th></tr>
-          <tr class="column-labels"><th scope="col" class="role-start">Coach</th><th scope="col" class="year-label">HC year</th><th scope="col" class="role-start">Coach</th><th scope="col" class="year-label">OC year</th><th scope="col" class="role-start">Coach</th><th scope="col" class="year-label">DC year</th><th scope="col" class="role-start">Coach</th><th scope="col" class="year-label">ST year</th></tr></thead>
+        <colgroup span="2"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup><colgroup><col><col class="year-col"></colgroup>
+        <thead><tr class="role-head"><th scope="col" class="team-head"><button type="button" data-sort="team" disabled>Team<span aria-hidden="true" class="arrow"></span></button></th><th scope="col" class="division-head"><button type="button" data-sort="division" disabled>Division<span aria-hidden="true" class="arrow"></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year0" aria-label="Head coach, sort by start year" disabled><span class="role-title">Head coach<span aria-hidden="true" class="arrow"></span></span><span class="role-sublabels" aria-hidden="true"><span>Coach</span><span>HC year</span></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year1" aria-label="Offensive coordinator, sort by start year" disabled><span class="role-title">Offensive coordinator<span aria-hidden="true" class="arrow"></span></span><span class="role-sublabels" aria-hidden="true"><span>Coach</span><span>OC year</span></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year2" aria-label="Defensive coordinator, sort by start year" disabled><span class="role-title">Defensive coordinator<span aria-hidden="true" class="arrow"></span></span><span class="role-sublabels" aria-hidden="true"><span>Coach</span><span>DC year</span></span></button></th><th scope="colgroup" colspan="2" class="role-head-cell"><button type="button" data-sort="year3" aria-label="Special teams coordinator, sort by start year" disabled><span class="role-title">Special teams coordinator<span aria-hidden="true" class="arrow"></span></span><span class="role-sublabels" aria-hidden="true"><span>Coach</span><span>ST year</span></span></button></th></tr></thead>
         <tbody id="teams">
           <tr data-division="AFC East" data-team="Buffalo Bills" style="--team-color:#00338d">
-            <th scope="row"><span class="club">Buffalo Bills</span><span class="division">AFC East · <a href="https://www.buffalobills.com/team/coaches-roster/" aria-label="Buffalo Bills official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Buffalo Bills</span><span class="division"><span class="mobile-division">AFC East · </span><a href="https://www.buffalobills.com/team/coaches-roster/" aria-label="Buffalo Bills official staff">Team source</a></span></th>
+            <td class="division-cell">AFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Joe Brady</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Pete Carmichael</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jim Leonhard</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Jeff Rodgers</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC East" data-team="Miami Dolphins" style="--team-color:#008e97">
-            <th scope="row"><span class="club">Miami Dolphins</span><span class="division">AFC East · <a href="https://www.miamidolphins.com/team/coaches-roster/" aria-label="Miami Dolphins official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Miami Dolphins</span><span class="division"><span class="mobile-division">AFC East · </span><a href="https://www.miamidolphins.com/team/coaches-roster/" aria-label="Miami Dolphins official staff">Team source</a></span></th>
+            <td class="division-cell">AFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Jeff Hafley</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Bobby Slowik</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Sean Duggan</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Tabor</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC East" data-team="New England Patriots" style="--team-color:#002244">
-            <th scope="row"><span class="club">New England Patriots</span><span class="division">AFC East · <a href="https://www.patriots.com/team/coaches-roster/" aria-label="New England Patriots official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">New England Patriots</span><span class="division"><span class="mobile-division">AFC East · </span><a href="https://www.patriots.com/team/coaches-roster/" aria-label="New England Patriots official staff">Team source</a></span></th>
+            <td class="division-cell">AFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Mike Vrabel</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Josh McDaniels</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Zak Kuhr</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Jeremy Springer</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
           </tr>
           <tr data-division="AFC East" data-team="New York Jets" style="--team-color:#125740">
-            <th scope="row"><span class="club">New York Jets</span><span class="division">AFC East · <a href="https://www.newyorkjets.com/team/coaches-roster/" aria-label="New York Jets official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">New York Jets</span><span class="division"><span class="mobile-division">AFC East · </span><a href="https://www.newyorkjets.com/team/coaches-roster/" aria-label="New York Jets official staff">Team source</a></span></th>
+            <td class="division-cell">AFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Aaron Glenn</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Frank Reich</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brian Duker</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Banjo</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="AFC North" data-team="Baltimore Ravens" style="--team-color:#241773">
-            <th scope="row"><span class="club">Baltimore Ravens</span><span class="division">AFC North · <a href="https://www.baltimoreravens.com/team/coaches-roster/" aria-label="Baltimore Ravens official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Baltimore Ravens</span><span class="division"><span class="mobile-division">AFC North · </span><a href="https://www.baltimoreravens.com/team/coaches-roster/" aria-label="Baltimore Ravens official staff">Team source</a></span></th>
+            <td class="division-cell">AFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Jesse Minter</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Declan Doyle</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Anthony Weaver</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Anthony Levine Sr.</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC North" data-team="Cincinnati Bengals" style="--team-color:#e65116">
-            <th scope="row"><span class="club">Cincinnati Bengals</span><span class="division">AFC North · <a href="https://www.bengals.com/team/coaches-roster/" aria-label="Cincinnati Bengals official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Cincinnati Bengals</span><span class="division"><span class="mobile-division">AFC North · </span><a href="https://www.bengals.com/team/coaches-roster/" aria-label="Cincinnati Bengals official staff">Team source</a></span></th>
+            <td class="division-cell">AFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Zac Taylor</span></td><td class="year-cell" data-year="2019" data-label="Year">2019</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Dan Pitcher</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Al Golden</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Darrin Simmons</span></td><td class="year-cell" data-year="2013" data-label="Year">2013</td>
           </tr>
           <tr data-division="AFC North" data-team="Cleveland Browns" style="--team-color:#c34a00">
-            <th scope="row"><span class="club">Cleveland Browns</span><span class="division">AFC North · <a href="https://www.clevelandbrowns.com/team/coaches-roster/" aria-label="Cleveland Browns official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Cleveland Browns</span><span class="division"><span class="mobile-division">AFC North · </span><a href="https://www.clevelandbrowns.com/team/coaches-roster/" aria-label="Cleveland Browns official staff">Team source</a></span></th>
+            <td class="division-cell">AFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Todd Monken</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Travis Switzer</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Mike Rutenberg</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Byron Storer</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC North" data-team="Pittsburgh Steelers" style="--team-color:#956d00">
-            <th scope="row"><span class="club">Pittsburgh Steelers</span><span class="division">AFC North · <a href="https://www.steelers.com/team/coaches-roster/" aria-label="Pittsburgh Steelers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Pittsburgh Steelers</span><span class="division"><span class="mobile-division">AFC North · </span><a href="https://www.steelers.com/team/coaches-roster/" aria-label="Pittsburgh Steelers official staff">Team source</a></span></th>
+            <td class="division-cell">AFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Mike McCarthy</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Angelichio</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Patrick Graham</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Danny Crossman</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC South" data-team="Houston Texans" style="--team-color:#a71930">
-            <th scope="row"><span class="club">Houston Texans</span><span class="division">AFC South · <a href="https://www.houstontexans.com/team/coaches-roster/" aria-label="Houston Texans official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Houston Texans</span><span class="division"><span class="mobile-division">AFC South · </span><a href="https://www.houstontexans.com/team/coaches-roster/" aria-label="Houston Texans official staff">Team source</a></span></th>
+            <td class="division-cell">AFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">DeMeco Ryans</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Nick Caley</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Matt Burke</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Frank Ross</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
           </tr>
           <tr data-division="AFC South" data-team="Indianapolis Colts" style="--team-color:#002c5f">
-            <th scope="row"><span class="club">Indianapolis Colts</span><span class="division">AFC South · <a href="https://www.colts.com/team/coaches-roster/" aria-label="Indianapolis Colts official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Indianapolis Colts</span><span class="division"><span class="mobile-division">AFC South · </span><a href="https://www.colts.com/team/coaches-roster/" aria-label="Indianapolis Colts official staff">Team source</a></span></th>
+            <td class="division-cell">AFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Shane Steichen</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Jim Bob Cooter</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Lou Anarumo</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Brian Mason</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
           </tr>
           <tr data-division="AFC South" data-team="Jacksonville Jaguars" style="--team-color:#006778">
-            <th scope="row"><span class="club">Jacksonville Jaguars</span><span class="division">AFC South · <a href="https://www.jaguars.com/team/coaches-roster/" aria-label="Jacksonville Jaguars official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Jacksonville Jaguars</span><span class="division"><span class="mobile-division">AFC South · </span><a href="https://www.jaguars.com/team/coaches-roster/" aria-label="Jacksonville Jaguars official staff">Team source</a></span></th>
+            <td class="division-cell">AFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Liam Coen</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Grant Udinski</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Anthony Campanile</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Heath Farwell</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
           </tr>
           <tr data-division="AFC South" data-team="Tennessee Titans" style="--team-color:#326ea0">
-            <th scope="row"><span class="club">Tennessee Titans</span><span class="division">AFC South · <a href="https://www.tennesseetitans.com/team/coaches-roster/" aria-label="Tennessee Titans official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Tennessee Titans</span><span class="division"><span class="mobile-division">AFC South · </span><a href="https://www.tennesseetitans.com/team/coaches-roster/" aria-label="Tennessee Titans official staff">Team source</a></span></th>
+            <td class="division-cell">AFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Robert Saleh</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Daboll</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Gus Bradley</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">John Fassel</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="AFC West" data-team="Denver Broncos" style="--team-color:#c9470a">
-            <th scope="row"><span class="club">Denver Broncos</span><span class="division">AFC West · <a href="https://www.denverbroncos.com/team/coaches-roster/" aria-label="Denver Broncos official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Denver Broncos</span><span class="division"><span class="mobile-division">AFC West · </span><a href="https://www.denverbroncos.com/team/coaches-roster/" aria-label="Denver Broncos official staff">Team source</a></span></th>
+            <td class="division-cell">AFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Sean Payton</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Davis Webb</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Vance Joseph</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Darren Rizzi</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="AFC West" data-team="Kansas City Chiefs" style="--team-color:#e31837">
-            <th scope="row"><span class="club">Kansas City Chiefs</span><span class="division">AFC West · <a href="https://www.chiefs.com/team/coaches-roster/" aria-label="Kansas City Chiefs official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Kansas City Chiefs</span><span class="division"><span class="mobile-division">AFC West · </span><a href="https://www.chiefs.com/team/coaches-roster/" aria-label="Kansas City Chiefs official staff">Team source</a></span></th>
+            <td class="division-cell">AFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Andy Reid</span></td><td class="year-cell" data-year="2013" data-label="Year">2013</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Eric Bieniemy</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Steve Spagnuolo</span></td><td class="year-cell" data-year="2019" data-label="Year">2019</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Dave Toub</span></td><td class="year-cell" data-year="2013" data-label="Year">2013</td>
           </tr>
           <tr data-division="AFC West" data-team="Las Vegas Raiders" style="--team-color:#40454a">
-            <th scope="row"><span class="club">Las Vegas Raiders</span><span class="division">AFC West · <a href="https://www.raiders.com/team/coaches-roster/" aria-label="Las Vegas Raiders official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Las Vegas Raiders</span><span class="division"><span class="mobile-division">AFC West · </span><a href="https://www.raiders.com/team/coaches-roster/" aria-label="Las Vegas Raiders official staff">Team source</a></span></th>
+            <td class="division-cell">AFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Klint Kubiak</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Andrew Janocko</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Rob Leonard</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Joe DeCamillis</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="AFC West" data-team="Los Angeles Chargers" style="--team-color:#007fbd">
-            <th scope="row"><span class="club">Los Angeles Chargers</span><span class="division">AFC West · <a href="https://www.chargers.com/team/coaches-roster/" aria-label="Los Angeles Chargers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Los Angeles Chargers</span><span class="division"><span class="mobile-division">AFC West · </span><a href="https://www.chargers.com/team/coaches-roster/" aria-label="Los Angeles Chargers official staff">Team source</a></span></th>
+            <td class="division-cell">AFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Jim Harbaugh</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Shane Day</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Chris O'Leary</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Ryan Ficken</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
           </tr>
           <tr data-division="NFC East" data-team="Dallas Cowboys" style="--team-color:#003594">
-            <th scope="row"><span class="club">Dallas Cowboys</span><span class="division">NFC East · <a href="https://www.dallascowboys.com/team/coaches-roster/" aria-label="Dallas Cowboys official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Dallas Cowboys</span><span class="division"><span class="mobile-division">NFC East · </span><a href="https://www.dallascowboys.com/team/coaches-roster/" aria-label="Dallas Cowboys official staff">Team source</a></span></th>
+            <td class="division-cell">NFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Brian Schottenheimer</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Klayton Adams</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Christian Parker</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Nick Sorensen</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="NFC East" data-team="New York Giants" style="--team-color:#0b2265">
-            <th scope="row"><span class="club">New York Giants</span><span class="division">NFC East · <a href="https://www.giants.com/team/coaches-roster/" aria-label="New York Giants official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">New York Giants</span><span class="division"><span class="mobile-division">NFC East · </span><a href="https://www.giants.com/team/coaches-roster/" aria-label="New York Giants official staff">Team source</a></span></th>
+            <td class="division-cell">NFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">John Harbaugh</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Matt Nagy</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Dennard Wilson</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Chris Horton</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC East" data-team="Philadelphia Eagles" style="--team-color:#004c54">
-            <th scope="row"><span class="club">Philadelphia Eagles</span><span class="division">NFC East · <a href="https://www.philadelphiaeagles.com/team/coaches-roster/" aria-label="Philadelphia Eagles official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Philadelphia Eagles</span><span class="division"><span class="mobile-division">NFC East · </span><a href="https://www.philadelphiaeagles.com/team/coaches-roster/" aria-label="Philadelphia Eagles official staff">Team source</a></span></th>
+            <td class="division-cell">NFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Nick Sirianni</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Sean Mannion</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Vic Fangio</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Michael Clay</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
           </tr>
           <tr data-division="NFC East" data-team="Washington Commanders" style="--team-color:#773141">
-            <th scope="row"><span class="club">Washington Commanders</span><span class="division">NFC East · <a href="https://www.commanders.com/team/coaches-roster/" aria-label="Washington Commanders official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Washington Commanders</span><span class="division"><span class="mobile-division">NFC East · </span><a href="https://www.commanders.com/team/coaches-roster/" aria-label="Washington Commanders official staff">Team source</a></span></th>
+            <td class="division-cell">NFC East</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Dan Quinn</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">David Blough</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Daronte Jones</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Larry Izzo</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
           </tr>
           <tr data-division="NFC North" data-team="Chicago Bears" style="--team-color:#c83803">
-            <th scope="row"><span class="club">Chicago Bears</span><span class="division">NFC North · <a href="https://www.chicagobears.com/team/coaches/" aria-label="Chicago Bears official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Chicago Bears</span><span class="division"><span class="mobile-division">NFC North · </span><a href="https://www.chicagobears.com/team/coaches/" aria-label="Chicago Bears official staff">Team source</a></span></th>
+            <td class="division-cell">NFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Ben Johnson</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Press Taylor</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Dennis Allen</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Richard Hightower</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
           </tr>
           <tr data-division="NFC North" data-team="Detroit Lions" style="--team-color:#0076b6">
-            <th scope="row"><span class="club">Detroit Lions</span><span class="division">NFC North · <a href="https://www.detroitlions.com/team/coaches-roster/" aria-label="Detroit Lions official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Detroit Lions</span><span class="division"><span class="mobile-division">NFC North · </span><a href="https://www.detroitlions.com/team/coaches-roster/" aria-label="Detroit Lions official staff">Team source</a></span></th>
+            <td class="division-cell">NFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Dan Campbell</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Drew Petzing</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Kelvin Sheppard</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Dave Fipp</span></td><td class="year-cell" data-year="2021" data-label="Year">2021</td>
           </tr>
           <tr data-division="NFC North" data-team="Green Bay Packers" style="--team-color:#274e13">
-            <th scope="row"><span class="club">Green Bay Packers</span><span class="division">NFC North · <a href="https://www.packers.com/team/coaches-roster/" aria-label="Green Bay Packers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Green Bay Packers</span><span class="division"><span class="mobile-division">NFC North · </span><a href="https://www.packers.com/team/coaches-roster/" aria-label="Green Bay Packers official staff">Team source</a></span></th>
+            <td class="division-cell">NFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Matt LaFleur</span></td><td class="year-cell" data-year="2019" data-label="Year">2019</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Adam Stenavich</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jonathan Gannon</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Cam Achord</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC North" data-team="Minnesota Vikings" style="--team-color:#4f2683">
-            <th scope="row"><span class="club">Minnesota Vikings</span><span class="division">NFC North · <a href="https://www.vikings.com/team/coaches-roster/" aria-label="Minnesota Vikings official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Minnesota Vikings</span><span class="division"><span class="mobile-division">NFC North · </span><a href="https://www.vikings.com/team/coaches-roster/" aria-label="Minnesota Vikings official staff">Team source</a></span></th>
+            <td class="division-cell">NFC North</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Kevin O'Connell</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Wes Phillips</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brian Flores</span></td><td class="year-cell" data-year="2023" data-label="Year">2023</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Matt Daniels</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
           </tr>
           <tr data-division="NFC South" data-team="Atlanta Falcons" style="--team-color:#a71930">
-            <th scope="row"><span class="club">Atlanta Falcons</span><span class="division">NFC South · <a href="https://www.atlantafalcons.com/team/coaches-roster/" aria-label="Atlanta Falcons official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Atlanta Falcons</span><span class="division"><span class="mobile-division">NFC South · </span><a href="https://www.atlantafalcons.com/team/coaches-roster/" aria-label="Atlanta Falcons official staff">Team source</a></span></th>
+            <td class="division-cell">NFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Kevin Stefanski</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Tommy Rees</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Jeff Ulbrich</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Craig Aukerman</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC South" data-team="Carolina Panthers" style="--team-color:#0085ca">
-            <th scope="row"><span class="club">Carolina Panthers</span><span class="division">NFC South · <a href="https://www.panthers.com/team/coaches-roster/" aria-label="Carolina Panthers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Carolina Panthers</span><span class="division"><span class="mobile-division">NFC South · </span><a href="https://www.panthers.com/team/coaches-roster/" aria-label="Carolina Panthers official staff">Team source</a></span></th>
+            <td class="division-cell">NFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Dave Canales</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Brad Idzik</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Todd Wash</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Tracy Smith</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
           </tr>
           <tr data-division="NFC South" data-team="New Orleans Saints" style="--team-color:#847044">
-            <th scope="row"><span class="club">New Orleans Saints</span><span class="division">NFC South · <a href="https://www.neworleanssaints.com/team/coaches-roster/" aria-label="New Orleans Saints official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">New Orleans Saints</span><span class="division"><span class="mobile-division">NFC South · </span><a href="https://www.neworleanssaints.com/team/coaches-roster/" aria-label="New Orleans Saints official staff">Team source</a></span></th>
+            <td class="division-cell">NFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Kellen Moore</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Doug Nussmeier</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Brandon Staley</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Phil Galiano</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="NFC South" data-team="Tampa Bay Buccaneers" style="--team-color:#d12a21">
-            <th scope="row"><span class="club">Tampa Bay Buccaneers</span><span class="division">NFC South · <a href="https://www.buccaneers.com/team/coaches-roster/" aria-label="Tampa Bay Buccaneers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Tampa Bay Buccaneers</span><span class="division"><span class="mobile-division">NFC South · </span><a href="https://www.buccaneers.com/team/coaches-roster/" aria-label="Tampa Bay Buccaneers official staff">Team source</a></span></th>
+            <td class="division-cell">NFC South</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Todd Bowles</span></td><td class="year-cell" data-year="2022" data-label="Year">2022</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Zac Robinson</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Todd Bowles</span> <span class="role-note">No separate DC</span></td><td class="year-cell" data-year="" data-label="Year"><span aria-label="Not applicable">—</span></td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Danny Smith</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC West" data-team="Arizona Cardinals" style="--team-color:#97233f">
-            <th scope="row"><span class="club">Arizona Cardinals</span><span class="division">NFC West · <a href="https://www.azcardinals.com/team/coaches-roster/" aria-label="Arizona Cardinals official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Arizona Cardinals</span><span class="division"><span class="mobile-division">NFC West · </span><a href="https://www.azcardinals.com/team/coaches-roster/" aria-label="Arizona Cardinals official staff">Team source</a></span></th>
+            <td class="division-cell">NFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Mike LaFleur</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Nathaniel Hackett</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Teryl Austin</span> <span class="tag">Interim</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Michael Ghobrial</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC West" data-team="Los Angeles Rams" style="--team-color:#003594">
-            <th scope="row"><span class="club">Los Angeles Rams</span><span class="division">NFC West · <a href="https://www.therams.com/team/coaches-roster/" aria-label="Los Angeles Rams official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Los Angeles Rams</span><span class="division"><span class="mobile-division">NFC West · </span><a href="https://www.therams.com/team/coaches-roster/" aria-label="Los Angeles Rams official staff">Team source</a></span></th>
+            <td class="division-cell">NFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Sean McVay</span></td><td class="year-cell" data-year="2017" data-label="Year">2017</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Nate Scheelhaase</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Chris Shula</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Bubba Ventrone</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
           </tr>
           <tr data-division="NFC West" data-team="San Francisco 49ers" style="--team-color:#aa0000">
-            <th scope="row"><span class="club">San Francisco 49ers</span><span class="division">NFC West · <a href="https://www.49ers.com/team/coaches-roster/" aria-label="San Francisco 49ers official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">San Francisco 49ers</span><span class="division"><span class="mobile-division">NFC West · </span><a href="https://www.49ers.com/team/coaches-roster/" aria-label="San Francisco 49ers official staff">Team source</a></span></th>
+            <td class="division-cell">NFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Kyle Shanahan</span></td><td class="year-cell" data-year="2017" data-label="Year">2017</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Klay Kubiak</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Raheem Morris</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Special teams"><span class="coach">Brant Boyer</span></td><td class="year-cell" data-year="2025" data-label="Year">2025</td>
           </tr>
           <tr data-division="NFC West" data-team="Seattle Seahawks" style="--team-color:#0b5575">
-            <th scope="row"><span class="club">Seattle Seahawks</span><span class="division">NFC West · <a href="https://www.seahawks.com/team/coaches-roster/" aria-label="Seattle Seahawks official staff">Team source</a></span></th>
+            <th scope="row"><span class="club">Seattle Seahawks</span><span class="division"><span class="mobile-division">NFC West · </span><a href="https://www.seahawks.com/team/coaches-roster/" aria-label="Seattle Seahawks official staff">Team source</a></span></th>
+            <td class="division-cell">NFC West</td>
             <td class="coach-cell" data-label="Head coach"><span class="coach">Mike Macdonald</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>
             <td class="coach-cell" data-label="Offense"><span class="coach">Brian Fleury</span></td><td class="year-cell" data-year="2026" data-label="Year">2026</td>
             <td class="coach-cell" data-label="Defense"><span class="coach">Aden Durde</span></td><td class="year-cell" data-year="2024" data-label="Year">2024</td>

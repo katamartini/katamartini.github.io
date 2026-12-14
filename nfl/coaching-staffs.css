@@ -62,16 +62,27 @@ li + li { margin-top:5px; }
   tbody td::before { content:attr(data-label); display:block; text-transform:uppercase; font-size:.66rem; font-weight:700; letter-spacing:.05em; color:var(--muted); }
 }
 
-/* Repeat the same visual grouping in the header and in every team row. */
-.role-head-cell, .column-labels .role-start, tbody .coach-cell { border-left:2px solid #c3cfc5; }
+
+:root { --year-width: 71px; }
+.year-col { width:var(--year-width); }
+.role-head-cell, tbody .coach-cell { border-left:2px solid #c3cfc5; }
 .role-head-cell:nth-child(even) { background:#294d3e; }
 .role-head-cell:nth-child(odd) { background:#214237; }
-.team-head { vertical-align:middle; }
-.column-labels th { padding:5px 9px; background:#e5ede6; color:#385447; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
-.column-labels .year-label { background:#d7e5da; text-align:right; }
+thead .role-head-cell button { display:grid; grid-template-rows:minmax(42px,auto) auto; gap:0; padding:0; }
+.role-title { display:flex; justify-content:space-between; align-items:center; gap:5px; padding:7px 9px; }
+.role-sublabels { display:grid; grid-template-columns:minmax(0,1fr) var(--year-width); background:#e5ede6; color:#385447; font-size:.71rem; text-transform:uppercase; letter-spacing:.03em; white-space:nowrap; }
+.role-sublabels span { padding:5px 8px; }
+.role-sublabels span + span { background:#d7e5da; text-align:right; }
+.role-head-cell button:enabled:hover .role-sublabels, .role-head-cell[aria-sort] .role-sublabels { background:#d8e8dc; }
+.role-head-cell button:enabled:hover .role-sublabels span + span, .role-head-cell[aria-sort] .role-sublabels span + span { background:#c8dece; }
+.team-head, .division-head { vertical-align:middle; }
+.division-cell { color:var(--muted); white-space:nowrap; }
+.mobile-division { display:none; }
 tbody .year-cell { background:#eaf1eb; text-align:right; font-weight:700; }
 tbody tr:nth-child(even) .year-cell { background:#e1ebe3; }
 @media(max-width:850px) {
+  tbody .division-cell { display:none; }
+  .mobile-division { display:inline; }
   tbody .coach-cell { border-left:0; }
   tbody .coach-cell, tbody .year-cell { border-top:1px solid #e4eae4; }
   tbody .year-cell { text-align:left; }

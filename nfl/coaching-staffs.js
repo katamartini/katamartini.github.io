@@ -12,7 +12,7 @@
   const rows = Array.from(teams.rows, row => {
     const keys = {team: row.dataset.team};
     for (let i = 0; i < 4; i++) {
-      keys['year' + i] = Number(row.cells[2 + 2 * i].dataset.year) || null;
+      keys['year' + i] = Number(row.cells[3 + 2 * i].dataset.year) || null;
     }
     return {row, keys, division: row.dataset.division, haystack: clean(row.textContent)};
   });
@@ -21,7 +21,7 @@
     const [key, direction] = sort.value.split(':');
     const byTeam = (a, b) => compare(a.keys.team, b.keys.team);
     const ordered = [...rows].sort((a, b) => {
-      if (key === 'division') return compare(a.division, b.division) || byTeam(a, b);
+      if (key === 'division') return compare(a.division, b.division) * (direction === 'desc' ? -1 : 1) || byTeam(a, b);
       const av = a.keys[key], bv = b.keys[key];
       if (av == null || bv == null) return Number(av == null) - Number(bv == null) || byTeam(a, b);
       const delta = typeof av === 'number' ? av - bv : compare(av, bv);
