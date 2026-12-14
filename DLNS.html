@@ -1106,7 +1106,7 @@ seenRosters.set(k,{
 team:d.team,week:d.week})}
 root.innerHTML=html||'<div class="muted">No roster changes found.</div>'}
 function validationTab(){
-return'<section id="tab-validation" class="tab-panel hidden"><section class="card"><div class="in"><div class="bar"><div><div class="title">Data validation</div><div class="muted">Flags duplicate heroes, player-count issues, and Challenger winner to Finals roster mismatches.</div></div><div class="pill"><span id="validationCount">0</span> issue(s)</div></div><div id="validationResults" class="table"></div></div></section></section>'}
+return'<section id="tab-validation" class="tab-panel hidden"><section class="card"><div class="in"><div class="bar"><div><div class="title">Data validation</div><div class="muted">Flags duplicate heroes, missing or repeated players, and Challenger-to-Finals roster mismatches. Confirmed substitutions are listed separately and do not count as issues.</div></div><div class="pill"><span id="validationCount">0</span> issue(s)</div></div><div id="validationResults" class="table"></div></div></section></section>'}
 function renderValidation(drafts){
 const issues=[],byMatch=new Map();
 for(const r of records){
@@ -1128,18 +1128,34 @@ pickPlayers.forEach(p=>pc.set(p,(pc.get(p)||0)+1));
 const dups=[...pc.entries()].filter(x=>x[1]>1).map(x=>x[0]+' x'+x[1]);
 if(players.length!==12)issues.push({
 type:'Player count',match:id,detail:players.length+' unique player(s), expected 12'+(dups.length?'; duplicate player(s): '+dups.join(', '):'')})}
-const byWR=new Map();
-drafts.forEach(d=>{
-const k=(d.week||'')+'||'+(d.region||'');if(!byWR.has(k))byWR.set(k,[]);byWR.get(k).push(d)});
-for(const [k,ds]of byWR){
-const chall=ds.filter(d=>/chall/i.test(d.round||'')),finals=ds.filter(d=>/final/i.test(d.round||''));
-chall.filter(d=>d.result==='Win').forEach(c=>{
-const ck=keyOf(c.players),ok=finals.some(f=>keyOf(f.players)===ck);if(!ok)issues.push({
-type:'Challenger to Finals',match:c.matchID,detail:'Winning roster for '+c.team+' not found together in Finals'})})}
+const notes=[],byWR=new Map(),verified=new Map([
+['38-NA-C-1',{team:'Melee Creeps',out:'Ranger',in:'Saiah'}],
+['48-NA-C-1',{team:'Melee Creeps',out:'Braeden',in:'snakes'}]
+]),norm=x=>String(x||'').trim().toLowerCase(),names=d=>new Set((d.players||[]).map(norm).filter(Boolean)),equal=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
+for(const d of drafts){
+const k=d.week+'||'+d.region;if(!byWR.has(k))byWR.set(k,[]);byWR.get(k).push(d)}
+for(const ds of byWR.values()){
+const finals=ds.filter(d=>/final/i.test(d.round||''));
+for(const c of ds.filter(d=>/chall/i.test(d.round||'')&&d.result==='Win')){
+const roster=names(c);
+if(roster.size!==6||!finals.length)continue;
+const sameTeam=finals.filter(f=>norm(f.team)===norm(c.team));
+const complete=sameTeam.map(names).filter(r=>r.size===6);
+if(sameTeam.length&&!complete.length)continue;
+const sub=verified.get(c.matchID),out=norm(sub?.out),incoming=norm(sub?.in);
+if(sub&&norm(c.team)===norm(sub.team)&&roster.has(out)&&!roster.has(incoming)&&complete.length){
+const expected=new Set(roster);expected.delete(out);expected.add(incoming);
+if(complete.some(r=>equal(expected,r))&&complete.every(r=>equal(expected,r)||equal(roster,r))){
+notes.push({type:'Verified substitution',match:c.matchID,detail:c.team+': '+sub.out+' → '+sub.in+' for Finals'});continue;
+}}
+if(complete.some(r=>equal(roster,r)))continue;
+issues.push({type:'Challenger to Finals',match:c.matchID,detail:'Winning roster for '+c.team+' not found together in Finals'});
+}}
 if($('validationCount'))$('validationCount').textContent=num(issues.length);
 const root=$('validationResults');
 if(!root)return;
-root.innerHTML=issues.length?'<div class="head match"><div>Type</div><div>Match</div><div>Detail</div><div></div><div></div><div></div></div>'+issues.map(x=>'<a class="r match validationFlag" href="#draftsim" data-validation-match="'+esc(x.match)+'" title="Load '+esc(x.match)+' in Draft Simulator"><div><b>'+esc(x.type)+'</b></div><div>'+esc(x.match)+'</div><div>'+esc(x.detail)+'</div><div></div><div></div><div></div></a>').join(''):'<div class="r"><div class="muted">No validation issues found.</div></div>';
+const displayed=[...issues,...notes];
+root.innerHTML=displayed.length?'<div class="head match"><div>Type</div><div>Match</div><div>Detail</div><div></div><div></div><div></div></div>'+displayed.map(x=>'<a class="r match validationFlag" href="#draftsim" data-validation-match="'+esc(x.match)+'" title="Load '+esc(x.match)+' in Draft Simulator"><div><b>'+esc(x.type)+'</b></div><div>'+esc(x.match)+'</div><div>'+esc(x.detail)+'</div><div></div><div></div><div></div></a>').join(''):'<div class="r"><div class="muted">No validation issues found.</div></div>';
 root.querySelectorAll('[data-validation-match]').forEach(link=>link.onclick=event=>{
 event.preventDefault();
 if(!window.DLNSMatchEntry?.loadMatch(link.dataset.validationMatch))return;

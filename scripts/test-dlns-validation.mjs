@@ -62,7 +62,15 @@ const validation = createContext({
   window:{DLNSMatchEntry:{loadMatch:id=>{ loaded.push(id); return allowLoad; }}}
 });
 new Script(html.slice(html.indexOf('function renderValidation('),html.indexOf('function renderRosterMoves('))).runInContext(validation);
-validation.renderValidation([{week:44,region:'NA',round:'Challenger',result:'Win',matchID:ids[2],team:'Alpha & Team',players:['Winner']}]);
+const sameFive = ['A','B','C','D','E'];
+const draft = (week, round, team, players) => ({
+  week, region:'NA', round, team, players, result:'Win',
+  matchID:week + '-NA-' + (round==='Finals' ? 'F' : 'C') + '-1'
+});
+validation.renderValidation([
+  draft(44,'Challenger','Alpha & Team',[...sameFive,'Winner']),
+  draft(44,'Finals','Alpha & Team',[...sameFive,'Reserve'])
+]);
 assert.equal(count.textContent,'3');
 assert.equal((root.innerHTML.match(/<a class="r match validationFlag" href="#draftsim"/g) || []).length,3);
 for (const id of new Set(ids)) assert.ok(root.innerHTML.includes(`data-validation-match="${id}" title="Load ${id} in Draft Simulator"`));
@@ -82,4 +90,21 @@ validation.records = [];
 links = [];
 validation.renderValidation([]);
 assert.ok(root.innerHTML.includes('No validation issues found.'));
+const check = (input, issues, substitutions) => {
+  validation.renderValidation(input);
+  assert.equal(count.textContent,String(issues));
+  assert.equal((root.innerHTML.match(/Verified substitution/g)||[]).length,substitutions);
+};
+const c38 = draft(38,'Challenger','Melee Creeps',[...sameFive,'ranger']);
+const f38 = draft(38,'Finals','Melee Creeps',[...sameFive,'saiah']);
+const c48 = draft(48,'Challenger','Melee Creeps',[...sameFive,'braeden']);
+const f48 = draft(48,'Finals','Melee Creeps',[...sameFive,'snakes']);
+check([c38,f38],0,1);
+check([c48,f48],0,1);
+check([c38,f38,{...f38,players:c38.players}],0,1);
+check([{...c38,players:sameFive},f38],0,0);
+check([c38,{...f38,players:sameFive}],0,0);
+check([c38,{...f38,team:'Another club',players:c38.players}],1,0);
+check([{...c48,players:['Bird 1','Bird 2','Bird 3','Bird 4','Bird 5','Bird 6']},f48],1,0);
+check([c48,{...f48,players:[...sameFive,'Unverified']}],1,0);
 console.log('DLNS validation: all flag types link to saved drafts, player/region/revision restoration, read-only access and missing-match handling passed.');
