@@ -29,7 +29,8 @@ thead .sort-year { margin-left:auto; font-size:.75rem; opacity:.86; }
 thead .arrow::after { content:'↕'; opacity:.68; }
 thead th[aria-sort="ascending"] .arrow::after { content:'↑'; opacity:1; }
 thead th[aria-sort="descending"] .arrow::after { content:'↓'; opacity:1; }
-tbody th { border-left:4px solid var(--team-color); min-width:170px; }
+tbody th { min-width:170px; }
+tbody .division-cell { border-left:4px solid var(--team-color); }
 tbody .coach-cell { width:15.5%; }
 .year-cell { width:1%; white-space:nowrap; }
 .year-cell { color:var(--muted); font-variant-numeric:tabular-nums; }
@@ -65,16 +66,9 @@ li + li { margin-top:5px; }
 
 :root { --year-width: 71px; }
 .year-col { width:var(--year-width); }
-.role-head-cell, tbody .coach-cell { border-left:2px solid #c3cfc5; }
+.role-head-cell, .column-labels .role-start, tbody .coach-cell { border-left:2px solid #c3cfc5; }
 .role-head-cell:nth-child(even) { background:#294d3e; }
 .role-head-cell:nth-child(odd) { background:#214237; }
-thead .role-head-cell button { display:grid; grid-template-rows:minmax(42px,auto) auto; gap:0; padding:0; }
-.role-title { display:flex; justify-content:space-between; align-items:center; gap:5px; padding:7px 9px; }
-.role-sublabels { display:grid; grid-template-columns:minmax(0,1fr) var(--year-width); background:#e5ede6; color:#385447; font-size:.71rem; text-transform:uppercase; letter-spacing:.03em; white-space:nowrap; }
-.role-sublabels span { padding:5px 8px; }
-.role-sublabels span + span { background:#d7e5da; text-align:right; }
-.role-head-cell button:enabled:hover .role-sublabels, .role-head-cell[aria-sort] .role-sublabels { background:#d8e8dc; }
-.role-head-cell button:enabled:hover .role-sublabels span + span, .role-head-cell[aria-sort] .role-sublabels span + span { background:#c8dece; }
 .team-head, .division-head { vertical-align:middle; }
 .division-cell { color:var(--muted); white-space:nowrap; }
 .mobile-division { display:none; }
@@ -82,8 +76,15 @@ tbody .year-cell { background:#eaf1eb; text-align:right; font-weight:700; }
 tbody tr:nth-child(even) .year-cell { background:#e1ebe3; }
 @media(max-width:850px) {
   tbody .division-cell { display:none; }
+  tbody th { border-left:4px solid var(--team-color); }
   .mobile-division { display:inline; }
   tbody .coach-cell { border-left:0; }
   tbody .coach-cell, tbody .year-cell { border-top:1px solid #e4eae4; }
   tbody .year-cell { text-align:left; }
 }
+
+/* Real column headers share the same table tracks as the year values. */
+.column-labels th { padding:5px 13px; background:#e5ede6; color:#385447; font-size:.71rem; text-transform:uppercase; letter-spacing:.03em; white-space:nowrap; }
+.column-labels .year-label { background:#d7e5da; text-align:right; }
+.column-labels .sort-hit { cursor:pointer; }
+.column-labels .sort-hit:hover { background:#c8dece; }

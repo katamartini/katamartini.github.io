@@ -51,6 +51,13 @@
       render();
     });
   }
+  for (const label of document.querySelectorAll('thead th[data-sort-hit]')) {
+    const control = headers.find(button => button.dataset.sort === label.dataset.sortHit);
+    if (control) {
+      label.classList.add('sort-hit');
+      label.addEventListener('click', () => control.click());
+    }
+  }
   const narrow = window.matchMedia('(max-width:850px)');
   const syncFocus = () => headers.forEach(button => { button.tabIndex = narrow.matches ? -1 : 0; });
   narrow.addEventListener('change', syncFocus);
