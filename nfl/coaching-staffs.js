@@ -12,7 +12,6 @@
   const rows = Array.from(teams.rows, row => {
     const keys = {team: row.dataset.team};
     for (let i = 0; i < 4; i++) {
-      keys['name' + i] = row.cells[1 + 2 * i].querySelector('.coach').textContent;
       keys['year' + i] = Number(row.cells[2 + 2 * i].dataset.year) || null;
     }
     return {row, keys, division: row.dataset.division, haystack: clean(row.textContent)};

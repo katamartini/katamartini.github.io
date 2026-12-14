@@ -25,12 +25,13 @@ thead button { display:flex; justify-content:space-between; align-items:center; 
 thead button:disabled { opacity:1; cursor:default; }
 thead button:enabled:hover, thead th[aria-sort] button { background:#315749; }
 thead button:focus-visible { outline:2px solid #fff; outline-offset:-4px; }
+thead .sort-year { margin-left:auto; font-size:.75rem; opacity:.86; }
 thead .arrow::after { content:'↕'; opacity:.68; }
 thead th[aria-sort="ascending"] .arrow::after { content:'↑'; opacity:1; }
 thead th[aria-sort="descending"] .arrow::after { content:'↓'; opacity:1; }
 tbody th { border-left:4px solid var(--team-color); min-width:170px; }
 tbody .coach-cell { width:15.5%; }
-.year-head, .year-cell { width:1%; white-space:nowrap; }
+.year-cell { width:1%; white-space:nowrap; }
 .year-cell { color:var(--muted); font-variant-numeric:tabular-nums; }
 .role-note { display:block; color:var(--muted); font-size:.76rem; }
 tbody tr:not(:last-child) { border-bottom:1px solid var(--line); }
