@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 14,
-  "sourceHash": "7107526479829aaf12e42c54446f181203b62864c124e2585da5d6d1f1ed927c",
+  "sourceHash": "703952270dbafd55f1888b52a91f6c625aef9c0c887ae4314064460dbe00c38f",
   "careerYards": [
     0,
     26,
@@ -266,6 +266,16 @@ window.JJ23K_DATA = {
     ],
     [
       16,
+      "Travis Kelce",
+      13773,
+      1135,
+      12.1,
+      87,
+      771,
+      7
+    ],
+    [
+      17,
       "Julio Jones",
       13703,
       914,
@@ -275,24 +285,14 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      17,
+      18,
       "Mike Evans",
-      13674,
-      905,
+      13692,
+      906,
       15.1,
       112,
-      622,
-      4
-    ],
-    [
-      18,
-      "Travis Kelce",
-      13673,
-      1128,
-      12.1,
-      86,
-      671,
-      5
+      640,
+      3
     ],
     [
       19,
@@ -377,11 +377,11 @@ window.JJ23K_DATA = {
     [
       27,
       "Keenan Allen",
-      12613,
-      1112,
+      12642,
+      1115,
       11.3,
       72,
-      562,
+      591,
       6
     ],
     [
@@ -436,6 +436,16 @@ window.JJ23K_DATA = {
     ],
     [
       33,
+      "Stefon Diggs",
+      12079,
+      996,
+      12.1,
+      80,
+      575,
+      5
+    ],
+    [
+      34,
       "Derrick Mason",
       12061,
       943,
@@ -443,16 +453,6 @@ window.JJ23K_DATA = {
       66,
       null,
       null
-    ],
-    [
-      34,
-      "Stefon Diggs",
-      12031,
-      992,
-      12.1,
-      80,
-      527,
-      4
     ],
     [
       35,
@@ -946,6 +946,16 @@ window.JJ23K_DATA = {
     ],
     [
       84,
+      "DJ Moore",
+      8827,
+      652,
+      13.5,
+      46,
+      614,
+      21
+    ],
+    [
+      85,
       "Terry Glenn",
       8823,
       593,
@@ -955,7 +965,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      85,
+      86,
       "Terance Mathis",
       8809,
       689,
@@ -965,7 +975,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      86,
+      87,
       "Mark Carrier",
       8763,
       569,
@@ -975,17 +985,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      87,
+      88,
       "CeeDee Lamb",
       8757,
       671,
       13.1,
       51,
       1341,
-      32
+      31
     ],
     [
-      88,
+      89,
       "Joe Horn",
       8744,
       603,
@@ -995,17 +1005,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      89,
-      "DJ Moore",
-      8729,
-      645,
-      13.5,
-      45,
-      516,
-      16
+      90,
+      "George Kittle",
+      8732,
+      650,
+      13.4,
+      62,
+      724,
+      18
     ],
     [
-      90,
+      91,
       "John Stallworth",
       8723,
       537,
@@ -1015,7 +1025,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      91,
+      92,
       "Johnnie Morton",
       8719,
       624,
@@ -1025,23 +1035,13 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      92,
-      "George Kittle",
-      8712,
-      647,
-      13.5,
-      61,
-      704,
-      16
-    ],
-    [
       93,
       "Cooper Kupp",
-      8691,
-      709,
-      12.3,
-      63,
-      322,
+      8693,
+      710,
+      12.2,
+      64,
+      324,
       8
     ],
     [
@@ -1067,11 +1067,11 @@ window.JJ23K_DATA = {
     [
       96,
       "Zach Ertz",
-      8614,
-      828,
+      8644,
+      833,
       10.4,
       57,
-      22,
+      52,
       -4
     ],
     [
