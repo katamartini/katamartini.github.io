@@ -2,8 +2,8 @@
 window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
-  "throughWeek": 14,
-  "sourceHash": "34127708b0a9b4160e8c97402df4667e751ec743e9c6f1f83963e6a0bf51303c",
+  "throughWeek": 15,
+  "sourceHash": "1f9372f85bb14d5bb4efd83d6152ef212818db3d43d47bdba3ec6fa20892d58c",
   "careerYards": [
     0,
     26,
@@ -246,6 +246,16 @@ window.JJ23K_DATA = {
     ],
     [
       14,
+      "Mike Evans",
+      13798,
+      911,
+      15.1,
+      112,
+      746,
+      7
+    ],
+    [
+      15,
       "Anquan Boldin",
       13779,
       1076,
@@ -255,7 +265,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      15,
+      16,
       "Henry Ellard",
       13777,
       814,
@@ -265,17 +275,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      16,
+      17,
       "Travis Kelce",
       13773,
       1135,
       12.1,
       87,
       771,
-      7
+      6
     ],
     [
-      17,
+      18,
       "Julio Jones",
       13703,
       914,
@@ -283,16 +293,6 @@ window.JJ23K_DATA = {
       66,
       null,
       null
-    ],
-    [
-      18,
-      "Mike Evans",
-      13692,
-      906,
-      15.1,
-      112,
-      640,
-      3
     ],
     [
       19,
@@ -377,11 +377,11 @@ window.JJ23K_DATA = {
     [
       27,
       "Keenan Allen",
-      12642,
-      1115,
+      12655,
+      1117,
       11.3,
       72,
-      591,
+      604,
       6
     ],
     [
@@ -976,6 +976,16 @@ window.JJ23K_DATA = {
     ],
     [
       87,
+      "George Kittle",
+      8770,
+      654,
+      13.4,
+      63,
+      762,
+      21
+    ],
+    [
+      88,
       "Mark Carrier",
       8763,
       569,
@@ -985,17 +995,17 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      88,
+      89,
       "CeeDee Lamb",
       8757,
       671,
       13.1,
       51,
       1341,
-      31
+      30
     ],
     [
-      89,
+      90,
       "Joe Horn",
       8744,
       603,
@@ -1003,16 +1013,6 @@ window.JJ23K_DATA = {
       58,
       null,
       null
-    ],
-    [
-      90,
-      "George Kittle",
-      8732,
-      650,
-      13.4,
-      62,
-      724,
-      18
     ],
     [
       91,
