@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-17T13:37:13.166Z",
+  "checkedAt": "2026-12-18T13:10:12.830Z",
   "season": 2026,
-  "through": "2026-12-14",
+  "through": "2026-12-17",
   "rosterWeek": 15,
   "rosterWeeks": {
     "ARI": 15,
@@ -634,6 +634,60 @@
       }
     },
     {
+      "id": "00-0037834",
+      "espn": "4361741",
+      "name": "Brock Purdy",
+      "team": "SF",
+      "since": 2022,
+      "seasons": 5,
+      "status": "ACT",
+      "rosterWeek": 15,
+      "length": 3,
+      "start": {
+        "id": "2026_13_SF_NYG",
+        "event": "401873095",
+        "date": "2026-12-06",
+        "season": 2026,
+        "week": 13,
+        "opponent": "NYG"
+      },
+      "last": {
+        "id": "2026_15_SF_LAC",
+        "event": "401873124",
+        "date": "2026-12-17",
+        "season": 2026,
+        "week": 15,
+        "opponent": "LAC"
+      }
+    },
+    {
+      "id": "00-0036355",
+      "espn": "4038941",
+      "name": "Justin Herbert",
+      "team": "LAC",
+      "since": 2020,
+      "seasons": 7,
+      "status": "ACT",
+      "rosterWeek": 15,
+      "length": 3,
+      "start": {
+        "id": "2026_13_LAC_TB",
+        "event": "401873101",
+        "date": "2026-12-06",
+        "season": 2026,
+        "week": 13,
+        "opponent": "TB"
+      },
+      "last": {
+        "id": "2026_15_SF_LAC",
+        "event": "401873124",
+        "date": "2026-12-17",
+        "season": 2026,
+        "week": 15,
+        "opponent": "SF"
+      }
+    },
+    {
       "id": "00-0034771",
       "espn": "3116407",
       "name": "Mason Rudolph",
@@ -739,60 +793,6 @@
         "season": 2026,
         "week": 14,
         "opponent": "PHI"
-      }
-    },
-    {
-      "id": "00-0037834",
-      "espn": "4361741",
-      "name": "Brock Purdy",
-      "team": "SF",
-      "since": 2022,
-      "seasons": 5,
-      "status": "ACT",
-      "rosterWeek": 15,
-      "length": 2,
-      "start": {
-        "id": "2026_13_SF_NYG",
-        "event": "401873095",
-        "date": "2026-12-06",
-        "season": 2026,
-        "week": 13,
-        "opponent": "NYG"
-      },
-      "last": {
-        "id": "2026_14_LA_SF",
-        "event": "401873120",
-        "date": "2026-12-13",
-        "season": 2026,
-        "week": 14,
-        "opponent": "LA"
-      }
-    },
-    {
-      "id": "00-0036355",
-      "espn": "4038941",
-      "name": "Justin Herbert",
-      "team": "LAC",
-      "since": 2020,
-      "seasons": 7,
-      "status": "ACT",
-      "rosterWeek": 15,
-      "length": 2,
-      "start": {
-        "id": "2026_13_LAC_TB",
-        "event": "401873101",
-        "date": "2026-12-06",
-        "season": 2026,
-        "week": 13,
-        "opponent": "TB"
-      },
-      "last": {
-        "id": "2026_14_LAC_LV",
-        "event": "401873118",
-        "date": "2026-12-13",
-        "season": 2026,
-        "week": 14,
-        "opponent": "LV"
       }
     },
     {
@@ -1352,7 +1352,7 @@
       "team": "SF",
       "since": 2025,
       "seasons": 2,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 15
     },
     {
@@ -1732,7 +1732,7 @@
       "team": "LAC",
       "since": 2026,
       "seasons": 1,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 15
     },
     {
@@ -2021,7 +2021,7 @@
     "firstSeason": 1950,
     "lastCompleteSeason": 2025,
     "recentComplete": true,
-    "through": "2026-12-14",
+    "through": "2026-12-17",
     "sources": [
       "https://raw.githubusercontent.com/greerreNFL/nfeloqb/b88af41f71bc95e25826869fd8ceca8a80939ac6/qb_elos.csv",
       "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -4382,6 +4382,8 @@
       {"id":"PIT:2026_12_DEN_PIT:00-0034771","playerId":"00-0034771","name":"Mason Rudolph","team":"PIT","length":3,"start":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"DEN"},"last":{"id":"2026_14_PIT_JAX","date":"2026-12-14","season":2026,"week":14,"opponent":"JAX"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"SEA:2026_12_SEA_SF:00-0034869","playerId":"00-0034869","name":"Sam Darnold","team":"SEA","length":3,"start":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SF"},"last":{"id":"2026_14_NYG_SEA","date":"2026-12-13","season":2026,"week":14,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"NE:2026_12_NE_LAC:00-0038476","playerId":"00-0038476","name":"Tommy DeVito","team":"NE","length":3,"start":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"LAC"},"last":{"id":"2026_14_MIN_NE","date":"2026-12-10","season":2026,"week":14,"opponent":"MIN"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"SF:2026_13_SF_NYG:00-0037834","playerId":"00-0037834","name":"Brock Purdy","team":"SF","length":3,"start":{"id":"2026_13_SF_NYG","date":"2026-12-06","season":2026,"week":13,"opponent":"NYG"},"last":{"id":"2026_15_SF_LAC","date":"2026-12-17","season":2026,"week":15,"opponent":"LAC"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"LAC:2026_13_LAC_TB:00-0036355","playerId":"00-0036355","name":"Justin Herbert","team":"LAC","length":3,"start":{"id":"2026_13_LAC_TB","date":"2026-12-06","season":2026,"week":13,"opponent":"TB"},"last":{"id":"2026_15_SF_LAC","date":"2026-12-17","season":2026,"week":15,"opponent":"SF"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"ARI:1950-10-22_ARI_WAS:historical:franktripucka","playerId":"historical:franktripucka","name":"Frank Tripucka","team":"ARI","length":2,"start":{"id":"1950-10-22_ARI_WAS","date":"1950-10-22","season":1950,"week":null,"opponent":"WAS"},"last":{"id":"1950-10-29_NYG_ARI","date":"1950-10-29","season":1950,"week":null,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"WAS:1950-11-05_WAS_NYG:historical:sammybaugh","playerId":"historical:sammybaugh","name":"Sammy Baugh","team":"WAS","length":2,"start":{"id":"1950-11-05_WAS_NYG","date":"1950-11-05","season":1950,"week":null,"opponent":"NYG"},"last":{"id":"1950-11-12_PHI_WAS","date":"1950-11-12","season":1950,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYG:1950-11-12_ARI_NYG:historical:charlieconerly","playerId":"historical:charlieconerly","name":"Charlie Conerly","team":"NYG","length":2,"start":{"id":"1950-11-12_ARI_NYG","date":"1950-11-12","season":1950,"week":null,"opponent":"ARI"},"last":{"id":"1950-11-19_NYG_BCL","date":"1950-11-19","season":1950,"week":null,"opponent":"BCL"},"startKnown":true,"endKnown":true,"active":false},
@@ -5020,8 +5022,6 @@
       {"id":"CLE:2026_10_HOU_CLE:00-0033537","playerId":"00-0033537","name":"Deshaun Watson","team":"CLE","length":2,"start":{"id":"2026_10_HOU_CLE","date":"2026-11-15","season":2026,"week":10,"opponent":"HOU"},"last":{"id":"2026_12_LV_CLE","date":"2026-11-29","season":2026,"week":12,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"ARI:2026_11_ARI_KC:00-0026300","playerId":"00-0026300","name":"Josh Johnson","team":"ARI","length":2,"start":{"id":"2026_11_ARI_KC","date":"2026-11-22","season":2026,"week":11,"opponent":"KC"},"last":{"id":"2026_12_WAS_ARI","date":"2026-11-29","season":2026,"week":12,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"IND:2026_12_NYG_IND:00-0039164","playerId":"00-0039164","name":"Anthony Richardson","team":"IND","length":2,"start":{"id":"2026_12_NYG_IND","date":"2026-11-29","season":2026,"week":12,"opponent":"NYG"},"last":{"id":"2026_14_IND_PHI","date":"2026-12-13","season":2026,"week":14,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"SF:2026_13_SF_NYG:00-0037834","playerId":"00-0037834","name":"Brock Purdy","team":"SF","length":2,"start":{"id":"2026_13_SF_NYG","date":"2026-12-06","season":2026,"week":13,"opponent":"NYG"},"last":{"id":"2026_14_LA_SF","date":"2026-12-13","season":2026,"week":14,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"LAC:2026_13_LAC_TB:00-0036355","playerId":"00-0036355","name":"Justin Herbert","team":"LAC","length":2,"start":{"id":"2026_13_LAC_TB","date":"2026-12-06","season":2026,"week":13,"opponent":"TB"},"last":{"id":"2026_14_LAC_LV","date":"2026-12-13","season":2026,"week":14,"opponent":"LV"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"CLE:2026_13_CIN_CLE:00-0040668","playerId":"00-0040668","name":"Shedeur Sanders","team":"CLE","length":2,"start":{"id":"2026_13_CIN_CLE","date":"2026-12-06","season":2026,"week":13,"opponent":"CIN"},"last":{"id":"2026_14_ATL_CLE","date":"2026-12-13","season":2026,"week":14,"opponent":"ATL"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"NO:2026_13_GB_NO:00-0039376","playerId":"00-0039376","name":"Spencer Rattler","team":"NO","length":2,"start":{"id":"2026_13_GB_NO","date":"2026-12-06","season":2026,"week":13,"opponent":"GB"},"last":{"id":"2026_14_NO_CAR","date":"2026-12-13","season":2026,"week":14,"opponent":"CAR"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"PIT:1950-09-17_NYG_PIT:historical:joegasparella","playerId":"historical:joegasparella","name":"Joe Gasparella","team":"PIT","length":1,"start":{"id":"1950-09-17_NYG_PIT","date":"1950-09-17","season":1950,"week":null,"opponent":"NYG"},"last":{"id":"1950-09-17_NYG_PIT","date":"1950-09-17","season":1950,"week":null,"opponent":"NYG"},"startKnown":false,"endKnown":true,"active":false},
