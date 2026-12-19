@@ -1184,7 +1184,7 @@
         <div class="ranked-roster-top">
           <div>
             <h1 id="rankedUnlocksTitle">Ranked Unlocks</h1>
-            <p><a href="https://store.steampowered.com/news/app/1422450/view/680766201707627248">Valve’s Beta Season 2 rule</a>: 35 points per hero, 2 per Standard win and 1 per Standard loss.</p>
+            <p><a href="https://steamcommunity.com/app/1422450/announcements/">Valve’s Nov. 29 update</a>: 30 points per hero, 2 per Standard win and 1 per Standard loss.</p>
           </div>
           <label class="ranked-roster-filter">Show
             <select id="rankedUnlocksFilter">
@@ -1371,7 +1371,7 @@
   <script>
     const MATCHES_CSV_URL = './deadlock_matches.csv';
     const RANK_PROGRESS_CSV_URL = './rank_progression.csv';
-    const RANKED_HERO_UNLOCK_POINTS = 35;
+    const RANKED_HERO_UNLOCK_POINTS = 30;
     const DEADLOCK_VIEWS = ['heroes', 'ranked-unlocks', 'games', 'graph', 'calendar', 'records'];
 
     const DATE_INDEX = 0;
@@ -3243,7 +3243,7 @@
           <h2 class="ranked-roster-name"><img src="${escapeHtml(heroIconPath(name))}" alt="" loading="lazy" onerror="this.hidden=true">${label}</h2>
           <div class="ranked-roster-status"><strong>${ready ? 'At threshold' : `${remaining} ${remaining === 1 ? 'pt' : 'pts'} to go`}</strong><span>${wins}W · ${losses}L</span></div>
           <progress max="${RANKED_HERO_UNLOCK_POINTS}" value="${progress}" aria-label="${label} unlock progress"></progress>
-          <div class="ranked-roster-status"><span>${progress} / ${RANKED_HERO_UNLOCK_POINTS} pts</span></div>
+          <div class="ranked-roster-status"><span>${points} / ${RANKED_HERO_UNLOCK_POINTS} pts</span></div>
         </li>`;
       }).join('') : '<li>No heroes match this filter.</li>';
     }
