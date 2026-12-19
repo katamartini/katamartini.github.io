@@ -1472,6 +1472,8 @@
   <script>
     const API_ROOT = "https://api.tvmaze.com";
     const STORAGE_KEY = "kata-tv-tracker-v1";
+    const TRACKER_DB_NAME = "kata-tv-tracker";
+    const TRACKER_STORE = "watchlist";
     const GITHUB_SYNC_KEY = "kata-tv-tracker-github-sync-v1";
     const GITHUB_OWNER = "katamartini";
     const GITHUB_REPO = "katamartini.github.io";
@@ -1557,29 +1559,112 @@
       watchUrlCancel: document.querySelector("#watchUrlCancel"),
     };
 
-    function loadState() {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return;
+    let trackerDbPromise;
+    let trackerSaveQueue = Promise.resolve();
 
+    function openTrackerDb() {
+      if (!trackerDbPromise) {
+        trackerDbPromise = new Promise((resolve, reject) => {
+          const request = window.indexedDB.open(TRACKER_DB_NAME, 1);
+          let blocked = false;
+          request.onupgradeneeded = () => request.result.createObjectStore(TRACKER_STORE);
+          request.onsuccess = () => {
+            const db = request.result;
+            if (blocked) {
+              db.close();
+              return;
+            }
+            db.onversionchange = () => {
+              db.close();
+              trackerDbPromise = null;
+            };
+            resolve(db);
+          };
+          request.onerror = () => reject(request.error);
+          request.onblocked = () => {
+            blocked = true;
+            reject(new Error("TV tracker database is blocked by another tab."));
+          };
+        }).catch((error) => {
+          trackerDbPromise = null;
+          throw error;
+        });
+      }
+      return trackerDbPromise;
+    }
+
+    async function readTrackerSnapshot() {
+      const db = await openTrackerDb();
+      return new Promise((resolve, reject) => {
+        const request = db.transaction(TRACKER_STORE).objectStore(TRACKER_STORE).get(STORAGE_KEY);
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+    }
+
+    function parseLocalSnapshot(raw) {
+      if (!raw) return null;
+      const payload = JSON.parse(raw);
+      if (!Array.isArray(payload?.shows)) throw new Error("Invalid TV tracker snapshot.");
+      return payload;
+    }
+
+    async function loadState() {
+      let legacy = null;
+      let current = null;
+      let readFailed = false;
       try {
-        const parsed = JSON.parse(raw);
-        state.shows = Array.isArray(parsed.shows) ? parsed.shows.map(normalizeShow) : [];
-        state.dataUpdatedAt = payloadDataUpdatedAt(parsed);
-        state.selectedId = parsed.selectedId || state.shows[0]?.id || null;
-        state.libraryFilter = parsed.libraryFilter || "all";
-        const sortSettings = normalizeSortSettings(parsed.sortMode, parsed.sortDirection);
-        state.sortMode = sortSettings.mode;
-        state.sortDirection = sortSettings.direction;
-        state.hideCompleted = !!parsed.hideCompleted;
-        state.stalePinnedDays = normalizeStalePinnedDays(parsed.stalePinnedDays);
-        state.viewMode = "list";
+        legacy = parseLocalSnapshot(localStorage.getItem(STORAGE_KEY));
       } catch {
+        readFailed = true;
+      }
+      try {
+        current = parseLocalSnapshot(await readTrackerSnapshot());
+      } catch {
+        readFailed = true;
+      }
+
+      // Keep the original localStorage copy untouched for migration/rollback.
+      // A browser that temporarily fell back to localStorage may have a newer copy.
+      const stamp = (payload) => parseTimestamp(payloadDataUpdatedAt(payload));
+      const useLegacy = legacy && (!current || stamp(legacy) > stamp(current)
+        || (stamp(legacy) === stamp(current)
+          && parseTimestamp(legacy.savedAt) > parseTimestamp(current.savedAt)));
+      const payload = useLegacy ? legacy : current;
+      if (payload) {
+        applyTrackerPayload(payload);
+      } else if (readFailed) {
         showToast("Saved tracker data could not be read.");
       }
     }
 
+    async function writeTrackerSnapshot(raw) {
+      const db = await openTrackerDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(TRACKER_STORE, "readwrite");
+        tx.oncomplete = () => resolve();
+        tx.onabort = () => reject(tx.error || new Error("TV tracker save was interrupted."));
+        tx.objectStore(TRACKER_STORE).put(raw, STORAGE_KEY);
+      });
+    }
+
     function saveState() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(trackerPayload()));
+      const raw = JSON.stringify(trackerPayload());
+      trackerSaveQueue = trackerSaveQueue.then(async () => {
+        try {
+          await writeTrackerSnapshot(raw);
+          return true;
+        } catch (idbError) {
+          try {
+            localStorage.setItem(STORAGE_KEY, raw);
+            return true;
+          } catch (localError) {
+            console.warn("TV tracker could not save in this browser.", idbError, localError);
+            return false;
+          }
+        }
+      });
+      return trackerSaveQueue;
     }
 
     function loadRepoSyncSettings() {
@@ -2058,11 +2143,17 @@
       renderDetail();
       renderFileStatus();
       renderRepoStatus();
-      saveState();
+      const localSave = saveState();
       if (options.persistFile) {
         scheduleDataFileSave();
         scheduleRepoSave();
       }
+      return localSave.then((saved) => {
+        if (!saved && !options.silentStorageWarning) {
+          showToast("Could not save in this browser. Export a backup before closing.");
+        }
+        return saved;
+      });
     }
 
     function renderFileStatus(text) {
@@ -2639,8 +2730,10 @@
         state.selectedSeason = "all";
         state.episodeFilter = "all";
         closeSearchOverlay();
-        showToast(options.markWatched ? `Added ${show.name} as watched.` : `Added ${show.name}.`);
-        render({ persistFile: true });
+        const saved = await render({ persistFile: true, silentStorageWarning: true });
+        showToast(saved
+          ? (options.markWatched ? `Added ${show.name} as watched.` : `Added ${show.name}.`)
+          : `Added ${show.name}, but browser storage failed. Export a backup before closing.`);
       } catch {
         showToast("Could not add that show.");
       }
@@ -3363,9 +3456,9 @@
 
     async function initializeTracker() {
       loadRepoSyncSettings();
-      loadState();
+      await loadState();
       syncAutoCompletion();
-      render();
+      await render();
       loadImdbRatings();
       await syncRepoDataOnStart();
       backfillMissingEpisodeRatings();
