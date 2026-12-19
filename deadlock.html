@@ -1079,6 +1079,26 @@
 
 
 
+    .ranked-roster-card { background: var(--panel, #242c39); border: 1px solid var(--border); padding: clamp(12px, 2.5vw, 24px); }
+    .ranked-roster-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:12px; }
+    .ranked-roster-top h1 { margin:0 0 5px; font-size:clamp(20px, 3vw, 28px); }
+    .ranked-roster-top p, .ranked-roster-note { color:var(--muted); margin:0; line-height:1.5; font-size:.9rem; }
+    .ranked-roster-top a { color:#9dcaff; }
+    .ranked-roster-filter { display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:.85rem; }
+    .ranked-roster-filter select { max-width:100%; color:var(--text); background:#1d2430; border:1px solid var(--border); border-radius:4px; padding:6px; }
+    .ranked-roster-summary { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0 8px; }
+    .ranked-roster-summary strong { color:#b1f5c8; }
+    .ranked-roster-summary span { border:1px solid var(--border); background:#1d2430; border-radius:5px; padding:6px 10px; }
+    .ranked-roster-grid { list-style:none; padding:0; margin:16px 0 0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap:8px; }
+    .ranked-roster-hero { border:1px solid var(--border); border-radius:5px; background:#1d2430; padding:9px; min-width:0; }
+    .ranked-roster-hero.is-unlocked { border-color:#386e57; }
+    .ranked-roster-name, .ranked-roster-status { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+    .ranked-roster-name { justify-content:flex-start; margin:0; font-size:.95rem; }
+    .ranked-roster-name img { width:27px; height:27px; object-fit:contain; flex:none; }
+    .ranked-roster-status { margin-top:7px; color:var(--muted); font-size:.8rem; font-variant-numeric:tabular-nums; }
+    .ranked-roster-hero.is-unlocked .ranked-roster-status strong { color:#b1f5c8; }
+    .ranked-roster-hero progress { display:block; width:100%; height:7px; margin-top:6px; accent-color:#85b5ec; }
+    .ranked-roster-hero.is-unlocked progress { accent-color:#75ce97; }
 </style>
 </head>
 <body>
@@ -1086,6 +1106,7 @@
     <div class="site-nav-wrap">
       <div class="site-nav">
         <a href="#heroes" class="site-nav-link site-nav-link-active" data-view="heroes">Hero Stats</a>
+        <a href="#ranked-unlocks" class="site-nav-link" data-view="ranked-unlocks">Ranked Unlocks</a>
         <a href="#games" class="site-nav-link" data-view="games">Games</a>
         <a href="#graph" class="site-nav-link" data-view="graph">Graph</a>
         <a href="#calendar" class="site-nav-link" data-view="calendar">Calendar</a>
@@ -1155,6 +1176,27 @@
           <table id="dataTable" aria-label="Most played heroes"><thead></thead><tbody></tbody></table>
           <div id="heroEmptyState" class="empty">No rows match the current filter.</div>
         </div>
+      </div>
+    </section>
+
+    <section id="rankedUnlocksView" class="view" aria-labelledby="rankedUnlocksTitle">
+      <div class="ranked-roster-card">
+        <div class="ranked-roster-top">
+          <div>
+            <h1 id="rankedUnlocksTitle">Ranked Unlocks</h1>
+            <p><a href="https://store.steampowered.com/news/app/1422450/view/680766201707627248">Valve’s Beta Season 2 rule</a>: 35 points per hero, 2 per Standard win and 1 per Standard loss.</p>
+          </div>
+          <label class="ranked-roster-filter">Show
+            <select id="rankedUnlocksFilter">
+              <option value="all">All heroes</option>
+              <option value="ready">At threshold</option>
+              <option value="progress">Below threshold</option>
+            </select>
+          </label>
+        </div>
+        <div class="ranked-roster-summary" id="rankedUnlocksSummary" aria-live="polite"></div>
+        <p class="ranked-roster-note" id="rankedUnlocksCoverage">Loading the match log…</p>
+        <ul class="ranked-roster-grid" id="rankedUnlocksGrid"></ul>
       </div>
     </section>
 
@@ -1323,11 +1365,14 @@
     </div>
   </div>
 
+  <script src="./dlns/model.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
   <script>
     const MATCHES_CSV_URL = './deadlock_matches.csv';
     const RANK_PROGRESS_CSV_URL = './rank_progression.csv';
+    const RANKED_HERO_UNLOCK_POINTS = 35;
+    const DEADLOCK_VIEWS = ['heroes', 'ranked-unlocks', 'games', 'graph', 'calendar', 'records'];
 
     const DATE_INDEX = 0;
     const HERO_NAME_INDEX = 1;
@@ -1438,6 +1483,11 @@
     const els = {
       navLinks: Array.from(document.querySelectorAll('.site-nav-link')),
       heroesView: document.getElementById('heroesView'),
+      rankedUnlocksView: document.getElementById('rankedUnlocksView'),
+      rankedUnlocksFilter: document.getElementById('rankedUnlocksFilter'),
+      rankedUnlocksSummary: document.getElementById('rankedUnlocksSummary'),
+      rankedUnlocksCoverage: document.getElementById('rankedUnlocksCoverage'),
+      rankedUnlocksGrid: document.getElementById('rankedUnlocksGrid'),
       gamesView: document.getElementById('gamesView'),
       graphView: document.getElementById('graphView'),
       calendarView: document.getElementById('calendarView'),
@@ -3135,17 +3185,84 @@
       renderGamesTable();
     }
 
+    function rankedHeroDisplayName(hero) {
+      const name = normalizeValue(hero);
+      const aliases = { 'doorman': 'The Doorman', 'the doorman': 'The Doorman', 'mo and krill': 'Mo & Krill', 'mo & krill': 'Mo & Krill' };
+      return aliases[name.toLowerCase()] || name;
+    }
+
+    function calculateRankedUnlocks(heroes, rows) {
+      const byName = new Map(heroes.map(hero => {
+        const name = rankedHeroDisplayName(hero);
+        return [name.toLowerCase(), { name, wins: 0, losses: 0 }];
+      }));
+      const matchIds = new Set();
+      let latest = null;
+      let standardWins = 0;
+      for (const row of rows) {
+        const id = normalizeMatchId(getMatchCell(row, state.matchesColumnIndexes.matchId));
+        const mode = getMatchCell(row, state.matchesColumnIndexes.modeName).toLowerCase();
+        if (!id || matchIds.has(id) || mode !== 'standard' || !isClassifiedCountedMatch(row)) continue;
+        matchIds.add(id);
+        const isWin = getMatchResultValue(row).toLowerCase() === 'win';
+        if (isWin) standardWins++;
+        const entry = byName.get(rankedHeroDisplayName(getMatchHeroValue(row)).toLowerCase());
+        if (entry) entry[isWin ? 'wins' : 'losses']++;
+        const played = parseSheetDate(getMatchDateValue(row));
+        if (played && (!latest || played > latest)) latest = played;
+      }
+      const entries = [...byName.values()].map(entry => {
+        const points = entry.wins * 2 + entry.losses;
+        return { ...entry, points, ready: points >= RANKED_HERO_UNLOCK_POINTS };
+      }).sort((a, b) => b.points - a.points || a.name.localeCompare(b.name));
+      return { entries, latest, standardWins };
+    }
+
+    function renderRankedUnlocks() {
+      if (!state.rankedUnlocks && !state.matchesRows.length) return;
+      const heroes = window.DLNSModel?.heroes;
+      if (!heroes?.length) {
+        els.rankedUnlocksCoverage.textContent = 'The hero roster could not be loaded.';
+        return;
+      }
+      state.rankedUnlocks ??= calculateRankedUnlocks(heroes, state.matchesRows.slice(1));
+      const { entries, latest, standardWins } = state.rankedUnlocks;
+      const ready = entries.filter(hero => hero.ready).length;
+      const mode = els.rankedUnlocksFilter.value;
+      const shown = entries.filter(hero => mode === 'ready' ? hero.ready : mode === 'progress' ? !hero.ready : true);
+      els.rankedUnlocksSummary.innerHTML =
+        `<span><strong>${ready} / ${entries.length}</strong> heroes at threshold</span><span>${standardWins.toLocaleString()} Standard wins in log</span>`;
+      els.rankedUnlocksCoverage.textContent = latest
+        ? `Estimate from this site’s match log through ${formatLongDate(latest)}. Deadlock’s in-game Ranked screen is the source of truth for unlocks.`
+        : 'No eligible games were found in this site’s match log. Check the in-game Ranked screen for your actual unlocks.';
+      els.rankedUnlocksGrid.innerHTML = shown.length ? shown.map(({ name, wins, losses, points, ready }) => {
+        const label = escapeHtml(name);
+        const progress = Math.min(points, RANKED_HERO_UNLOCK_POINTS);
+        const remaining = RANKED_HERO_UNLOCK_POINTS - progress;
+        return `<li class="ranked-roster-hero${ready ? ' is-unlocked' : ''}">
+          <h2 class="ranked-roster-name"><img src="${escapeHtml(heroIconPath(name))}" alt="" loading="lazy" onerror="this.hidden=true">${label}</h2>
+          <div class="ranked-roster-status"><strong>${ready ? 'At threshold' : `${remaining} ${remaining === 1 ? 'pt' : 'pts'} to go`}</strong><span>${wins}W · ${losses}L</span></div>
+          <progress max="${RANKED_HERO_UNLOCK_POINTS}" value="${progress}" aria-label="${label} unlock progress"></progress>
+          <div class="ranked-roster-status"><span>${progress} / ${RANKED_HERO_UNLOCK_POINTS} pts</span></div>
+        </li>`;
+      }).join('') : '<li>No heroes match this filter.</li>';
+    }
+
     function switchView(viewName, updateHash = true) {
-      state.currentView = ['heroes', 'games', 'graph', 'calendar', 'records'].includes(viewName) ? viewName : 'heroes';
+      state.currentView = DEADLOCK_VIEWS.includes(viewName) ? viewName : 'heroes';
 
       els.heroesView.classList.toggle('is-active', state.currentView === 'heroes');
+      els.rankedUnlocksView.classList.toggle('is-active', state.currentView === 'ranked-unlocks');
       els.gamesView.classList.toggle('is-active', state.currentView === 'games');
       els.graphView.classList.toggle('is-active', state.currentView === 'graph');
       els.calendarView.classList.toggle('is-active', state.currentView === 'calendar');
       els.recordsView.classList.toggle('is-active', state.currentView === 'records');
 
       els.navLinks.forEach(link => {
-        link.classList.toggle('site-nav-link-active', link.dataset.view === state.currentView);
+        const active = link.dataset.view === state.currentView;
+        link.classList.toggle('site-nav-link-active', active);
+        if (active) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
       });
 
       if (updateHash) history.replaceState(null, '', `#${state.currentView}`);
@@ -3205,6 +3322,7 @@
         updateCachedDateRange();
         state.classifiedMatchRows = matchesRows.slice(1).filter(r => r.some(cell => normalizeValue(cell) !== '')).filter(isClassifiedCountedMatch);
         state.gamesRows = buildGamesRows(matchesRows);
+        renderRankedUnlocks();
         populateGamesFilters();
         els.gamesSlider.min = 0;
         els.gamesSlider.max = String(state.classifiedMatchRows.length);
@@ -3220,9 +3338,11 @@
         const msg = `Could not load matches. <strong>${escapeHtml(err.message)}</strong>`;
         els.heroStatus.innerHTML = msg;
         els.gamesStatusEl.innerHTML = msg;
+        if (!state.rankedUnlocks) els.rankedUnlocksCoverage.textContent = 'The match log could not be loaded. No unlock estimate is available.';
       }
     }
 
+    els.rankedUnlocksFilter.addEventListener('change', renderRankedUnlocks);
     els.navLinks.forEach(link => link.addEventListener('click', e => {
       e.preventDefault();
       switchView(link.dataset.view);
@@ -3284,7 +3404,7 @@
     document.addEventListener('webkitfullscreenchange', () => { els.expandChartBtn.textContent = isChartFullscreen() ? 'Collapse' : 'Expand'; if (state.winrateChart) setTimeout(() => state.winrateChart.resize(), 50); });
 
     const initialHash = location.hash.replace('#', '');
-    switchView(['heroes', 'games', 'graph', 'calendar', 'records'].includes(initialHash) ? initialHash : 'heroes', false);
+    switchView(DEADLOCK_VIEWS.includes(initialHash) ? initialHash : 'heroes', false);
     loadAppData();
   </script>
 </body>
