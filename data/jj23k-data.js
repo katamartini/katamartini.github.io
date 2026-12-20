@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 15,
-  "sourceHash": "37922901e0c458017d7a4de1736e3b5fee59a564d1e8c5a6d5c1f0119599d2cc",
+  "sourceHash": "c0c08d609ffc1efb96f18347d426fd1961748fdd4156383fd7165baa574cb0d8",
   "careerYards": [
     0,
     26,
@@ -916,6 +916,16 @@ window.JJ23K_DATA = {
     ],
     [
       81,
+      "DJ Moore",
+      8940,
+      658,
+      13.6,
+      48,
+      727,
+      24
+    ],
+    [
+      82,
       "Tyler Lockett",
       8885,
       693,
@@ -925,7 +935,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      82,
+      83,
       "Ricky Proehl",
       8878,
       669,
@@ -935,7 +945,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      83,
+      84,
       "Mark Duper",
       8869,
       511,
@@ -943,16 +953,6 @@ window.JJ23K_DATA = {
       59,
       null,
       null
-    ],
-    [
-      84,
-      "DJ Moore",
-      8827,
-      652,
-      13.5,
-      46,
-      614,
-      21
     ],
     [
       85,
@@ -1016,6 +1016,16 @@ window.JJ23K_DATA = {
     ],
     [
       91,
+      "Cooper Kupp",
+      8739,
+      716,
+      12.2,
+      65,
+      370,
+      10
+    ],
+    [
+      92,
       "John Stallworth",
       8723,
       537,
@@ -1025,7 +1035,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      92,
+      93,
       "Johnnie Morton",
       8719,
       624,
@@ -1033,16 +1043,6 @@ window.JJ23K_DATA = {
       43,
       null,
       null
-    ],
-    [
-      93,
-      "Cooper Kupp",
-      8693,
-      710,
-      12.2,
-      64,
-      324,
-      8
     ],
     [
       94,
@@ -1067,11 +1067,11 @@ window.JJ23K_DATA = {
     [
       96,
       "Zach Ertz",
-      8644,
-      833,
+      8656,
+      835,
       10.4,
       57,
-      52,
+      64,
       -4
     ],
     [
