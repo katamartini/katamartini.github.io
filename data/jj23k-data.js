@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 15,
-  "sourceHash": "c0c08d609ffc1efb96f18347d426fd1961748fdd4156383fd7165baa574cb0d8",
+  "sourceHash": "67fd72e135ff391399333525800ccc4b9a196dd035009803530025da758a9de6",
   "careerYards": [
     0,
     26,
@@ -111,7 +111,8 @@ window.JJ23K_DATA = {
     9033,
     9107,
     9326,
-    9409
+    9409,
+    9463
   ],
   "leaders": [
     [
@@ -416,6 +417,16 @@ window.JJ23K_DATA = {
     ],
     [
       31,
+      "Stefon Diggs",
+      12153,
+      1001,
+      12.1,
+      80,
+      649,
+      7
+    ],
+    [
+      32,
       "Charlie Joiner",
       12146,
       750,
@@ -425,7 +436,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      32,
+      33,
       "Hines Ward",
       12083,
       1000,
@@ -433,16 +444,6 @@ window.JJ23K_DATA = {
       85,
       null,
       null
-    ],
-    [
-      33,
-      "Stefon Diggs",
-      12079,
-      996,
-      12.1,
-      80,
-      575,
-      5
     ],
     [
       34,
@@ -767,11 +768,11 @@ window.JJ23K_DATA = {
     [
       66,
       "Justin Jefferson",
-      9409,
-      654,
-      14.4,
-      47,
-      929,
+      9463,
+      662,
+      14.3,
+      48,
+      983,
       32
     ],
     [
@@ -976,16 +977,26 @@ window.JJ23K_DATA = {
     ],
     [
       87,
+      "CeeDee Lamb",
+      8778,
+      673,
+      13,
+      51,
+      1362,
+      32
+    ],
+    [
+      88,
       "George Kittle",
       8770,
       654,
       13.4,
       63,
       762,
-      21
+      20
     ],
     [
-      88,
+      89,
       "Mark Carrier",
       8763,
       569,
@@ -993,16 +1004,6 @@ window.JJ23K_DATA = {
       48,
       null,
       null
-    ],
-    [
-      89,
-      "CeeDee Lamb",
-      8757,
-      671,
-      13.1,
-      51,
-      1341,
-      30
     ],
     [
       90,
