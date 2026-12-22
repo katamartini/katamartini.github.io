@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-21T15:56:05.588Z",
+  "checkedAt": "2026-12-22T14:28:22.306Z",
   "season": 2026,
-  "through": "2026-12-20",
+  "through": "2026-12-21",
   "rosterWeek": 15,
   "rosterWeeks": {
     "ARI": 15,
@@ -345,7 +345,7 @@
       "seasons": 10,
       "status": "ACT",
       "rosterWeek": 15,
-      "length": 13,
+      "length": 14,
       "start": {
         "id": "2026_01_DEN_KC",
         "event": "401872931",
@@ -355,12 +355,12 @@
         "opponent": "DEN"
       },
       "last": {
-        "id": "2026_14_KC_CIN",
-        "event": "401873119",
-        "date": "2026-12-13",
+        "id": "2026_15_NE_KC",
+        "event": "401873139",
+        "date": "2026-12-21",
         "season": 2026,
-        "week": 14,
-        "opponent": "CIN"
+        "week": 15,
+        "opponent": "NE"
       }
     },
     {
@@ -634,6 +634,33 @@
       }
     },
     {
+      "id": "00-0038476",
+      "espn": "4240391",
+      "name": "Tommy DeVito",
+      "team": "NE",
+      "since": 2025,
+      "seasons": 2,
+      "status": "ACT",
+      "rosterWeek": 15,
+      "length": 4,
+      "start": {
+        "id": "2026_12_NE_LAC",
+        "event": "401873093",
+        "date": "2026-11-29",
+        "season": 2026,
+        "week": 12,
+        "opponent": "LAC"
+      },
+      "last": {
+        "id": "2026_15_NE_KC",
+        "event": "401873139",
+        "date": "2026-12-21",
+        "season": 2026,
+        "week": 15,
+        "opponent": "KC"
+      }
+    },
+    {
       "id": "00-0039164",
       "espn": "4429084",
       "name": "Anthony Richardson",
@@ -766,33 +793,6 @@
         "season": 2026,
         "week": 15,
         "opponent": "TB"
-      }
-    },
-    {
-      "id": "00-0038476",
-      "espn": "4240391",
-      "name": "Tommy DeVito",
-      "team": "NE",
-      "since": 2025,
-      "seasons": 2,
-      "status": "ACT",
-      "rosterWeek": 15,
-      "length": 3,
-      "start": {
-        "id": "2026_12_NE_LAC",
-        "event": "401873093",
-        "date": "2026-11-29",
-        "season": 2026,
-        "week": 12,
-        "opponent": "LAC"
-      },
-      "last": {
-        "id": "2026_14_MIN_NE",
-        "event": "401873109",
-        "date": "2026-12-10",
-        "season": 2026,
-        "week": 14,
-        "opponent": "MIN"
       }
     },
     {
@@ -1162,7 +1162,7 @@
       "team": "NE",
       "since": 2024,
       "seasons": 3,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 15
     },
     {
@@ -1662,7 +1662,7 @@
       "team": "KC",
       "since": 2026,
       "seasons": 1,
-      "status": "ACT",
+      "status": "INA",
       "rosterWeek": 15
     },
     {
@@ -2021,7 +2021,7 @@
     "firstSeason": 1950,
     "lastCompleteSeason": 2025,
     "recentComplete": true,
-    "through": "2026-12-20",
+    "through": "2026-12-21",
     "sources": [
       "https://raw.githubusercontent.com/greerreNFL/nfeloqb/b88af41f71bc95e25826869fd8ceca8a80939ac6/qb_elos.csv",
       "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -2643,6 +2643,7 @@
       {"id":"MIA:2025_01_MIA_IND:00-0036212","playerId":"00-0036212","name":"Tua Tagovailoa","team":"MIA","length":14,"start":{"id":"2025_01_MIA_IND","date":"2025-09-07","season":2025,"week":1,"opponent":"IND"},"last":{"id":"2025_15_MIA_PIT","date":"2025-12-15","season":2025,"week":15,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYJ:2026_01_NYJ_TEN:00-0030565","playerId":"00-0030565","name":"Geno Smith","team":"NYJ","length":14,"start":{"id":"2026_01_NYJ_TEN","date":"2026-09-13","season":2026,"week":1,"opponent":"TEN"},"last":{"id":"2026_15_NYJ_ARI","date":"2026-12-20","season":2026,"week":15,"opponent":"ARI"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"GB:2026_01_GB_MIN:00-0036264","playerId":"00-0036264","name":"Jordan Love","team":"GB","length":14,"start":{"id":"2026_01_GB_MIN","date":"2026-09-13","season":2026,"week":1,"opponent":"MIN"},"last":{"id":"2026_15_MIA_GB","date":"2026-12-20","season":2026,"week":15,"opponent":"MIA"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"KC:2026_01_DEN_KC:00-0033873","playerId":"00-0033873","name":"Patrick Mahomes","team":"KC","length":14,"start":{"id":"2026_01_DEN_KC","date":"2026-09-14","season":2026,"week":1,"opponent":"DEN"},"last":{"id":"2026_15_NE_KC","date":"2026-12-21","season":2026,"week":15,"opponent":"NE"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"CHI:1950-09-17_CHI_LAR:historical:johnnylujack","playerId":"historical:johnnylujack","name":"Johnny Lujack","team":"CHI","length":13,"start":{"id":"1950-09-17_CHI_LAR","date":"1950-09-17","season":1950,"week":null,"opponent":"LA"},"last":{"id":"1951-09-30_CHI_GB","date":"1951-09-30","season":1951,"week":null,"opponent":"GB"},"startKnown":false,"endKnown":true,"active":false},
       {"id":"WAS:1951-10-21_ARI_WAS:historical:sammybaugh","playerId":"historical:sammybaugh","name":"Sammy Baugh","team":"WAS","length":13,"start":{"id":"1951-10-21_ARI_WAS","date":"1951-10-21","season":1951,"week":null,"opponent":"ARI"},"last":{"id":"1952-10-19_WAS_PIT","date":"1952-10-19","season":1952,"week":null,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DET:1956-09-30_DET_GB:historical:bobbylayne","playerId":"historical:bobbylayne","name":"Bobby Layne","team":"DET","length":13,"start":{"id":"1956-09-30_DET_GB","date":"1956-09-30","season":1956,"week":null,"opponent":"GB"},"last":{"id":"1957-09-29_DET_IND","date":"1957-09-29","season":1957,"week":null,"opponent":"IND"},"startKnown":true,"endKnown":true,"active":false},
@@ -2700,7 +2701,6 @@
       {"id":"HOU:2023_01_HOU_BAL:00-0039163","playerId":"00-0039163","name":"C.J. Stroud","team":"HOU","length":13,"start":{"id":"2023_01_HOU_BAL","date":"2023-09-10","season":2023,"week":1,"opponent":"BAL"},"last":{"id":"2023_14_HOU_NYJ","date":"2023-12-10","season":2023,"week":14,"opponent":"NYJ"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"IND:2025_01_MIA_IND:00-0035710","playerId":"00-0035710","name":"Daniel Jones","team":"IND","length":13,"start":{"id":"2025_01_MIA_IND","date":"2025-09-07","season":2025,"week":1,"opponent":"MIA"},"last":{"id":"2025_14_IND_JAX","date":"2025-12-07","season":2025,"week":14,"opponent":"JAX"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"LV:2025_01_LV_NE:00-0030565","playerId":"00-0030565","name":"Geno Smith","team":"LV","length":13,"start":{"id":"2025_01_LV_NE","date":"2025-09-07","season":2025,"week":1,"opponent":"NE"},"last":{"id":"2025_14_DEN_LV","date":"2025-12-07","season":2025,"week":14,"opponent":"DEN"},"startKnown":true,"endKnown":true,"active":false},
-      {"id":"KC:2026_01_DEN_KC:00-0033873","playerId":"00-0033873","name":"Patrick Mahomes","team":"KC","length":13,"start":{"id":"2026_01_DEN_KC","date":"2026-09-14","season":2026,"week":1,"opponent":"DEN"},"last":{"id":"2026_14_KC_CIN","date":"2026-12-13","season":2026,"week":14,"opponent":"CIN"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"PHI:1950-09-16_CLE_PHI:historical:tommythompson","playerId":"historical:tommythompson","name":"Tommy Thompson","team":"PHI","length":12,"start":{"id":"1950-09-16_CLE_PHI","date":"1950-09-16","season":1950,"week":null,"opponent":"CLE"},"last":{"id":"1950-12-10_NYG_PHI","date":"1950-12-10","season":1950,"week":null,"opponent":"NYG"},"startKnown":false,"endKnown":true,"active":false},
       {"id":"LA:1951-10-14_LAR_DET:historical:bobwaterfield","playerId":"historical:bobwaterfield","name":"Bob Waterfield","team":"LA","length":12,"start":{"id":"1951-10-14_LAR_DET","date":"1951-10-14","season":1951,"week":null,"opponent":"DET"},"last":{"id":"1952-10-03_DET_LAR","date":"1952-10-03","season":1952,"week":null,"opponent":"DET"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CHI:1953-09-27_CHI_IND:historical:georgeblanda","playerId":"historical:georgeblanda","name":"George Blanda","team":"CHI","length":12,"start":{"id":"1953-09-27_CHI_IND","date":"1953-09-27","season":1953,"week":null,"opponent":"IND"},"last":{"id":"1953-12-13_ARI_CHI","date":"1953-12-13","season":1953,"week":null,"opponent":"ARI"},"startKnown":true,"endKnown":true,"active":false},
@@ -3958,6 +3958,7 @@
       {"id":"NYG:2026_03_TEN_NYG:00-0031503","playerId":"00-0031503","name":"Jameis Winston","team":"NYG","length":4,"start":{"id":"2026_03_TEN_NYG","date":"2026-09-27","season":2026,"week":3,"opponent":"TEN"},"last":{"id":"2026_06_NO_NYG","date":"2026-10-18","season":2026,"week":6,"opponent":"NO"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PIT:2026_12_DEN_PIT:00-0034771","playerId":"00-0034771","name":"Mason Rudolph","team":"PIT","length":4,"start":{"id":"2026_12_DEN_PIT","date":"2026-11-27","season":2026,"week":12,"opponent":"DEN"},"last":{"id":"2026_15_BAL_PIT","date":"2026-12-20","season":2026,"week":15,"opponent":"BAL"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"SEA:2026_12_SEA_SF:00-0034869","playerId":"00-0034869","name":"Sam Darnold","team":"SEA","length":4,"start":{"id":"2026_12_SEA_SF","date":"2026-11-29","season":2026,"week":12,"opponent":"SF"},"last":{"id":"2026_15_SEA_PHI","date":"2026-12-19","season":2026,"week":15,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"NE:2026_12_NE_LAC:00-0038476","playerId":"00-0038476","name":"Tommy DeVito","team":"NE","length":4,"start":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"LAC"},"last":{"id":"2026_15_NE_KC","date":"2026-12-21","season":2026,"week":15,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"WAS:1950-09-17_WAS_BCL:historical:sammybaugh","playerId":"historical:sammybaugh","name":"Sammy Baugh","team":"WAS","length":3,"start":{"id":"1950-09-17_WAS_BCL","date":"1950-09-17","season":1950,"week":null,"opponent":"BCL"},"last":{"id":"1950-10-01_PIT_WAS","date":"1950-10-01","season":1950,"week":null,"opponent":"PIT"},"startKnown":false,"endKnown":true,"active":false},
       {"id":"LA:1950-09-22_NYY_LAR:historical:bobwaterfield","playerId":"historical:bobwaterfield","name":"Bob Waterfield","team":"LA","length":3,"start":{"id":"1950-09-22_NYY_LAR","date":"1950-09-22","season":1950,"week":null,"opponent":"NYY"},"last":{"id":"1950-10-07_LAR_PHI","date":"1950-10-07","season":1950,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"WAS:1950-10-08_NYG_WAS:historical:harrygilmer","playerId":"historical:harrygilmer","name":"Harry Gilmer","team":"WAS","length":3,"start":{"id":"1950-10-08_NYG_WAS","date":"1950-10-08","season":1950,"week":null,"opponent":"NYG"},"last":{"id":"1950-10-29_WAS_PHI","date":"1950-10-29","season":1950,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
@@ -4382,7 +4383,6 @@
       {"id":"BAL:2026_05_BAL_ATL:00-0035993","playerId":"00-0035993","name":"Tyler Huntley","team":"BAL","length":3,"start":{"id":"2026_05_BAL_ATL","date":"2026-10-11","season":2026,"week":5,"opponent":"ATL"},"last":{"id":"2026_07_CIN_BAL","date":"2026-10-25","season":2026,"week":7,"opponent":"CIN"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PHI:2026_06_CAR_PHI:00-0038400","playerId":"00-0038400","name":"Tanner McKee","team":"PHI","length":3,"start":{"id":"2026_06_CAR_PHI","date":"2026-10-18","season":2026,"week":6,"opponent":"CAR"},"last":{"id":"2026_08_PHI_WAS","date":"2026-11-01","season":2026,"week":8,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"IND:2026_12_NYG_IND:00-0039164","playerId":"00-0039164","name":"Anthony Richardson","team":"IND","length":3,"start":{"id":"2026_12_NYG_IND","date":"2026-11-29","season":2026,"week":12,"opponent":"NYG"},"last":{"id":"2026_15_IND_TEN","date":"2026-12-20","season":2026,"week":15,"opponent":"TEN"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"NE:2026_12_NE_LAC:00-0038476","playerId":"00-0038476","name":"Tommy DeVito","team":"NE","length":3,"start":{"id":"2026_12_NE_LAC","date":"2026-11-29","season":2026,"week":12,"opponent":"LAC"},"last":{"id":"2026_14_MIN_NE","date":"2026-12-10","season":2026,"week":14,"opponent":"MIN"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"SF:2026_13_SF_NYG:00-0037834","playerId":"00-0037834","name":"Brock Purdy","team":"SF","length":3,"start":{"id":"2026_13_SF_NYG","date":"2026-12-06","season":2026,"week":13,"opponent":"NYG"},"last":{"id":"2026_15_SF_LAC","date":"2026-12-17","season":2026,"week":15,"opponent":"LAC"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"LAC:2026_13_LAC_TB:00-0036355","playerId":"00-0036355","name":"Justin Herbert","team":"LAC","length":3,"start":{"id":"2026_13_LAC_TB","date":"2026-12-06","season":2026,"week":13,"opponent":"TB"},"last":{"id":"2026_15_SF_LAC","date":"2026-12-17","season":2026,"week":15,"opponent":"SF"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"CLE:2026_13_CIN_CLE:00-0040668","playerId":"00-0040668","name":"Shedeur Sanders","team":"CLE","length":3,"start":{"id":"2026_13_CIN_CLE","date":"2026-12-06","season":2026,"week":13,"opponent":"CIN"},"last":{"id":"2026_15_CLE_NYG","date":"2026-12-20","season":2026,"week":15,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":true},
