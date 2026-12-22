@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 15,
-  "sourceHash": "67fd72e135ff391399333525800ccc4b9a196dd035009803530025da758a9de6",
+  "sourceHash": "18be81d739329514d0bc8880ede8d53b3d67d68d6ca6e03de01587ae2809ec17",
   "careerYards": [
     0,
     26,
@@ -247,16 +247,26 @@ window.JJ23K_DATA = {
     ],
     [
       14,
+      "Travis Kelce",
+      13835,
+      1140,
+      12.1,
+      87,
+      833,
+      9
+    ],
+    [
+      15,
       "Mike Evans",
       13798,
       911,
       15.1,
       112,
       746,
-      7
+      6
     ],
     [
-      15,
+      16,
       "Anquan Boldin",
       13779,
       1076,
@@ -266,7 +276,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      16,
+      17,
       "Henry Ellard",
       13777,
       814,
@@ -274,16 +284,6 @@ window.JJ23K_DATA = {
       65,
       null,
       null
-    ],
-    [
-      17,
-      "Travis Kelce",
-      13773,
-      1135,
-      12.1,
-      87,
-      771,
-      6
     ],
     [
       18,
