@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "through": "2026-12-24",
+  "through": "2026-12-25",
   "thresholds": {
     "team": 5,
     "matchup": 5,
@@ -32,20 +32,6 @@
         "completed": false,
         "location": "Home",
         "kickoff": "16:30"
-      },
-      {
-        "id": "2026_16_GB_CHI",
-        "season": 2026,
-        "type": "REG",
-        "week": 16,
-        "date": "2026-12-25",
-        "away": "GB",
-        "home": "CHI",
-        "awayScore": null,
-        "homeScore": null,
-        "completed": false,
-        "location": "Home",
-        "kickoff": "13:00"
       },
       {
         "id": "2026_16_LA_SEA",
@@ -1570,522 +1556,6 @@
           "lowerBound": false
         },
         "franchiseTeam": "DEN"
-      }
-    },
-    {
-      "id": "home:CHI:wins:2026_16_GB_CHI",
-      "category": "team",
-      "team": "CHI",
-      "opponent": "GB",
-      "href": "/nfl/what-to-watch.html#method",
-      "detail": "Run began 2026-09-28.",
-      "sourceThrough": null,
-      "kind": "streak",
-      "value": 6,
-      "unit": "games",
-      "title": "Bears: 6 straight wins at home",
-      "action": "A win makes it 7; a loss or tie ends the run.",
-      "game": "2026_16_GB_CHI",
-      "date": "2026-12-25",
-      "season": 2026,
-      "week": 16,
-      "gameType": "REG",
-      "status": "watch",
-      "leaderboard": {
-        "label": "Home runs",
-        "franchise": {
-          "scope": "CHI",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 3,
-          "tied": true,
-          "record": 10,
-          "recordHolders": [
-            {
-              "id": "home:CHI:wins:2005_06_MIN_CHI",
-              "name": "Bears",
-              "teams": [
-                "CHI"
-              ],
-              "opponent": null,
-              "length": 10,
-              "firstSeason": 2005,
-              "lastSeason": 2006,
-              "years": "2005–2006",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 8,
-            "rank": 2,
-            "holders": [
-              {
-                "id": "home:CHI:wins:2023_07_LV_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 8,
-                "firstSeason": 2023,
-                "lastSeason": 2024,
-                "years": "2023–2024",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 3,
-            "tied": false
-          },
-          "lowerBound": false
-        },
-        "overall": {
-          "scope": "Current franchises",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 94,
-          "tied": true,
-          "record": 20,
-          "recordHolders": [
-            {
-              "id": "home:NE:wins:2008_16_ARI_NE",
-              "name": "Patriots",
-              "teams": [
-                "NE"
-              ],
-              "opponent": null,
-              "length": 20,
-              "firstSeason": 2008,
-              "lastSeason": 2011,
-              "years": "2008–2011",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 7,
-            "rank": 65,
-            "holders": [
-              {
-                "id": "home:SF:wins:2026_02_MIA_SF",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "home:BUF:wins:2022_14_NYJ_BUF",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2022,
-                "lastSeason": 2023,
-                "years": "2022–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:DEN:wins:2025_18_LAC_DEN",
-                "name": "Broncos",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "home:CLE:wins:2007_02_CIN_CLE",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:ARI:wins:2007_13_CLE_ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2007,
-                "lastSeason": 2008,
-                "years": "2007–2008",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:ARI:wins:2014_01_SD_ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2014,
-                "lastSeason": 2014,
-                "years": "2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:LAC:wins:2004_04_TEN_SD",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2004,
-                "lastSeason": 2004,
-                "years": "2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:LAC:wins:2009_08_OAK_SD",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2009,
-                "lastSeason": 2010,
-                "years": "2009–2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:KC:wins:2010_01_SD_KC",
-                "name": "Chiefs",
-                "teams": [
-                  "KC"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2010,
-                "lastSeason": 2010,
-                "years": "2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:IND:wins:2012_05_GB_IND",
-                "name": "Colts",
-                "teams": [
-                  "IND"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2012,
-                "lastSeason": 2013,
-                "years": "2012–2013",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:IND:wins:2018_07_BUF_IND",
-                "name": "Colts",
-                "teams": [
-                  "IND"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2019,
-                "years": "2018–2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:IND:wins:2024_16_TEN_IND",
-                "name": "Colts",
-                "teams": [
-                  "IND"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2024,
-                "lastSeason": 2025,
-                "years": "2024–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:MIA:wins:2001_12_DEN_MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2002,
-                "years": "2001–2002",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:PHI:wins:2004_01_NYG_PHI",
-                "name": "Eagles",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2004,
-                "lastSeason": 2004,
-                "years": "2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:ATL:wins:2004_06_SD_ATL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2004,
-                "lastSeason": 2005,
-                "years": "2004–2005",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:ATL:wins:2009_16_BUF_ATL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2009,
-                "lastSeason": 2010,
-                "years": "2009–2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:JAX:wins:1999_06_CLE_JAX",
-                "name": "Jaguars",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2000,
-                "years": "1999–2000",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:GB:wins:2019_06_DET_GB",
-                "name": "Packers",
-                "teams": [
-                  "GB"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2019,
-                "lastSeason": 2020,
-                "years": "2019–2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:BAL:wins:2000_12_DAL_BAL",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2001,
-                "years": "2000–2001",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:BAL:wins:2003_08_DEN_BAL",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2004,
-                "years": "2003–2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:BAL:wins:2019_06_CIN_BAL",
-                "name": "Ravens",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2019,
-                "lastSeason": 2020,
-                "years": "2019–2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:NO:wins:2017_06_DET_NO",
-                "name": "Saints",
-                "teams": [
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2017,
-                "lastSeason": 2017,
-                "years": "2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:SEA:wins:2014_09_OAK_SEA",
-                "name": "Seahawks",
-                "teams": [
-                  "SEA"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2014,
-                "lastSeason": 2015,
-                "years": "2014–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:SEA:wins:2016_01_MIA_SEA",
-                "name": "Seahawks",
-                "teams": [
-                  "SEA"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2016,
-                "lastSeason": 2016,
-                "years": "2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:SEA:wins:2025_07_HOU_SEA",
-                "name": "Seahawks",
-                "teams": [
-                  "SEA"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2025,
-                "lastSeason": 2026,
-                "years": "2025–2026",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:PIT:wins:2007_02_BUF_PIT",
-                "name": "Steelers",
-                "teams": [
-                  "PIT"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2007,
-                "lastSeason": 2007,
-                "years": "2007",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:PIT:wins:2011_13_CIN_PIT",
-                "name": "Steelers",
-                "teams": [
-                  "PIT"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2012,
-                "years": "2011–2012",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:PIT:wins:2015_09_OAK_PIT",
-                "name": "Steelers",
-                "teams": [
-                  "PIT"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2015,
-                "lastSeason": 2016,
-                "years": "2015–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:MIN:wins:2014_13_CAR_MIN",
-                "name": "Vikings",
-                "teams": [
-                  "MIN"
-                ],
-                "opponent": null,
-                "length": 7,
-                "firstSeason": 2014,
-                "lastSeason": 2015,
-                "years": "2014–2015",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 65,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "franchiseTeam": "CHI"
       }
     },
     {
@@ -11914,7 +11384,7 @@
           ],
           "nextHigher": {
             "length": 6,
-            "rank": 94,
+            "rank": 95,
             "holders": [
               {
                 "id": "home:SF:wins:2001_04_CAR_SF",
@@ -11970,20 +11440,6 @@
                 "lastSeason": 2025,
                 "years": "2025",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:CHI:wins:2026_03_PHI_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 6,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -12647,7 +12103,7 @@
             ]
           },
           "next": {
-            "rank": 94,
+            "rank": 95,
             "tied": true
           },
           "lowerBound": false
@@ -29756,7 +29212,7 @@
           ],
           "nextHigher": {
             "length": 6,
-            "rank": 94,
+            "rank": 95,
             "holders": [
               {
                 "id": "home:SF:wins:2001_04_CAR_SF",
@@ -29812,20 +29268,6 @@
                 "lastSeason": 2025,
                 "years": "2025",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:CHI:wins:2026_03_PHI_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 6,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -30489,7 +29931,7 @@
             ]
           },
           "next": {
-            "rank": 94,
+            "rank": 95,
             "tied": true
           },
           "lowerBound": false
@@ -34091,7 +33533,7 @@
           ],
           "nextHigher": {
             "length": 6,
-            "rank": 94,
+            "rank": 95,
             "holders": [
               {
                 "id": "home:SF:wins:2001_04_CAR_SF",
@@ -34147,20 +33589,6 @@
                 "lastSeason": 2025,
                 "years": "2025",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:CHI:wins:2026_03_PHI_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 6,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -34824,7 +34252,7 @@
             ]
           },
           "next": {
-            "rank": 94,
+            "rank": 95,
             "tied": true
           },
           "lowerBound": false
@@ -47299,7 +46727,7 @@
           "coverage": "1999+ · today’s 32 franchises",
           "partial": false,
           "length": 6,
-          "rank": 94,
+          "rank": 95,
           "tied": true,
           "record": 20,
           "recordHolders": [
@@ -47327,6 +46755,20 @@
                 "name": "49ers",
                 "teams": [
                   "SF"
+                ],
+                "opponent": null,
+                "length": 7,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "home:CHI:wins:2026_03_PHI_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
                 ],
                 "opponent": null,
                 "length": 7,
@@ -58536,7 +57978,7 @@
           "coverage": "1999+ · today’s 32 franchises",
           "partial": false,
           "length": 6,
-          "rank": 94,
+          "rank": 95,
           "tied": true,
           "record": 20,
           "recordHolders": [
@@ -58564,6 +58006,20 @@
                 "name": "49ers",
                 "teams": [
                   "SF"
+                ],
+                "opponent": null,
+                "length": 7,
+                "firstSeason": 2026,
+                "lastSeason": 2026,
+                "years": "2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "home:CHI:wins:2026_03_PHI_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
                 ],
                 "opponent": null,
                 "length": 7,
@@ -74989,7 +74445,7 @@
           ],
           "nextHigher": {
             "length": 6,
-            "rank": 94,
+            "rank": 95,
             "holders": [
               {
                 "id": "home:SF:wins:2001_04_CAR_SF",
@@ -75045,20 +74501,6 @@
                 "lastSeason": 2025,
                 "years": "2025",
                 "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "home:CHI:wins:2026_03_PHI_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 6,
-                "firstSeason": 2026,
-                "lastSeason": 2026,
-                "years": "2026",
-                "active": true,
                 "lowerBound": false
               },
               {
@@ -75722,7 +75164,7 @@
             ]
           },
           "next": {
-            "rank": 94,
+            "rank": 95,
             "tied": true
           },
           "lowerBound": false
@@ -81833,9 +81275,9 @@
       "date": "2026-12-25",
       "away": "GB",
       "home": "CHI",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false,
+      "awayScore": 19,
+      "homeScore": 21,
+      "completed": true,
       "location": "Home",
       "kickoff": "13:00"
     },
@@ -99324,10 +98766,9 @@
       "start": "2026-12-24",
       "end": "2026-12-28",
       "totalGames": 16,
-      "completedGames": 1,
+      "completedGames": 2,
       "pendingGames": [
         "2026_16_BUF_DEN",
-        "2026_16_GB_CHI",
         "2026_16_LA_SEA",
         "2026_16_CIN_IND",
         "2026_16_WAS_MIN",
@@ -99343,9 +98784,15 @@
         "2026_16_NYG_DET"
       ],
       "awaitingFeeds": {
-        "qbs": [],
-        "receiving": [],
-        "kicking": []
+        "qbs": [
+          "2026_16_GB_CHI"
+        ],
+        "receiving": [
+          "2026_16_GB_CHI"
+        ],
+        "kicking": [
+          "2026_16_GB_CHI"
+        ]
       },
       "events": [
         {
@@ -99519,7 +98966,7 @@
           "kind": "streak",
           "team": "CHI",
           "opponent": "GB",
-          "title": "Bears: 6 straight wins at home",
+          "title": "Bears: 7 straight wins at home",
           "detail": "Run began 2026-09-28.",
           "unit": "games",
           "href": "/nfl/what-to-watch.html#method",
@@ -99528,12 +98975,13 @@
           "season": 2026,
           "week": 16,
           "gameType": "REG",
-          "status": "pending",
+          "status": "continued",
           "before": 6,
-          "after": null,
-          "value": 6,
-          "action": "A win makes it 7; a loss or tie ends the run.",
-          "newlyNoteworthy": false
+          "after": 7,
+          "value": 7,
+          "action": "A win extended the streak: 6 → 7 wins.",
+          "newlyNoteworthy": false,
+          "sourceThrough": "2026-12-25"
         },
         {
           "id": "00-0026498:2026_16_LA_SEA",
@@ -100335,9 +99783,9 @@
         }
       ],
       "counts": {
-        "continued": 2,
+        "continued": 3,
         "ended": 2,
-        "pending": 38
+        "pending": 37
       }
     }
   ],
@@ -100349,6 +99797,6 @@
     "receiving": "/data/receiving-streaks.json",
     "kicking": "/data/kicking.json"
   },
-  "sourceHash": "68764c9c341ebfda78a39f759056ca17dab49ffe025ece559a2b9d90cdc26bef",
-  "checkedAt": "2026-12-25T14:10:45.309Z"
+  "sourceHash": "48b4782e840180f24f41b18caf0c87352dd3b168c62f5206db2f6cb192c11d1b",
+  "checkedAt": "2026-12-25T22:43:28.448Z"
 }
