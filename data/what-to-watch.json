@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "through": "2026-12-21",
+  "through": "2026-12-24",
   "thresholds": {
     "team": 5,
     "matchup": 5,
@@ -19,20 +19,6 @@
     "start": "2026-12-24",
     "end": "2026-12-28",
     "games": [
-      {
-        "id": "2026_16_HOU_PHI",
-        "season": 2026,
-        "type": "REG",
-        "week": 16,
-        "date": "2026-12-24",
-        "away": "HOU",
-        "home": "PHI",
-        "awayScore": null,
-        "homeScore": null,
-        "completed": false,
-        "location": "Home",
-        "kickoff": "20:15"
-      },
       {
         "id": "2026_16_BUF_DEN",
         "season": 2026,
@@ -246,1339 +232,6 @@
     ]
   },
   "watch": [
-    {
-      "id": "matchup:PHI:HOU:winless:2026_16_HOU_PHI",
-      "category": "matchup",
-      "team": "HOU",
-      "opponent": "PHI",
-      "href": "/nfl/what-to-watch.html#method",
-      "detail": "No earlier win in these matchup results, which begin in 1999.",
-      "sourceThrough": null,
-      "kind": "drought",
-      "value": 6,
-      "unit": "games",
-      "title": "Texans: 6 games without a win against the Eagles",
-      "drought": {
-        "since": "2002-09-29",
-        "through": "2026-12-24",
-        "elapsed": "24 years, 2 months",
-        "days": 8852,
-        "count": 6,
-        "unit": "meetings",
-        "anchor": "since first tracked winless meeting",
-        "lowerBound": true
-      },
-      "action": "A win ends the drought; a tie keeps it going.",
-      "game": "2026_16_HOU_PHI",
-      "date": "2026-12-24",
-      "season": 2026,
-      "week": 16,
-      "gameType": "REG",
-      "status": "watch",
-      "leaderboard": {
-        "label": "Matchup droughts",
-        "franchise": {
-          "scope": "HOU",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 3,
-          "tied": true,
-          "record": 9,
-          "recordHolders": [
-            {
-              "id": "matchup:IND:HOU:winless:2002_03_IND_HOU",
-              "name": "Texans",
-              "teams": [
-                "HOU"
-              ],
-              "opponent": "IND",
-              "length": 9,
-              "firstSeason": 2002,
-              "lastSeason": 2006,
-              "years": "2002–2006",
-              "active": false,
-              "lowerBound": true
-            }
-          ],
-          "nextHigher": {
-            "length": 7,
-            "rank": 2,
-            "holders": [
-              {
-                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
-                "name": "Texans",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": "TEN",
-                "length": 7,
-                "firstSeason": 2005,
-                "lastSeason": 2008,
-                "years": "2005–2008",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 2,
-            "tied": true
-          },
-          "lowerBound": true
-        },
-        "overall": {
-          "scope": "Current franchises",
-          "coverage": "1999+ · today’s 32 franchises",
-          "partial": false,
-          "length": 6,
-          "rank": 66,
-          "tied": true,
-          "record": 16,
-          "recordHolders": [
-            {
-              "id": "matchup:KC:DEN:winless:2015_10_KC_DEN",
-              "name": "Broncos",
-              "teams": [
-                "DEN"
-              ],
-              "opponent": "KC",
-              "length": 16,
-              "firstSeason": 2015,
-              "lastSeason": 2023,
-              "years": "2015–2023",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 7,
-            "rank": 33,
-            "holders": [
-              {
-                "id": "matchup:GB:SF:winless:1999_12_GB_SF",
-                "name": "49ers",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": "GB",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2010,
-                "years": "1999–2010",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:GB:CHI:winless:2000_14_GB_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "GB",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2003,
-                "years": "2000–2003",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:WAS:CHI:winless:2004_06_WAS_CHI",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "WAS",
-                "length": 7,
-                "firstSeason": 2004,
-                "lastSeason": 2016,
-                "years": "2004–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:CHI:winless:2011_02_CHI_NO",
-                "name": "Bears",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2023,
-                "years": "2011–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NE:BUF:winless:2016_08_NE_BUF",
-                "name": "Bills",
-                "teams": [
-                  "BUF"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2016,
-                "lastSeason": 2019,
-                "years": "2016–2019",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:CLE:winless:2000_07_CLE_DEN",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2015,
-                "years": "2000–2015",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:CIN:CLE:winless:2014_15_CIN_CLE",
-                "name": "Browns",
-                "teams": [
-                  "CLE"
-                ],
-                "opponent": "CIN",
-                "length": 7,
-                "firstSeason": 2014,
-                "lastSeason": 2017,
-                "years": "2014–2017",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2011,
-                "lastSeason": 2014,
-                "years": "2011–2014",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
-                "name": "Buccaneers",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": "NO",
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2021,
-                "years": "2018–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:CAR:ARI:winless:2003_15_CAR_ARI",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": "CAR",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2010,
-                "years": "2003–2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DET:ARI:winless:2017_01_ARI_DET",
-                "name": "Cardinals",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": "DET",
-                "length": 7,
-                "firstSeason": 2017,
-                "lastSeason": 2026,
-                "years": "2017–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:KC:LAC:winless:2021_15_KC_LAC",
-                "name": "Chargers",
-                "teams": [
-                  "LAC"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2021,
-                "lastSeason": 2024,
-                "years": "2021–2024",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:KC:winless:2012_12_DEN_KC",
-                "name": "Chiefs",
-                "teams": [
-                  "KC"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2012,
-                "lastSeason": 2015,
-                "years": "2012–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DAL:WAS:winless:1999_01_DAL_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "DAL",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2002,
-                "years": "1999–2002",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:KC:WAS:winless:2001_03_KC_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:PHI:WAS:winless:2001_14_PHI_WAS",
-                "name": "Commanders",
-                "teams": [
-                  "WAS"
-                ],
-                "opponent": "PHI",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2004,
-                "years": "2001–2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:DEN:DAL:winless:2001_11_DEN_DAL",
-                "name": "Cowboys",
-                "teams": [
-                  "DAL"
-                ],
-                "opponent": "DEN",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:HOU:MIA:winless:2003_01_HOU_MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "HOU",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2012,
-                "years": "2003–2012",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:MIA:winless:2010_04_NE_MIA",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2010,
-                "lastSeason": 2013,
-                "years": "2010–2013",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:BUF:MIA:winless:2018_17_MIA_BUF",
-                "name": "Dolphins",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": "BUF",
-                "length": 7,
-                "firstSeason": 2018,
-                "lastSeason": 2021,
-                "years": "2018–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:LA:ATL:winless:1999_03_ATL_STL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": "LA",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2003,
-                "years": "1999–2003",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:ATL:winless:2001_08_NE_ATL",
-                "name": "Falcons",
-                "teams": [
-                  "ATL"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:DAL:NYG:winless:2017_01_NYG_DAL",
-                "name": "Giants",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": "DAL",
-                "length": 7,
-                "firstSeason": 2017,
-                "lastSeason": 2020,
-                "years": "2017–2020",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:KC:JAX:winless:2010_07_JAX_KC",
-                "name": "Jaguars",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": "KC",
-                "length": 7,
-                "firstSeason": 2010,
-                "lastSeason": 2023,
-                "years": "2010–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:BAL:NYJ:winless:2000_17_NYJ_BAL",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": "BAL",
-                "length": 7,
-                "firstSeason": 2000,
-                "lastSeason": 2013,
-                "years": "2000–2013",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NE:NYJ:winless:2003_03_NYJ_NE",
-                "name": "Jets",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": "NE",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2006,
-                "years": "2003–2006",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:PIT:DET:winless:2001_15_DET_PIT",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "PIT",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2025,
-                "years": "2001–2025",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:SF:DET:winless:2001_08_DET_SF",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "SF",
-                "length": 7,
-                "firstSeason": 2001,
-                "lastSeason": 2012,
-                "years": "2001–2012",
-                "active": false,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:ARI:DET:winless:2006_11_DET_ARI",
-                "name": "Lions",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": "ARI",
-                "length": 7,
-                "firstSeason": 2006,
-                "lastSeason": 2015,
-                "years": "2006–2015",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:PIT:CAR:winless:1999_16_CAR_PIT",
-                "name": "Panthers",
-                "teams": [
-                  "CAR"
-                ],
-                "opponent": "PIT",
-                "length": 7,
-                "firstSeason": 1999,
-                "lastSeason": 2022,
-                "years": "1999–2022",
-                "active": true,
-                "lowerBound": true
-              },
-              {
-                "id": "matchup:NYG:LA:winless:2002_02_NYG_STL",
-                "name": "Rams",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": "NYG",
-                "length": 7,
-                "firstSeason": 2002,
-                "lastSeason": 2016,
-                "years": "2002–2016",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
-                "name": "Texans",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": "TEN",
-                "length": 7,
-                "firstSeason": 2005,
-                "lastSeason": 2008,
-                "years": "2005–2008",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "matchup:IND:TEN:winless:2003_02_TEN_IND",
-                "name": "Titans",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": "IND",
-                "length": 7,
-                "firstSeason": 2003,
-                "lastSeason": 2006,
-                "years": "2003–2006",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 33,
-            "tied": true
-          },
-          "lowerBound": true
-        },
-        "franchiseTeam": "HOU"
-      }
-    },
-    {
-      "id": "00-0039163:2026_16_HOU_PHI",
-      "category": "qb",
-      "kind": "streak",
-      "team": "HOU",
-      "value": 20,
-      "unit": "starts",
-      "title": "C.J. Stroud: 20 consecutive starts for his team",
-      "detail": "Run began 2025-11-30. Last verified 2026-12-20.",
-      "action": "Starting this game makes it 21. A different starting QB ends the run.",
-      "href": "/nfl/QBs.html#starts",
-      "sourceThrough": "2026-12-21",
-      "leaderboard": {
-        "label": "Consecutive QB starts",
-        "franchiseTeam": "HOU",
-        "franchise": {
-          "scope": "HOU",
-          "coverage": "1950+",
-          "partial": false,
-          "length": 20,
-          "rank": 7,
-          "tied": false,
-          "record": 50,
-          "recordHolders": [
-            {
-              "id": "HOU:2003_16_TEN_HOU:00-0020608",
-              "name": "David Carr",
-              "teams": [
-                "HOU"
-              ],
-              "opponent": null,
-              "length": 50,
-              "firstSeason": 2003,
-              "lastSeason": 2006,
-              "years": "2003–2006",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 22,
-            "rank": 6,
-            "holders": [
-              {
-                "id": "HOU:2012_01_MIA_HOU:00-0022787",
-                "name": "Matt Schaub",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": null,
-                "length": 22,
-                "firstSeason": 2012,
-                "lastSeason": 2013,
-                "years": "2012–2013",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 7,
-            "tied": false
-          },
-          "lowerBound": false
-        },
-        "overall": {
-          "scope": "NFL",
-          "coverage": "1950+",
-          "partial": false,
-          "length": 20,
-          "rank": 349,
-          "tied": true,
-          "record": 253,
-          "recordHolders": [
-            {
-              "id": "GB:1992-09-27_PIT_GB:00-0005106",
-              "name": "Brett Favre",
-              "teams": [
-                "GB"
-              ],
-              "opponent": null,
-              "length": 253,
-              "firstSeason": 1992,
-              "lastSeason": 2007,
-              "years": "1992–2007",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 21,
-            "rank": 325,
-            "holders": [
-              {
-                "id": "MIA:1967-11-05_MIA_BUF:historical:bobgriese",
-                "name": "Bob Griese",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1967,
-                "lastSeason": 1968,
-                "years": "1967–1968",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "SF:2022_14_TB_SF:00-0037834",
-                "name": "Brock Purdy",
-                "teams": [
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2022,
-                "lastSeason": 2023,
-                "years": "2022–2023",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "JAX:2003_04_JAX_HOU:00-0022177",
-                "name": "Byron Leftwich",
-                "teams": [
-                  "JAX"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2003,
-                "lastSeason": 2004,
-                "years": "2003–2004",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "MIA:2009_04_BUF_MIA:00-0026197",
-                "name": "Chad Henne",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2009,
-                "lastSeason": 2010,
-                "years": "2009–2010",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "NYG:1951-10-07_NYG_WAS:historical:charlieconerly",
-                "name": "Charlie Conerly",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1951,
-                "lastSeason": 1952,
-                "years": "1951–1952",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "TB:1993-09-12_TB_NYG:historical:craigerickson",
-                "name": "Craig Erickson",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1993,
-                "lastSeason": 1994,
-                "years": "1993–1994",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "MIA:1994-09-04_NE_MIA:00-0010379",
-                "name": "Dan Marino",
-                "teams": [
-                  "MIA"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1994,
-                "lastSeason": 1995,
-                "years": "1994–1995",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "SEA:1989-12-04_BUF_SEA:historical:davekrieg",
-                "name": "Dave Krieg",
-                "teams": [
-                  "SEA"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1989,
-                "lastSeason": 1991,
-                "years": "1989–1991",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "DAL:1965-10-31_DAL_PIT:historical:donmeredith",
-                "name": "Don Meredith",
-                "teams": [
-                  "DAL"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1965,
-                "lastSeason": 1966,
-                "years": "1965–1966",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "PHI:2007_14_NYG_PHI:00-0011022",
-                "name": "Donovan McNabb",
-                "teams": [
-                  "PHI"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2007,
-                "lastSeason": 2009,
-                "years": "2007–2009",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "NYG:1965-09-19_NYG_DAL:historical:earlmorrall",
-                "name": "Earl Morrall",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1965,
-                "lastSeason": 1966,
-                "years": "1965–1966",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "DET:1976-09-26_MIN_DET:historical:greglandry",
-                "name": "Greg Landry",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1976,
-                "lastSeason": 1977,
-                "years": "1976–1977",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "CHI:2010_06_SEA_CHI:00-0031076",
-                "name": "Jay Cutler",
-                "teams": [
-                  "CHI"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2010,
-                "lastSeason": 2011,
-                "years": "2010–2011",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "LV:1997-08-31_OAK_TEN:00-0005885",
-                "name": "Jeff George",
-                "teams": [
-                  "LV"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1997,
-                "lastSeason": 1998,
-                "years": "1997–1998",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "ARI:1978-10-29_ARI_PHI:historical:jimhart",
-                "name": "Jim Hart",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1978,
-                "lastSeason": 1979,
-                "years": "1978–1979",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "DEN:1996-12-15_OAK_DEN:historical:johnelway",
-                "name": "John Elway",
-                "teams": [
-                  "DEN"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1996,
-                "lastSeason": 1998,
-                "years": "1996–1998",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "NYJ:1987-10-25_NYJ_WAS:historical:kenobrien",
-                "name": "Ken O'Brien",
-                "teams": [
-                  "NYJ"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1987,
-                "lastSeason": 1988,
-                "years": "1987–1988",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "TEN:2008_02_TEN_CIN:00-0003292",
-                "name": "Kerry Collins",
-                "teams": [
-                  "TEN"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2008,
-                "lastSeason": 2009,
-                "years": "2008–2009",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "BAL:2024_01_BAL_KC:00-0034796",
-                "name": "Lamar Jackson",
-                "teams": [
-                  "BAL"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2024,
-                "lastSeason": 2025,
-                "years": "2024–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "ARI:1987-10-25_ARI_NYG:historical:neillomax",
-                "name": "Neil Lomax",
-                "teams": [
-                  "ARI"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1987,
-                "lastSeason": 1988,
-                "years": "1987–1988",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "NYG:1989-11-12_NYG_LAR:historical:philsimms",
-                "name": "Phil Simms",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1989,
-                "lastSeason": 1990,
-                "years": "1989–1990",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "LA:2010_01_ARI_STL:00-0027854",
-                "name": "Sam Bradford",
-                "teams": [
-                  "LA"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 2010,
-                "lastSeason": 2011,
-                "years": "2010–2011",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "NYG:1981-11-22_NYG_PHI:historical:scottbrunner",
-                "name": "Scott Brunner",
-                "teams": [
-                  "NYG"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1981,
-                "lastSeason": 1983,
-                "years": "1981–1983",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "TB:1999_13_MIN_TB:00-0009266",
-                "name": "Shaun King",
-                "teams": [
-                  "TB"
-                ],
-                "opponent": null,
-                "length": 21,
-                "firstSeason": 1999,
-                "lastSeason": 2000,
-                "years": "1999–2000",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 325,
-            "tied": true
-          },
-          "lowerBound": false
-        }
-      },
-      "game": "2026_16_HOU_PHI",
-      "date": "2026-12-24",
-      "season": 2026,
-      "week": 16,
-      "gameType": "REG",
-      "status": "watch"
-    },
-    {
-      "id": "00-0034383:2022_07_DET_DAL:2026_16_HOU_PHI",
-      "category": "receiving",
-      "kind": "streak",
-      "team": "HOU",
-      "value": 74,
-      "unit": "games",
-      "title": "Dalton Schultz: 74 straight appearances with a catch",
-      "detail": "Run began 2022-10-23. Last verified 2026-12-20.",
-      "action": "A catch in his next appearance makes it 75. A zero-catch appearance ends it; missed games do not.",
-      "href": "/nfl/receiving-streaks.html",
-      "sourceThrough": "2026-12-21",
-      "leaderboard": {
-        "overall": {
-          "scope": "Recorded NFL",
-          "coverage": "1999+ game logs plus documented older records",
-          "partial": true,
-          "length": 74,
-          "rank": 69,
-          "tied": true,
-          "record": 274,
-          "recordHolders": [
-            {
-              "id": "archive:00-0013639:274",
-              "name": "Jerry Rice",
-              "teams": [
-                "SF",
-                "LV"
-              ],
-              "opponent": null,
-              "length": 274,
-              "firstSeason": 1985,
-              "lastSeason": 2004,
-              "years": "1985–2004",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 75,
-            "rank": 66,
-            "holders": [
-              {
-                "id": "00-0033906:2021_05_NO_WAS",
-                "name": "Alvin Kamara",
-                "teams": [
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 75,
-                "firstSeason": 2021,
-                "lastSeason": 2026,
-                "years": "2021–2026",
-                "active": true,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0031236:2020_05_JAX_HOU",
-                "name": "Brandin Cooks",
-                "teams": [
-                  "HOU",
-                  "DAL",
-                  "NO"
-                ],
-                "opponent": null,
-                "length": 75,
-                "firstSeason": 2020,
-                "lastSeason": 2025,
-                "years": "2020–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0025389:2011_01_DET_TB",
-                "name": "Calvin Johnson",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 75,
-                "firstSeason": 2011,
-                "lastSeason": 2015,
-                "years": "2011–2015",
-                "active": false,
-                "lowerBound": true
-              }
-            ]
-          },
-          "next": {
-            "rank": 66,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "franchise": {
-          "scope": "HOU",
-          "coverage": "1999+ game logs plus documented older records",
-          "partial": true,
-          "length": 63,
-          "rank": 3,
-          "tied": false,
-          "record": 110,
-          "recordHolders": [
-            {
-              "id": "00-0030564:2013_01_HOU_SD",
-              "name": "DeAndre Hopkins",
-              "teams": [
-                "HOU"
-              ],
-              "opponent": null,
-              "length": 110,
-              "firstSeason": 2013,
-              "lastSeason": 2019,
-              "years": "2013–2019",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 69,
-            "rank": 2,
-            "holders": [
-              {
-                "id": "00-0036554:2021_14_SEA_HOU",
-                "name": "Nico Collins",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": null,
-                "length": 69,
-                "firstSeason": 2021,
-                "lastSeason": 2026,
-                "years": "2021–2026",
-                "active": true,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 3,
-            "tied": false
-          },
-          "lowerBound": false
-        },
-        "franchiseTeam": "HOU"
-      },
-      "game": "2026_16_HOU_PHI",
-      "date": "2026-12-24",
-      "season": 2026,
-      "week": 16,
-      "gameType": "REG",
-      "status": "watch"
-    },
-    {
-      "id": "00-0036554:2021_14_SEA_HOU:2026_16_HOU_PHI",
-      "category": "receiving",
-      "kind": "streak",
-      "team": "HOU",
-      "value": 69,
-      "unit": "games",
-      "title": "Nico Collins: 69 straight appearances with a catch",
-      "detail": "Run began 2021-12-12. Last verified 2026-12-20.",
-      "action": "A catch in his next appearance makes it 70. A zero-catch appearance ends it; missed games do not.",
-      "href": "/nfl/receiving-streaks.html",
-      "sourceThrough": "2026-12-21",
-      "leaderboard": {
-        "overall": {
-          "scope": "Recorded NFL",
-          "coverage": "1999+ game logs plus documented older records",
-          "partial": true,
-          "length": 69,
-          "rank": 81,
-          "tied": true,
-          "record": 274,
-          "recordHolders": [
-            {
-              "id": "archive:00-0013639:274",
-              "name": "Jerry Rice",
-              "teams": [
-                "SF",
-                "LV"
-              ],
-              "opponent": null,
-              "length": 274,
-              "firstSeason": 1985,
-              "lastSeason": 2004,
-              "years": "1985–2004",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 70,
-            "rank": 78,
-            "holders": [
-              {
-                "id": "00-0036963:2021_08_PHI_DET",
-                "name": "Amon-Ra St. Brown",
-                "teams": [
-                  "DET"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2021,
-                "lastSeason": 2025,
-                "years": "2021–2025",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0032688:2016_17_BUF_NYJ",
-                "name": "Robbie Chosen",
-                "teams": [
-                  "NYJ",
-                  "CAR"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2016,
-                "lastSeason": 2021,
-                "years": "2016–2021",
-                "active": false,
-                "lowerBound": false
-              },
-              {
-                "id": "00-0026364:2010_01_MIA_BUF",
-                "name": "Steve Johnson",
-                "teams": [
-                  "BUF",
-                  "SF"
-                ],
-                "opponent": null,
-                "length": 70,
-                "firstSeason": 2010,
-                "lastSeason": 2014,
-                "years": "2010–2014",
-                "active": false,
-                "lowerBound": true
-              }
-            ]
-          },
-          "next": {
-            "rank": 78,
-            "tied": true
-          },
-          "lowerBound": false
-        },
-        "franchise": {
-          "scope": "HOU",
-          "coverage": "1999+ game logs plus documented older records",
-          "partial": true,
-          "length": 69,
-          "rank": 2,
-          "tied": false,
-          "record": 110,
-          "recordHolders": [
-            {
-              "id": "00-0030564:2013_01_HOU_SD",
-              "name": "DeAndre Hopkins",
-              "teams": [
-                "HOU"
-              ],
-              "opponent": null,
-              "length": 110,
-              "firstSeason": 2013,
-              "lastSeason": 2019,
-              "years": "2013–2019",
-              "active": false,
-              "lowerBound": false
-            }
-          ],
-          "nextHigher": {
-            "length": 110,
-            "rank": 1,
-            "holders": [
-              {
-                "id": "00-0030564:2013_01_HOU_SD",
-                "name": "DeAndre Hopkins",
-                "teams": [
-                  "HOU"
-                ],
-                "opponent": null,
-                "length": 110,
-                "firstSeason": 2013,
-                "lastSeason": 2019,
-                "years": "2013–2019",
-                "active": false,
-                "lowerBound": false
-              }
-            ]
-          },
-          "next": {
-            "rank": 2,
-            "tied": false
-          },
-          "lowerBound": false
-        },
-        "franchiseTeam": "HOU"
-      },
-      "game": "2026_16_HOU_PHI",
-      "date": "2026-12-24",
-      "season": 2026,
-      "week": 16,
-      "gameType": "REG",
-      "status": "watch"
-    },
     {
       "id": "00-0034857:2026_16_BUF_DEN",
       "category": "qb",
@@ -12398,6 +11051,589 @@
     }
   ],
   "ended": [
+    {
+      "id": "matchup:PHI:HOU:winless:2026_16_HOU_PHI",
+      "category": "matchup",
+      "team": "HOU",
+      "opponent": "PHI",
+      "href": "/nfl/what-to-watch.html#method",
+      "detail": "No earlier win in these matchup results, which begin in 1999.",
+      "sourceThrough": "2026-12-24",
+      "kind": "drought",
+      "value": 6,
+      "unit": "games",
+      "title": "Texans: 6 games without a win against the Eagles",
+      "drought": {
+        "since": "2002-09-29",
+        "through": "2026-12-24",
+        "elapsed": "24 years, 2 months",
+        "days": 8852,
+        "count": 6,
+        "unit": "meetings",
+        "anchor": "since first tracked winless meeting",
+        "lowerBound": true
+      },
+      "action": "The Texans won, ending the run.",
+      "game": "2026_16_HOU_PHI",
+      "date": "2026-12-24",
+      "season": 2026,
+      "week": 16,
+      "gameType": "REG",
+      "status": "ended",
+      "result": "Texans 17, Eagles 13",
+      "leaderboard": {
+        "label": "Matchup droughts",
+        "franchise": {
+          "scope": "HOU",
+          "coverage": "1999+ · today’s 32 franchises",
+          "partial": false,
+          "length": 6,
+          "rank": 3,
+          "tied": true,
+          "record": 9,
+          "recordHolders": [
+            {
+              "id": "matchup:IND:HOU:winless:2002_03_IND_HOU",
+              "name": "Texans",
+              "teams": [
+                "HOU"
+              ],
+              "opponent": "IND",
+              "length": 9,
+              "firstSeason": 2002,
+              "lastSeason": 2006,
+              "years": "2002–2006",
+              "active": false,
+              "lowerBound": true
+            }
+          ],
+          "nextHigher": {
+            "length": 7,
+            "rank": 2,
+            "holders": [
+              {
+                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
+                "name": "Texans",
+                "teams": [
+                  "HOU"
+                ],
+                "opponent": "TEN",
+                "length": 7,
+                "firstSeason": 2005,
+                "lastSeason": 2008,
+                "years": "2005–2008",
+                "active": false,
+                "lowerBound": false
+              }
+            ]
+          },
+          "next": {
+            "rank": 2,
+            "tied": true
+          },
+          "lowerBound": true
+        },
+        "overall": {
+          "scope": "Current franchises",
+          "coverage": "1999+ · today’s 32 franchises",
+          "partial": false,
+          "length": 6,
+          "rank": 66,
+          "tied": true,
+          "record": 16,
+          "recordHolders": [
+            {
+              "id": "matchup:KC:DEN:winless:2015_10_KC_DEN",
+              "name": "Broncos",
+              "teams": [
+                "DEN"
+              ],
+              "opponent": "KC",
+              "length": 16,
+              "firstSeason": 2015,
+              "lastSeason": 2023,
+              "years": "2015–2023",
+              "active": false,
+              "lowerBound": false
+            }
+          ],
+          "nextHigher": {
+            "length": 7,
+            "rank": 33,
+            "holders": [
+              {
+                "id": "matchup:GB:SF:winless:1999_12_GB_SF",
+                "name": "49ers",
+                "teams": [
+                  "SF"
+                ],
+                "opponent": "GB",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2010,
+                "years": "1999–2010",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:GB:CHI:winless:2000_14_GB_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "GB",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2003,
+                "years": "2000–2003",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:WAS:CHI:winless:2004_06_WAS_CHI",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "WAS",
+                "length": 7,
+                "firstSeason": 2004,
+                "lastSeason": 2016,
+                "years": "2004–2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:CHI:winless:2011_02_CHI_NO",
+                "name": "Bears",
+                "teams": [
+                  "CHI"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2023,
+                "years": "2011–2023",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NE:BUF:winless:2016_08_NE_BUF",
+                "name": "Bills",
+                "teams": [
+                  "BUF"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2016,
+                "lastSeason": 2019,
+                "years": "2016–2019",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:CLE:winless:2000_07_CLE_DEN",
+                "name": "Browns",
+                "teams": [
+                  "CLE"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2015,
+                "years": "2000–2015",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:CIN:CLE:winless:2014_15_CIN_CLE",
+                "name": "Browns",
+                "teams": [
+                  "CLE"
+                ],
+                "opponent": "CIN",
+                "length": 7,
+                "firstSeason": 2014,
+                "lastSeason": 2017,
+                "years": "2014–2017",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:TB:winless:2011_09_TB_NO",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2011,
+                "lastSeason": 2014,
+                "years": "2011–2014",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:NO:TB:winless:2018_14_NO_TB",
+                "name": "Buccaneers",
+                "teams": [
+                  "TB"
+                ],
+                "opponent": "NO",
+                "length": 7,
+                "firstSeason": 2018,
+                "lastSeason": 2021,
+                "years": "2018–2021",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:CAR:ARI:winless:2003_15_CAR_ARI",
+                "name": "Cardinals",
+                "teams": [
+                  "ARI"
+                ],
+                "opponent": "CAR",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2010,
+                "years": "2003–2010",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DET:ARI:winless:2017_01_ARI_DET",
+                "name": "Cardinals",
+                "teams": [
+                  "ARI"
+                ],
+                "opponent": "DET",
+                "length": 7,
+                "firstSeason": 2017,
+                "lastSeason": 2026,
+                "years": "2017–2026",
+                "active": true,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:KC:LAC:winless:2021_15_KC_LAC",
+                "name": "Chargers",
+                "teams": [
+                  "LAC"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2021,
+                "lastSeason": 2024,
+                "years": "2021–2024",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:KC:winless:2012_12_DEN_KC",
+                "name": "Chiefs",
+                "teams": [
+                  "KC"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2012,
+                "lastSeason": 2015,
+                "years": "2012–2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DAL:WAS:winless:1999_01_DAL_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "DAL",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2002,
+                "years": "1999–2002",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:KC:WAS:winless:2001_03_KC_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:PHI:WAS:winless:2001_14_PHI_WAS",
+                "name": "Commanders",
+                "teams": [
+                  "WAS"
+                ],
+                "opponent": "PHI",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2004,
+                "years": "2001–2004",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:DEN:DAL:winless:2001_11_DEN_DAL",
+                "name": "Cowboys",
+                "teams": [
+                  "DAL"
+                ],
+                "opponent": "DEN",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:HOU:MIA:winless:2003_01_HOU_MIA",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "HOU",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2012,
+                "years": "2003–2012",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:MIA:winless:2010_04_NE_MIA",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2010,
+                "lastSeason": 2013,
+                "years": "2010–2013",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:BUF:MIA:winless:2018_17_MIA_BUF",
+                "name": "Dolphins",
+                "teams": [
+                  "MIA"
+                ],
+                "opponent": "BUF",
+                "length": 7,
+                "firstSeason": 2018,
+                "lastSeason": 2021,
+                "years": "2018–2021",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:LA:ATL:winless:1999_03_ATL_STL",
+                "name": "Falcons",
+                "teams": [
+                  "ATL"
+                ],
+                "opponent": "LA",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2003,
+                "years": "1999–2003",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:ATL:winless:2001_08_NE_ATL",
+                "name": "Falcons",
+                "teams": [
+                  "ATL"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:DAL:NYG:winless:2017_01_NYG_DAL",
+                "name": "Giants",
+                "teams": [
+                  "NYG"
+                ],
+                "opponent": "DAL",
+                "length": 7,
+                "firstSeason": 2017,
+                "lastSeason": 2020,
+                "years": "2017–2020",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:KC:JAX:winless:2010_07_JAX_KC",
+                "name": "Jaguars",
+                "teams": [
+                  "JAX"
+                ],
+                "opponent": "KC",
+                "length": 7,
+                "firstSeason": 2010,
+                "lastSeason": 2023,
+                "years": "2010–2023",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:BAL:NYJ:winless:2000_17_NYJ_BAL",
+                "name": "Jets",
+                "teams": [
+                  "NYJ"
+                ],
+                "opponent": "BAL",
+                "length": 7,
+                "firstSeason": 2000,
+                "lastSeason": 2013,
+                "years": "2000–2013",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NE:NYJ:winless:2003_03_NYJ_NE",
+                "name": "Jets",
+                "teams": [
+                  "NYJ"
+                ],
+                "opponent": "NE",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2006,
+                "years": "2003–2006",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:PIT:DET:winless:2001_15_DET_PIT",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "PIT",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2025,
+                "years": "2001–2025",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:SF:DET:winless:2001_08_DET_SF",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "SF",
+                "length": 7,
+                "firstSeason": 2001,
+                "lastSeason": 2012,
+                "years": "2001–2012",
+                "active": false,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:ARI:DET:winless:2006_11_DET_ARI",
+                "name": "Lions",
+                "teams": [
+                  "DET"
+                ],
+                "opponent": "ARI",
+                "length": 7,
+                "firstSeason": 2006,
+                "lastSeason": 2015,
+                "years": "2006–2015",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:PIT:CAR:winless:1999_16_CAR_PIT",
+                "name": "Panthers",
+                "teams": [
+                  "CAR"
+                ],
+                "opponent": "PIT",
+                "length": 7,
+                "firstSeason": 1999,
+                "lastSeason": 2022,
+                "years": "1999–2022",
+                "active": true,
+                "lowerBound": true
+              },
+              {
+                "id": "matchup:NYG:LA:winless:2002_02_NYG_STL",
+                "name": "Rams",
+                "teams": [
+                  "LA"
+                ],
+                "opponent": "NYG",
+                "length": 7,
+                "firstSeason": 2002,
+                "lastSeason": 2016,
+                "years": "2002–2016",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:TEN:HOU:winless:2005_05_TEN_HOU",
+                "name": "Texans",
+                "teams": [
+                  "HOU"
+                ],
+                "opponent": "TEN",
+                "length": 7,
+                "firstSeason": 2005,
+                "lastSeason": 2008,
+                "years": "2005–2008",
+                "active": false,
+                "lowerBound": false
+              },
+              {
+                "id": "matchup:IND:TEN:winless:2003_02_TEN_IND",
+                "name": "Titans",
+                "teams": [
+                  "TEN"
+                ],
+                "opponent": "IND",
+                "length": 7,
+                "firstSeason": 2003,
+                "lastSeason": 2006,
+                "years": "2003–2006",
+                "active": false,
+                "lowerBound": false
+              }
+            ]
+          },
+          "next": {
+            "rank": 33,
+            "tied": true
+          },
+          "lowerBound": true
+        },
+        "franchiseTeam": "HOU"
+      }
+    },
     {
       "id": "home:KC:wins:2026_15_NE_KC",
       "category": "team",
@@ -39990,7 +39226,7 @@
                 "firstSeason": 2002,
                 "lastSeason": 2022,
                 "years": "2002–2022",
-                "active": true,
+                "active": false,
                 "lowerBound": true
               },
               {
@@ -44450,7 +43686,7 @@
                 "firstSeason": 2002,
                 "lastSeason": 2022,
                 "years": "2002–2022",
-                "active": true,
+                "active": false,
                 "lowerBound": true
               },
               {
@@ -60963,7 +60199,7 @@
                 "firstSeason": 2002,
                 "lastSeason": 2022,
                 "years": "2002–2022",
-                "active": true,
+                "active": false,
                 "lowerBound": true
               },
               {
@@ -65216,7 +64452,7 @@
                 "firstSeason": 2002,
                 "lastSeason": 2022,
                 "years": "2002–2022",
-                "active": true,
+                "active": false,
                 "lowerBound": true
               },
               {
@@ -66261,7 +65497,7 @@
                 "firstSeason": 2002,
                 "lastSeason": 2022,
                 "years": "2002–2022",
-                "active": true,
+                "active": false,
                 "lowerBound": true
               },
               {
@@ -82373,9 +81609,9 @@
       "date": "2026-12-24",
       "away": "HOU",
       "home": "PHI",
-      "awayScore": null,
-      "homeScore": null,
-      "completed": false,
+      "awayScore": 17,
+      "homeScore": 13,
+      "completed": true,
       "location": "Home",
       "kickoff": "20:15"
     },
@@ -99878,9 +99114,8 @@
       "start": "2026-12-24",
       "end": "2026-12-28",
       "totalGames": 16,
-      "completedGames": 0,
+      "completedGames": 1,
       "pendingGames": [
-        "2026_16_HOU_PHI",
         "2026_16_BUF_DEN",
         "2026_16_GB_CHI",
         "2026_16_LA_SEA",
@@ -99898,77 +99133,17 @@
         "2026_16_NYG_DET"
       ],
       "awaitingFeeds": {
-        "qbs": [],
-        "receiving": [],
-        "kicking": []
+        "qbs": [
+          "2026_16_HOU_PHI"
+        ],
+        "receiving": [
+          "2026_16_HOU_PHI"
+        ],
+        "kicking": [
+          "2026_16_HOU_PHI"
+        ]
       },
       "events": [
-        {
-          "id": "00-0034383:2022_07_DET_DAL:2026_16_HOU_PHI",
-          "category": "receiving",
-          "kind": "streak",
-          "team": "HOU",
-          "title": "Dalton Schultz: 74 straight appearances with a catch",
-          "detail": "Run began 2022-10-23. Last verified 2026-12-20.",
-          "unit": "games",
-          "href": "/nfl/receiving-streaks.html",
-          "game": "2026_16_HOU_PHI",
-          "date": "2026-12-24",
-          "season": 2026,
-          "week": 16,
-          "gameType": "REG",
-          "status": "pending",
-          "before": 74,
-          "after": null,
-          "value": 74,
-          "action": "A catch in his next appearance makes it 75. A zero-catch appearance ends it; missed games do not.",
-          "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-21"
-        },
-        {
-          "id": "00-0036554:2021_14_SEA_HOU:2026_16_HOU_PHI",
-          "category": "receiving",
-          "kind": "streak",
-          "team": "HOU",
-          "title": "Nico Collins: 69 straight appearances with a catch",
-          "detail": "Run began 2021-12-12. Last verified 2026-12-20.",
-          "unit": "games",
-          "href": "/nfl/receiving-streaks.html",
-          "game": "2026_16_HOU_PHI",
-          "date": "2026-12-24",
-          "season": 2026,
-          "week": 16,
-          "gameType": "REG",
-          "status": "pending",
-          "before": 69,
-          "after": null,
-          "value": 69,
-          "action": "A catch in his next appearance makes it 70. A zero-catch appearance ends it; missed games do not.",
-          "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-21"
-        },
-        {
-          "id": "00-0039163:2026_16_HOU_PHI",
-          "category": "qb",
-          "kind": "streak",
-          "team": "HOU",
-          "title": "C.J. Stroud: 20 consecutive starts for his team",
-          "detail": "Run began 2025-11-30. Last verified 2026-12-20.",
-          "unit": "starts",
-          "href": "/nfl/QBs.html#starts",
-          "game": "2026_16_HOU_PHI",
-          "date": "2026-12-24",
-          "season": 2026,
-          "week": 16,
-          "gameType": "REG",
-          "status": "pending",
-          "before": 20,
-          "after": null,
-          "value": 20,
-          "action": "Starting this game makes it 21. A different starting QB ends the run.",
-          "newlyNoteworthy": false,
-          "sourceThrough": "2026-12-21"
-        },
         {
           "id": "matchup:PHI:HOU:winless:2026_16_HOU_PHI",
           "category": "matchup",
@@ -99984,11 +99159,11 @@
           "season": 2026,
           "week": 16,
           "gameType": "REG",
-          "status": "pending",
+          "status": "ended",
           "before": 6,
-          "after": null,
+          "after": 6,
           "value": 6,
-          "action": "A win ends the drought; a tie keeps it going.",
+          "action": "The Texans won, ending the run.",
           "newlyNoteworthy": false,
           "drought": {
             "since": "2002-09-29",
@@ -99999,7 +99174,8 @@
             "unit": "meetings",
             "anchor": "since first tracked winless meeting",
             "lowerBound": true
-          }
+          },
+          "sourceThrough": "2026-12-24"
         },
         {
           "id": "00-0034857:2026_16_BUF_DEN",
@@ -100890,8 +100066,8 @@
       ],
       "counts": {
         "continued": 0,
-        "ended": 0,
-        "pending": 42
+        "ended": 1,
+        "pending": 38
       }
     }
   ],
@@ -100903,6 +100079,6 @@
     "receiving": "/data/receiving-streaks.json",
     "kicking": "/data/kicking.json"
   },
-  "sourceHash": "5cab5f136f3b276761dc9486f87e0c9b30a8fcaf226068b3c59fdbd946cfef1b",
-  "checkedAt": "2026-12-22T14:28:47.684Z"
+  "sourceHash": "5fdba46e075872369afb35c3c53ad77b025686b79c6e744cd2ba60db84f0e663",
+  "checkedAt": "2026-12-25T05:41:57.762Z"
 }
