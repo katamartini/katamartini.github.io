@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 16,
-  "sourceHash": "dbba298ef773793f742a79923395d9e134ad0ee5f838cbddf2d145270533e7fa",
+  "sourceHash": "5c056ba70b42d47af2dcf667bd651d367df1c97f7834a2eafef266b6d3fbe3db",
   "careerYards": [
     0,
     26,
@@ -867,6 +867,16 @@ window.JJ23K_DATA = {
     ],
     [
       76,
+      "DJ Moore",
+      9010,
+      661,
+      13.6,
+      49,
+      797,
+      29
+    ],
+    [
+      77,
       "Harold Carmichael",
       8985,
       590,
@@ -876,7 +886,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      77,
+      78,
       "Mark Clayton",
       8974,
       582,
@@ -886,7 +896,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      78,
+      79,
       "Fred Biletnikoff",
       8974,
       589,
@@ -896,7 +906,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      79,
+      80,
       "Wes Chandler",
       8966,
       559,
@@ -906,7 +916,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      80,
+      81,
       "Roy Green",
       8965,
       559,
@@ -914,16 +924,6 @@ window.JJ23K_DATA = {
       66,
       null,
       null
-    ],
-    [
-      81,
-      "DJ Moore",
-      8940,
-      658,
-      13.6,
-      48,
-      727,
-      24
     ],
     [
       82,
@@ -1007,6 +1007,16 @@ window.JJ23K_DATA = {
     ],
     [
       90,
+      "Cooper Kupp",
+      8751,
+      717,
+      12.2,
+      65,
+      382,
+      11
+    ],
+    [
+      91,
       "Joe Horn",
       8744,
       603,
@@ -1014,16 +1024,6 @@ window.JJ23K_DATA = {
       58,
       null,
       null
-    ],
-    [
-      91,
-      "Cooper Kupp",
-      8739,
-      716,
-      12.2,
-      65,
-      370,
-      10
     ],
     [
       92,
