@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 16,
-  "sourceHash": "5c056ba70b42d47af2dcf667bd651d367df1c97f7834a2eafef266b6d3fbe3db",
+  "sourceHash": "0a468fd679c1d2ff3b9ee8071e8e184476cce190b755aec80f5e76d88296187d",
   "careerYards": [
     0,
     26,
@@ -112,7 +112,8 @@ window.JJ23K_DATA = {
     9107,
     9326,
     9409,
-    9463
+    9463,
+    9522
   ],
   "leaders": [
     [
@@ -418,11 +419,11 @@ window.JJ23K_DATA = {
     [
       31,
       "Stefon Diggs",
-      12153,
-      1001,
+      12160,
+      1002,
       12.1,
       80,
-      649,
+      656,
       7
     ],
     [
@@ -757,6 +758,16 @@ window.JJ23K_DATA = {
     ],
     [
       65,
+      "Justin Jefferson",
+      9522,
+      668,
+      14.3,
+      48,
+      1042,
+      33
+    ],
+    [
+      66,
       "Amani Toomer",
       9497,
       668,
@@ -764,16 +775,6 @@ window.JJ23K_DATA = {
       54,
       null,
       null
-    ],
-    [
-      66,
-      "Justin Jefferson",
-      9463,
-      662,
-      14.3,
-      48,
-      983,
-      32
     ],
     [
       67,
