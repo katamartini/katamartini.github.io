@@ -3,7 +3,7 @@ window.JJ23K_DATA = {
   "schemaVersion": 4,
   "season": 2026,
   "throughWeek": 16,
-  "sourceHash": "0a468fd679c1d2ff3b9ee8071e8e184476cce190b755aec80f5e76d88296187d",
+  "sourceHash": "0c0063511594c8847dd6b4edbb7f5bb83f64394f71e9cdc23aad87a9e79fe951",
   "careerYards": [
     0,
     26,
@@ -249,11 +249,11 @@ window.JJ23K_DATA = {
     [
       14,
       "Travis Kelce",
-      13835,
-      1140,
+      13895,
+      1146,
       12.1,
       87,
-      833,
+      893,
       9
     ],
     [
@@ -368,6 +368,16 @@ window.JJ23K_DATA = {
     ],
     [
       26,
+      "Keenan Allen",
+      12734,
+      1124,
+      11.3,
+      72,
+      683,
+      7
+    ],
+    [
+      27,
       "Art Monk",
       12721,
       940,
@@ -375,16 +385,6 @@ window.JJ23K_DATA = {
       68,
       null,
       null
-    ],
-    [
-      27,
-      "Keenan Allen",
-      12655,
-      1117,
-      11.3,
-      72,
-      604,
-      6
     ],
     [
       28,
@@ -958,6 +958,16 @@ window.JJ23K_DATA = {
     ],
     [
       85,
+      "CeeDee Lamb",
+      8850,
+      677,
+      13.1,
+      51,
+      1434,
+      34
+    ],
+    [
+      86,
       "Terry Glenn",
       8823,
       593,
@@ -967,7 +977,7 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      86,
+      87,
       "Terance Mathis",
       8809,
       689,
@@ -977,23 +987,13 @@ window.JJ23K_DATA = {
       null
     ],
     [
-      87,
-      "CeeDee Lamb",
-      8778,
-      673,
-      13,
-      51,
-      1362,
-      32
-    ],
-    [
       88,
       "George Kittle",
-      8770,
-      654,
+      8797,
+      656,
       13.4,
       63,
-      762,
+      789,
       20
     ],
     [
