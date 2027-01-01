@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-31T14:48:16.095Z",
+  "checkedAt": "2027-01-01T15:14:11.137Z",
   "season": 2026,
-  "through": "2026-12-28",
+  "through": "2026-12-31",
   "rosterWeek": 17,
   "rosterWeeks": {
     "ARI": 17,
@@ -229,6 +229,33 @@
       }
     },
     {
+      "id": "00-0036442",
+      "espn": "3915511",
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "since": 2020,
+      "seasons": 7,
+      "status": "ACT",
+      "rosterWeek": 17,
+      "length": 22,
+      "start": {
+        "id": "2025_13_CIN_BAL",
+        "event": "401772930",
+        "date": "2025-11-27",
+        "season": 2025,
+        "week": 13,
+        "opponent": "BAL"
+      },
+      "last": {
+        "id": "2026_17_BAL_CIN",
+        "event": "401873156",
+        "date": "2026-12-31",
+        "season": 2026,
+        "week": 17,
+        "opponent": "BAL"
+      }
+    },
+    {
       "id": "00-0039163",
       "espn": "4432577",
       "name": "C.J. Stroud",
@@ -253,33 +280,6 @@
         "season": 2026,
         "week": 16,
         "opponent": "PHI"
-      }
-    },
-    {
-      "id": "00-0036442",
-      "espn": "3915511",
-      "name": "Joe Burrow",
-      "team": "CIN",
-      "since": 2020,
-      "seasons": 7,
-      "status": "ACT",
-      "rosterWeek": 17,
-      "length": 21,
-      "start": {
-        "id": "2025_13_CIN_BAL",
-        "event": "401772930",
-        "date": "2025-11-27",
-        "season": 2025,
-        "week": 13,
-        "opponent": "BAL"
-      },
-      "last": {
-        "id": "2026_16_CIN_IND",
-        "event": "401873145",
-        "date": "2026-12-26",
-        "season": 2026,
-        "week": 16,
-        "opponent": "IND"
       }
     },
     {
@@ -472,6 +472,33 @@
       }
     },
     {
+      "id": "00-0033119",
+      "espn": "2578570",
+      "name": "Jacoby Brissett",
+      "team": "BAL",
+      "since": 2026,
+      "seasons": 1,
+      "status": "ACT",
+      "rosterWeek": 17,
+      "length": 7,
+      "start": {
+        "id": "2026_10_LAC_BAL",
+        "event": "401873065",
+        "date": "2026-11-16",
+        "season": 2026,
+        "week": 10,
+        "opponent": "LAC"
+      },
+      "last": {
+        "id": "2026_17_BAL_CIN",
+        "event": "401873156",
+        "date": "2026-12-31",
+        "season": 2026,
+        "week": 17,
+        "opponent": "CIN"
+      }
+    },
+    {
       "id": "00-0029604",
       "espn": "14880",
       "name": "Kirk Cousins",
@@ -523,33 +550,6 @@
         "season": 2026,
         "week": 16,
         "opponent": "TEN"
-      }
-    },
-    {
-      "id": "00-0033119",
-      "espn": "2578570",
-      "name": "Jacoby Brissett",
-      "team": "BAL",
-      "since": 2026,
-      "seasons": 1,
-      "status": "ACT",
-      "rosterWeek": 17,
-      "length": 6,
-      "start": {
-        "id": "2026_10_LAC_BAL",
-        "event": "401873065",
-        "date": "2026-11-16",
-        "season": 2026,
-        "week": 10,
-        "opponent": "LAC"
-      },
-      "last": {
-        "id": "2026_16_CLE_BAL",
-        "event": "401873149",
-        "date": "2026-12-27",
-        "season": 2026,
-        "week": 16,
-        "opponent": "CLE"
       }
     },
     {
@@ -2041,7 +2041,7 @@
     "firstSeason": 1950,
     "lastCompleteSeason": 2025,
     "recentComplete": true,
-    "through": "2026-12-28",
+    "through": "2026-12-31",
     "sources": [
       "https://raw.githubusercontent.com/greerreNFL/nfeloqb/b88af41f71bc95e25826869fd8ceca8a80939ac6/qb_elos.csv",
       "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
@@ -2372,6 +2372,7 @@
       {"id":"KC:2019_10_KC_TEN:00-0033873","playerId":"00-0033873","name":"Patrick Mahomes","team":"KC","length":22,"start":{"id":"2019_10_KC_TEN","date":"2019-11-10","season":2019,"week":10,"opponent":"TEN"},"last":{"id":"2020_16_ATL_KC","date":"2020-12-27","season":2020,"week":16,"opponent":"ATL"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NE:2022_07_CHI_NE:00-0036972","playerId":"00-0036972","name":"Mac Jones","team":"NE","length":22,"start":{"id":"2022_07_CHI_NE","date":"2022-10-24","season":2022,"week":7,"opponent":"CHI"},"last":{"id":"2023_12_NE_NYG","date":"2023-11-26","season":2023,"week":12,"opponent":"NYG"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NO:2023_01_TEN_NO:00-0031280","playerId":"00-0031280","name":"Derek Carr","team":"NO","length":22,"start":{"id":"2023_01_TEN_NO","date":"2023-09-10","season":2023,"week":1,"opponent":"TEN"},"last":{"id":"2024_05_NO_KC","date":"2024-10-07","season":2024,"week":5,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":false},
+      {"id":"CIN:2025_13_CIN_BAL:00-0036442","playerId":"00-0036442","name":"Joe Burrow","team":"CIN","length":22,"start":{"id":"2025_13_CIN_BAL","date":"2025-11-27","season":2025,"week":13,"opponent":"BAL"},"last":{"id":"2026_17_BAL_CIN","date":"2026-12-31","season":2026,"week":17,"opponent":"BAL"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"NYG:1951-10-07_NYG_WAS:historical:charlieconerly","playerId":"historical:charlieconerly","name":"Charlie Conerly","team":"NYG","length":21,"start":{"id":"1951-10-07_NYG_WAS","date":"1951-10-07","season":1951,"week":null,"opponent":"WAS"},"last":{"id":"1952-11-30_NYG_PIT","date":"1952-11-30","season":1952,"week":null,"opponent":"PIT"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYG:1965-09-19_NYG_DAL:historical:earlmorrall","playerId":"historical:earlmorrall","name":"Earl Morrall","team":"NYG","length":21,"start":{"id":"1965-09-19_NYG_DAL","date":"1965-09-19","season":1965,"week":null,"opponent":"DAL"},"last":{"id":"1966-10-23_PHI_NYG","date":"1966-10-23","season":1966,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DAL:1965-10-31_DAL_PIT:historical:donmeredith","playerId":"historical:donmeredith","name":"Don Meredith","team":"DAL","length":21,"start":{"id":"1965-10-31_DAL_PIT","date":"1965-10-31","season":1965,"week":null,"opponent":"PIT"},"last":{"id":"1966-12-11_WAS_DAL","date":"1966-12-11","season":1966,"week":null,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":false},
@@ -2396,7 +2397,6 @@
       {"id":"CHI:2010_06_SEA_CHI:00-0031076","playerId":"00-0031076","name":"Jay Cutler","team":"CHI","length":21,"start":{"id":"2010_06_SEA_CHI","date":"2010-10-17","season":2010,"week":6,"opponent":"SEA"},"last":{"id":"2011_11_SD_CHI","date":"2011-11-20","season":2011,"week":11,"opponent":"LAC"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"SF:2022_14_TB_SF:00-0037834","playerId":"00-0037834","name":"Brock Purdy","team":"SF","length":21,"start":{"id":"2022_14_TB_SF","date":"2022-12-11","season":2022,"week":14,"opponent":"TB"},"last":{"id":"2023_17_SF_WAS","date":"2023-12-31","season":2023,"week":17,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"BAL:2024_01_BAL_KC:00-0034796","playerId":"00-0034796","name":"Lamar Jackson","team":"BAL","length":21,"start":{"id":"2024_01_BAL_KC","date":"2024-09-05","season":2024,"week":1,"opponent":"KC"},"last":{"id":"2025_04_BAL_KC","date":"2025-09-28","season":2025,"week":4,"opponent":"KC"},"startKnown":true,"endKnown":true,"active":false},
-      {"id":"CIN:2025_13_CIN_BAL:00-0036442","playerId":"00-0036442","name":"Joe Burrow","team":"CIN","length":21,"start":{"id":"2025_13_CIN_BAL","date":"2025-11-27","season":2025,"week":13,"opponent":"BAL"},"last":{"id":"2026_16_CIN_IND","date":"2026-12-26","season":2026,"week":16,"opponent":"IND"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"HOU:2025_13_HOU_IND:00-0039163","playerId":"00-0039163","name":"C.J. Stroud","team":"HOU","length":21,"start":{"id":"2025_13_HOU_IND","date":"2025-11-30","season":2025,"week":13,"opponent":"IND"},"last":{"id":"2026_16_HOU_PHI","date":"2026-12-24","season":2026,"week":16,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"WAS:1956-12-23_WAS_IND:historical:eddielebaron","playerId":"historical:eddielebaron","name":"Eddie LeBaron","team":"WAS","length":20,"start":{"id":"1956-12-23_WAS_IND","date":"1956-12-23","season":1956,"week":null,"opponent":"IND"},"last":{"id":"1958-11-09_ARI_WAS","date":"1958-11-09","season":1958,"week":null,"opponent":"ARI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CLE:1963-11-24_DAL_CLE:historical:frankryan","playerId":"historical:frankryan","name":"Frank Ryan","team":"CLE","length":20,"start":{"id":"1963-11-24_DAL_CLE","date":"1963-11-24","season":1963,"week":null,"opponent":"DAL"},"last":{"id":"1965-09-26_ARI_CLE","date":"1965-09-26","season":1965,"week":null,"opponent":"ARI"},"startKnown":true,"endKnown":true,"active":false},
@@ -3282,6 +3282,7 @@
       {"id":"CLE:2025_12_CLE_LV:00-0040668","playerId":"00-0040668","name":"Shedeur Sanders","team":"CLE","length":7,"start":{"id":"2025_12_CLE_LV","date":"2025-11-23","season":2025,"week":12,"opponent":"LV"},"last":{"id":"2025_18_CLE_CIN","date":"2026-01-04","season":2025,"week":18,"opponent":"CIN"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"NYG:2025_13_NYG_NE:00-0040691","playerId":"00-0040691","name":"Jaxson Dart","team":"NYG","length":7,"start":{"id":"2025_13_NYG_NE","date":"2025-12-01","season":2025,"week":13,"opponent":"NE"},"last":{"id":"2026_02_NYG_LA","date":"2026-09-21","season":2026,"week":2,"opponent":"LA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"MIN:2026_10_MIN_GB:00-0029604","playerId":"00-0029604","name":"Kirk Cousins","team":"MIN","length":7,"start":{"id":"2026_10_MIN_GB","date":"2026-11-15","season":2026,"week":10,"opponent":"GB"},"last":{"id":"2026_16_WAS_MIN","date":"2026-12-26","season":2026,"week":16,"opponent":"WAS"},"startKnown":true,"endKnown":true,"active":true},
+      {"id":"BAL:2026_10_LAC_BAL:00-0033119","playerId":"00-0033119","name":"Jacoby Brissett","team":"BAL","length":7,"start":{"id":"2026_10_LAC_BAL","date":"2026-11-16","season":2026,"week":10,"opponent":"LAC"},"last":{"id":"2026_17_BAL_CIN","date":"2026-12-31","season":2026,"week":17,"opponent":"CIN"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"CHI:1952-09-28_CHI_GB:historical:bobwilliams","playerId":"historical:bobwilliams","name":"Bob Williams","team":"CHI","length":6,"start":{"id":"1952-09-28_CHI_GB","date":"1952-09-28","season":1952,"week":null,"opponent":"GB"},"last":{"id":"1952-11-02_CHI_SF","date":"1952-11-02","season":1952,"week":null,"opponent":"SF"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DET:1953-11-15_DET_GB:historical:bobbylayne","playerId":"historical:bobbylayne","name":"Bobby Layne","team":"DET","length":6,"start":{"id":"1953-11-15_DET_GB","date":"1953-11-15","season":1953,"week":null,"opponent":"GB"},"last":{"id":"1954-09-26_CHI_DET","date":"1954-09-26","season":1954,"week":null,"opponent":"CHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PHI:1954-09-26_CLE_PHI:historical:adrianburk","playerId":"historical:adrianburk","name":"Adrian Burk","team":"PHI","length":6,"start":{"id":"1954-09-26_CLE_PHI","date":"1954-09-26","season":1954,"week":null,"opponent":"CLE"},"last":{"id":"1954-10-30_GB_PHI","date":"1954-10-30","season":1954,"week":null,"opponent":"GB"},"startKnown":true,"endKnown":true,"active":false},
@@ -3470,7 +3471,6 @@
       {"id":"SEA:2026_03_SEA_WAS:00-0034869","playerId":"00-0034869","name":"Sam Darnold","team":"SEA","length":6,"start":{"id":"2026_03_SEA_WAS","date":"2026-09-27","season":2026,"week":3,"opponent":"WAS"},"last":{"id":"2026_08_CHI_SEA","date":"2026-11-02","season":2026,"week":8,"opponent":"CHI"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"PHI:2026_09_NYG_PHI:00-0039398","playerId":"00-0039398","name":"Joe Milton III","team":"PHI","length":6,"start":{"id":"2026_09_NYG_PHI","date":"2026-11-08","season":2026,"week":9,"opponent":"NYG"},"last":{"id":"2026_15_SEA_PHI","date":"2026-12-19","season":2026,"week":15,"opponent":"SEA"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"LV:2026_10_SEA_LV:00-0041562","playerId":"00-0041562","name":"Fernando Mendoza","team":"LV","length":6,"start":{"id":"2026_10_SEA_LV","date":"2026-11-15","season":2026,"week":10,"opponent":"SEA"},"last":{"id":"2026_16_TEN_LV","date":"2026-12-27","season":2026,"week":16,"opponent":"TEN"},"startKnown":true,"endKnown":true,"active":true},
-      {"id":"BAL:2026_10_LAC_BAL:00-0033119","playerId":"00-0033119","name":"Jacoby Brissett","team":"BAL","length":6,"start":{"id":"2026_10_LAC_BAL","date":"2026-11-16","season":2026,"week":10,"opponent":"LAC"},"last":{"id":"2026_16_CLE_BAL","date":"2026-12-27","season":2026,"week":16,"opponent":"CLE"},"startKnown":true,"endKnown":true,"active":true},
       {"id":"LA:1950-10-15_LAR_DET:historical:normvanbrocklin","playerId":"historical:normvanbrocklin","name":"Norm Van Brocklin","team":"LA","length":5,"start":{"id":"1950-10-15_LAR_DET","date":"1950-10-15","season":1950,"week":null,"opponent":"DET"},"last":{"id":"1950-11-12_LAR_GB","date":"1950-11-12","season":1950,"week":null,"opponent":"GB"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"CHI:1951-10-28_CHI_DET:historical:steveromanik","playerId":"historical:steveromanik","name":"Steve Romanik","team":"CHI","length":5,"start":{"id":"1951-10-28_CHI_DET","date":"1951-10-28","season":1951,"week":null,"opponent":"DET"},"last":{"id":"1951-11-25_CHI_CLE","date":"1951-11-25","season":1951,"week":null,"opponent":"CLE"},"startKnown":true,"endKnown":true,"active":false},
       {"id":"DET:1954-11-06_DET_IND:historical:bobbylayne","playerId":"historical:bobbylayne","name":"Bobby Layne","team":"DET","length":5,"start":{"id":"1954-11-06_DET_IND","date":"1954-11-06","season":1954,"week":null,"opponent":"IND"},"last":{"id":"1954-12-05_PHI_DET","date":"1954-12-05","season":1954,"week":null,"opponent":"PHI"},"startKnown":true,"endKnown":true,"active":false},
